@@ -250,9 +250,8 @@
 @stop
 
 @section('script')
-<script async defer type="text/javascript"
-    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyB8QkOt74HuPCD8N6m1OfwSzyb0NWnjorg&v=weekly&libraries=places">
 </script>
+<script async defer src="https://maps.googleapis.com/maps/api/js?key={{ env('GOOGLE_MAPS_API_KEY') }}&callback=initMap"></script>
 <script>
 
     $(document).on('keyup','#admin_share',function(){
