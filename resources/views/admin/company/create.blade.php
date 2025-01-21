@@ -98,7 +98,7 @@
                             </div>
                             <div class="col-xs-4 col-sm-2 mb-3">
                                 <label class="form-label">Phone</label>
-                                <select class="form-control-plaintext" name = "dial_code" data-jqv-required="true">
+                                <select class="form-control-plaintext dial_code" name = "dial_code" data-jqv-required="true">
                                     <option value = "">Dial Code</option>
                                     @foreach(dial_codes() as $key => $country)
                                     <option value = "{{$key}}" {{ $key == $dial_code?'selected':'' }}>{{$country}}</option>
@@ -249,6 +249,9 @@
 <script>
 
     $(document).on('keyup','#admin_share',function(){
+
+        $('.dial_code').select2();
+
         
         if($('#admin_share').val() > 100) {
             $('#admin_share').val(100);

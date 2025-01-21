@@ -61,7 +61,7 @@
                                 </div>
                                 <div class="col-md-2">
                                     <label class="form-label">Phone</label>
-                                    <select class="form-control-plaintext" name = "dial_code">
+                                    <select class="form-control-plaintext dial_code" name = "dial_code">
                                         <option>Dial Code</option>
                                         @foreach(dial_codes() as $key => $country)
                                         <option value = "{{$key}}" {{ $key == $user->dial_code?'selected':'' }}>{{$country}}</option>
@@ -105,8 +105,10 @@
     <script>
         jQuery(document).ready(function () {
 
+
             App.initTreeView();
 
+            $('.dial_code').select2();
                 $('.all-select').click(function(){
         $(this).siblings('.crud-items').prop('checked', this.checked);
     });

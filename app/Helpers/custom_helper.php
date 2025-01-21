@@ -605,7 +605,7 @@ function GetDrivingDistance($lat1, $lat2, $long1, $long2)
     function dial_codes(){
         // data from https://gist.github.com/andyj/7108917
 
-        return $array = [
+         $array = [
             '44' => 'UK (+44)',
             '1' => 'USA (+1)',
             '213' => 'Algeria (+213)',
@@ -821,6 +821,8 @@ function GetDrivingDistance($lat1, $lat2, $long1, $long2)
             '260' => 'Zambia (+260)',
             '263' => 'Zimbabwe (+263)',
         ];
+
+        return asort($array);
     }
 
     function get_categories(){
