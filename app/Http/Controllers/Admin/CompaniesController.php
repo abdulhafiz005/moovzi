@@ -340,7 +340,7 @@ class CompaniesController extends Controller
                             $company->status  = $request->company_status;
                             $company->about_us  = $request->about_us;
                             $company->admin_share  = $request->admin_share;
-                            $company->company_share  = $request->company_share;
+                            $company->company_share  = ($request->company_share)?$request->company_share:0;
                             $company->user_id  = $user->id;
 
                             if($request->file("logo") != null){
