@@ -1,5 +1,7 @@
 @extends("admin.template.layout")
-
+@section('header')
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+@stop
 @section('content')
 <div class="container-xxl flex-grow-1 container-p-y">
 
@@ -98,7 +100,7 @@
                             </div>
                             <div class="col-xs-4 col-sm-2 mb-3">
                                 <label class="form-label">Phone</label>
-                                <select class="form-control-plaintext dial_code" name = "dial_code" data-jqv-required="true">
+                                <select class="form-control-plaintext select2" name = "dial_code" data-jqv-required="true">
                                     <option value = "">Dial Code</option>
                                     @foreach(dial_codes() as $key => $country)
                                     <option value = "{{$key}}" {{ $key == $dial_code?'selected':'' }}>{{$country}}</option>
@@ -209,7 +211,7 @@
                                 </div>
 
                                 <div class="col-xs-12 col-sm-6 mb-3">
-                                    <label class="form-label">Admin Share %</label>
+                                    <label class="form-label">Moovzy Share %</label>
                                     <input type = "text" class="form-control-plaintext" name = "admin_share" id = "admin_share" min = "1" max = "100" value = "{{ $admin_share==0 ? 5:$admin_share }}"  data-jqv-required="true">
                                 </div>
 
@@ -250,7 +252,7 @@
 
     $(document).on('keyup','#admin_share',function(){
 
-        $('.dial_code').select2();
+       // $('.dial_code').select2();
 
         
         if($('#admin_share').val() > 100) {

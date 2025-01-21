@@ -822,7 +822,8 @@ function GetDrivingDistance($lat1, $lat2, $long1, $long2)
             '263' => 'Zimbabwe (+263)',
         ];
 
-        return asort($array);
+        asort($array);
+        return $array;
     }
 
     function get_categories(){
