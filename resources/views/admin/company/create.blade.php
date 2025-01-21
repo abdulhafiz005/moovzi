@@ -250,7 +250,7 @@
 @stop
 
 @section('script')
-<script type="text/javascript"
+<script async defer type="text/javascript"
     src="https://maps.googleapis.com/maps/api/js?key=AIzaSyB8QkOt74HuPCD8N6m1OfwSzyb0NWnjorg&v=weekly&libraries=places">
 </script>
 <script>
