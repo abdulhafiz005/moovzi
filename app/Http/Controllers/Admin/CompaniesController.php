@@ -175,7 +175,7 @@ class CompaniesController extends Controller
                                 $company->status  = $request->company_status;
                                 $company->about_us  = $request->about_us;
                                 $company->admin_share  = $request->admin_share;
-                                $company->company_share  = $request->company_share;
+                                $company->company_share  = ($request->company_share)?$request->company_share:0;
                                 $response = image_upload($request,'comapny','logo');
                                 
                                 if($response['status']){
@@ -240,7 +240,7 @@ class CompaniesController extends Controller
                                 $company->account_type  = $request->account_type;
                                 $company->about_us  = $request->about_us;
                                 $company->admin_share  = $request->admin_share;
-                                $company->company_share  = $request->company_share;
+                                $company->company_share  = ($request->company_share)?$request->company_share:0;
                                 $company->status  = $request->company_status;
                                 $company->save();     
 
