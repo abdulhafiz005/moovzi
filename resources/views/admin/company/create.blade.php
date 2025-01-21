@@ -217,20 +217,18 @@
 
                                 
 
-                          
-                            
-                            <div class="form-group col-md-12">
-                                <label class="control-label">Enter the location or Drag the marker<b
-                                        class="text-danger">*</b></label>
-                                <input type="text" name="txt_location" id="txt_location" class="form-control autocomplete"
-                                    placeholder="Location" required data-parsley-required-message="Enter Location" @if($id)
-                                    value="{{$store->location}}" @endif>
-                                <input type="hidden" id="location" name="location">
-                            </div>
-        
-                            <div class="form-group col-md-12">
-                                <div id="map_canvas" style="height: 200px;width:100%;"></div>
-                            </div>
+                            <div class="col-md-12">
+                                <div class="form-group" value = "{{$address ?? ''}}">
+
+                                    <x-elements.map-location  
+                                    addressFieldName="address"
+                                    :lat="$latitude ?? ''"
+                                    :lng="$longitude ?? ''"
+                                    :address="$address ?? ''"
+                                    
+                                    />
+                                </div>
+                            </div>    
 
 
                             <div class="col-12">
@@ -250,144 +248,13 @@
 @stop
 
 @section('script')
-</script>
-<script async defer src="https://maps.googleapis.com/maps/api/js?key={{ env('GOOGLE_MAPS_API_KEY') }}"></script>
 <script>
 
     $(document).on('keyup','#admin_share',function(){
 
        // $('.dial_code').select2();
 
-       var currentLat = <?php echo $latitude ? $latitude : 25.204819 ?>;
-var currentLong = <?php echo $longitude? $longitude : 55.270931 ?>;
-$("#location").val(currentLat + "," + currentLong);
-
-currentlocation = {
-    "lat": currentLat,
-    "lng": currentLong,
-};
-initMap();
-initAutocomplete();
-
-function initMap() {
-    map2 = new google.maps.Map(document.getElementById('map_canvas'), {
-        center: {
-            lat: currentlocation.lat,
-            lng: currentlocation.lng
-        },
-        zoom: 14,
-        gestureHandling: 'greedy',
-        mapTypeControl: false,
-        mapTypeControlOptions: {
-            style: google.maps.MapTypeControlStyle.DROPDOWN_MENU
-        },
-        streetViewControlOptions: {
-            position: google.maps.ControlPosition.LEFT_BOTTOM
-        },
-    });
-
-    geocoder = new google.maps.Geocoder();
-
-    // geocoder2 = new google.maps.Geocoder;
-    usermarker = new google.maps.Marker({
-        position: {
-            lat: currentlocation.lat,
-            lng: currentlocation.lng
-        },
-        map: map2,
-        draggable: true,
-
-        animation: google.maps.Animation.BOUNCE
-    });
-
-
-    //map click
-    google.maps.event.addListener(map2, 'click', function(event) {
-        updatepostition(event.latLng, "movemarker");
-        //drag end event
-        usermarker.addListener('dragend', function(event) {
-            // alert();
-            updatepostition(event.latLng, "movemarker");
-
-        });
-    });
-
-    //drag end event
-    usermarker.addListener('dragend', function(event) {
-        // alert();
-        updatepostition(event.latLng);
-
-    });
-}
-updatepostition = function(position, movemarker) {
-    geocodePosition(position);
-    usermarker.setPosition(position);
-    map2.panTo(position);
-    map2.setZoom(15);
-    let createLatLong = position.lat() + "," + position.lng();
-    console.log("Address Lat/long=" + createLatLong);
-    $("#location").val(createLatLong);
-}
-
-function geocodePosition(pos) {
-    geocoder.geocode({
-        latLng: pos
-    }, function(responses) {
-        if (responses && responses.length > 0) {
-            usermarker.formatted_address = responses[0].formatted_address;
-        } else {
-            usermarker.formatted_address = 'Cannot determine address at this location.';
-        }
-        $('#txt_location').val(usermarker.formatted_address);
-    });
-}
-
-function initAutocomplete() {
-    // Create the search box and link it to the UI element.
-    var input2 = document.getElementById('txt_location');
-    var searchBox2 = new google.maps.places.SearchBox(input2);
-
-    map2.addListener('bounds_changed', function() {
-        searchBox2.setBounds(map2.getBounds());
-    });
-
-    searchBox2.addListener('places_changed', function() {
-        var places2 = searchBox2.getPlaces();
-
-        if (places2.length == 0) {
-            return;
-        }
-        $('#txt_location').val(input2.value)
-
-        var bounds2 = new google.maps.LatLngBounds();
-        places2.forEach(function(place) {
-            if (!place.geometry) {
-                console.log("Returned place contains no geometry");
-                return;
-            }
-
-            updatepostition(place.geometry.location);
-
-            if (place.geometry.viewport) {
-                // Only geocodes have viewport.
-                bounds2.union(place.geometry.viewport);
-            } else {
-                bounds2.extend(place.geometry.location);
-            }
-        });
-        map2.fitBounds(bounds2);
-    });
-}
-updatepostition = function(position, movemarker) {
-    console.log(position);
-    geocodePosition(position);
-    usermarker.setPosition(position);
-    map2.panTo(position);
-    map2.setZoom(15);
-    let createLatLong = position.lat() + "," + position.lng();
-    // console.log("Address Lat/long="+createLatLong);
-    $("#location").val(createLatLong);
-}
+        
         if($('#admin_share').val() > 100) {
             $('#admin_share').val(100);
         }

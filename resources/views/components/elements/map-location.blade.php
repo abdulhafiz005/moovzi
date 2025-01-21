@@ -206,31 +206,51 @@
         }
 
         function showPosition(position) {
-            document.getElementById("latitude").value = position.coords.latitude;
-            document.getElementById("longitude").value = position.coords.longitude;
+    var pos = {
+        lat: position.coords.latitude,
+        lng: position.coords.longitude
+    };
 
-            var pos = {
-                lat: position.coords.latitude,
-                lng: position.coords.longitude
-            };
+    // Update latitude and longitude inputs
+    document.getElementById("latitude").value = pos.lat;
+    document.getElementById("longitude").value = pos.lng;
 
-            map.setCenter(pos);
-            marker = new google.maps.Marker({
-                position: pos,
-                map: map
-            });
-            geocoder.geocode(
-                {
-                    latLng: pos,
-                },
-                function (results, status) {
-                    if (status == google.maps.GeocoderStatus.OK) {
-                        if (results[0]) {
-                            $("#map_address").val(results[0].formatted_address);
-                        }
-                    }
+    // Center the map on the new position
+    map.setCenter(pos);
+
+    // If a marker already exists, just update its position
+    if (marker) {
+        marker.setPosition(pos);
+    } else {
+        // If no marker exists, create one
+        marker = new google.maps.Marker({
+            position: pos,
+            map: map,
+            draggable: true // Allow dragging
+        });
+
+        // Add drag event to update inputs on drag
+        google.maps.event.addListener(marker, "dragend", function () {
+            var currentLocation = marker.getPosition();
+            document.getElementById("latitude").value = currentLocation.lat();
+            document.getElementById("longitude").value = currentLocation.lng();
+        });
+    }
+
+    // Use geocoder to get address and update the input
+    geocoder.geocode(
+        {
+            latLng: pos,
+        },
+        function (results, status) {
+            if (status == google.maps.GeocoderStatus.OK) {
+                if (results[0]) {
+                    $("#map_address").val(results[0].formatted_address);
                 }
-            );
+            }
         }
+    );
+}
+
     </script>
 @endpush
