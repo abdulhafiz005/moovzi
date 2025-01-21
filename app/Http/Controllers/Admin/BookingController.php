@@ -782,19 +782,27 @@ class BookingController extends Controller
             'booking_qoutes.is_admin_approved as is_admin_approved',
         ])->where('booking_qoutes.booking_id',$id)->orderBy('booking_qoutes.id','DESC');
 
-        $dt = new Datatables(new LaravelAdapter);
-        $dt->query($sqlBuilder); 
-
-
-        $dt->edit('qouted_amount', function ($data) {
+        return DataTables::of($sqlBuilder)
+        ->editColumn('qouted_amount', function ($data) {
             return $data['qouted_amount'] ?? 0.00;
-        });
+        })
+        ->filterColumn('qoute_status',  function ($query, $keyword) {
+            // Apply search to the cust_name column in the database
+            $query->orWhere('booking_qoutes.status', 'ilike', "%{$keyword}%");
+        })
+        ->filterColumn('company_name',  function ($query, $keyword) {
+            // Apply search to the cust_name column in the database
+            $query->orWhere('companies.name', 'ilike', "%{$keyword}%");
+        })
 
-        $dt->edit('comission_amount', function ($data) {
+        ->filterColumn('qouted_amount',  function ($query, $keyword) {
+            // Apply search to the cust_name column in the database
+            $query->orWhere('booking_qoutes.price', 'ilike', "%{$keyword}%");
+        })
+        ->editColumn('comission_amount', function ($data) {
             return $data['comission_amount'] ?? 0.00;
-        });
-
-        $dt->edit('qoute_status', function ($data) {
+        })
+        ->editColumn('qoute_status', function ($data) {
             $status = '';
             if($data['qoute_status'] == 'pending'){
                 $status = '<span class="badge badge-secondary">PENDING</span>';
@@ -810,10 +818,7 @@ class BookingController extends Controller
                 $status = '<span class="badge badge-primary">REJECTED</span>';
             }
             return $status;
-        });
-
-
-        $dt->add('check_all', function ($data) {
+        })->addColumn('check_all', function ($data) {
             if($data['qoute_status'] == 'qouted'){
 
                 if($data['is_admin_approved'] == 'yes'){
@@ -827,9 +832,8 @@ class BookingController extends Controller
             }
             
             return $html;
-        });
-
-        return $dt->generate();
+        }) ->rawColumns(['booking_status','is_paid', 'action','qouted_amount','category_name'])
+        ->make(true);
     }
 
 
