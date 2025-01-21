@@ -832,7 +832,7 @@ class BookingController extends Controller
             }
             
             return $html;
-        }) ->rawColumns(['booking_status','is_paid', 'action','qouted_amount','category_name'])
+        }) ->rawColumns(['qoute_status','is_paid', 'action','qouted_amount','category_name'])
         ->make(true);
     }
 
