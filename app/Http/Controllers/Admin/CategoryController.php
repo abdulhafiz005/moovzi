@@ -169,8 +169,9 @@ class CategoryController extends Controller
         return DataTables::of($sqlBuilder)
         ->editColumn('created_at', function ($data) {
             return (new Carbon($data['created_at']))->format('d/m/y H:i A');
-        })->editColumn('icon', function ($data) {
-            return '<img src = "'.get_uploaded_image_url( $data['icon'], 'category_image_upload_dir', 'placeholder.png' ).'" width = "100">';
+        })
+        ->editColumn('icon', function ($data) {
+            return '<img src = "'.$data['icon'].'" width = "100">';
         })
         ->filterColumn('status_text', function ($query, $keyword) {
                 // Apply search to the cust_name column in the database
