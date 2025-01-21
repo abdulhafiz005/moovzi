@@ -44,7 +44,7 @@
                             </div>
                             <div class="col-xs-4 col-sm-2 mb-3">
                                 <label class="form-label">Phone</label>
-                                <select class="form-control-plaintext" name = "dial_code" data-jqv-required="true">
+                                <select class="form-control-plaintext select2" name = "dial_code" data-jqv-required="true">
                                     <option value = "">Dial Code</option>
                                     @foreach(dial_codes() as $key => $country)
                                     <option value = "{{$key}}" {{ $key == $dial_code?'selected':'' }}>{{$country}}</option>
