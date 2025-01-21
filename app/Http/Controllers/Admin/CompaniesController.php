@@ -418,7 +418,7 @@ class CompaniesController extends Controller
             ->where('bookings.admin_response','approved')->where('bookings.status','!=','delivered')])
         ->addSelect(['total_delivered_requests' => Booking::selectRaw('count(*) as total_delivered_requests')
             ->whereColumn('companies.user_id', 'bookings.company_id')
-            ->where('bookings.admin_response','approved')->where('bookings.status','=','delivered')]);
+            ->where('bookings.admin_response','approved')->where('bookings.status','=','delivered')])->orderBy('users.id','DESC');
          return DataTables::of($sqlBuilder)
         ->editColumn('created_at',function($data){
             return (new Carbon($data['created_at']))->format('d/m/y H:i A');
