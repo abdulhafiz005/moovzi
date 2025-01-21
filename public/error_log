@@ -1,0 +1,21 @@
+[16-Jan-2025 16:10:25 UTC] PHP Fatal error:  Declaration of Ozdemir\Datatables\DB\DBAdapter::getQueryString($query) must be compatible with Ozdemir\Datatables\DB\DatabaseInterface::getQueryString($query): string in /home/dxbitprojects/public_html/moovzy1/app/overrides/ozdemir/datatables/DBAdapter.php on line 101
+[16-Jan-2025 16:13:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Ozdemir\Datatables\DB\DatabaseInterface" not found in /home/dxbitprojects/public_html/moovzy1/app/overrides/ozdemir/datatables/DBAdapter.php:11
+Stack trace:
+#0 /home/dxbitprojects/public_html/moovzy1/vendor/composer/autoload_real.php(41): require()
+#1 /home/dxbitprojects/public_html/moovzy1/vendor/composer/autoload_real.php(45): {closure}('595a8db922d8c3c...', '/home/dxbitproj...')
+#2 /home/dxbitprojects/public_html/moovzy1/vendor/autoload.php(25): ComposerAutoloaderInitda6f3e91edb121ec2c9e071bbdc88687::getLoader()
+#3 /home/dxbitprojects/public_html/moovzy1/public/index.php(34): require('/home/dxbitproj...')
+#4 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/overrides/ozdemir/datatables/DBAdapter.php on line 11
+[16-Jan-2025 16:15:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Ozdemir\Datatables\DB\DatabaseInterface" not found in /home/dxbitprojects/public_html/moovzy1/app/overrides/ozdemir/datatables/DBAdapter.php:11
+Stack trace:
+#0 /home/dxbitprojects/public_html/moovzy1/vendor/composer/autoload_real.php(41): require()
+#1 /home/dxbitprojects/public_html/moovzy1/vendor/composer/autoload_real.php(45): {closure}('595a8db922d8c3c...', '/home/dxbitproj...')
+#2 /home/dxbitprojects/public_html/moovzy1/vendor/autoload.php(25): ComposerAutoloaderInitda6f3e91edb121ec2c9e071bbdc88687::getLoader()
+#3 /home/dxbitprojects/public_html/moovzy1/public/index.php(34): require('/home/dxbitproj...')
+#4 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/overrides/ozdemir/datatables/DBAdapter.php on line 11
+[16-Jan-2025 16:17:38 UTC] PHP Fatal error:  Declaration of Ozdemir\Datatables\DB\DBAdapter::getQueryString($query) must be compatible with Ozdemir\Datatables\DB\DatabaseInterface::getQueryString($query): string in /home/dxbitprojects/public_html/moovzy1/app/overrides/ozdemir/datatables/DBAdapter.php on line 101
+[16-Jan-2025 16:50:07 UTC] PHP Fatal error:  Declaration of Ozdemir\Datatables\DB\DBAdapter::getQueryString($query) must be compatible with Ozdemir\Datatables\DB\DatabaseInterface::getQueryString($query): string in /home/dxbitprojects/public_html/moovzy1/app/overrides/ozdemir/datatables/DBAdapter.php on line 101
+[16-Jan-2025 21:37:04 Asia/Dubai] PHP Fatal error:  Array and string offset access syntax with curly braces is no longer supported in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Admin/BookingController.php on line 547
+[16-Jan-2025 21:37:17 Asia/Dubai] PHP Fatal error:  Array and string offset access syntax with curly braces is no longer supported in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Admin/BookingController.php on line 547
