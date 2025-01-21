@@ -35,7 +35,7 @@ class NotificationController extends Controller
                 DB::raw('new_notifications.status::text as status_text'),
                 DB::raw('new_notifications.created_at::text as created_at'),
                 DB::raw('new_notifications.id::text as id')
-            ])->orderBy('users.id','DESC');
+            ])->orderBy('new_notifications.id','DESC');
             return DataTables::of($sqlBuilder)
         ->editColumn('created_at',function($data){
                 return (new Carbon($data['created_at']))->format('d/m/y H:i A');
