@@ -176,6 +176,19 @@ Route::post('pages/delete/{id}','Admin\PageController@delete')->name('cms.pages.
 Route::post('pages/datatable','Admin\PageController@getPagesList')->name('cms.pages.dataTable');
 Route::post('pages/status_change/{id}','Admin\PageController@change_status')->name('cms.pages.status_change');
 
+Route::get('aboutus_page_details', 'Admin\PageController@aboutus_page_details')->name('aboutus_page_details');
+Route::post("about_page_setting_store", "Admin\PageController@about_page_setting_store")->name('about_page_setting_store');
+
+Route::get('request_join_page_details', 'Admin\PageController@requestjoin_page_details')->name('request_join_page_details');
+Route::post("request_join_page_setting_store", "Admin\PageController@requestjoin_page_setting_store")->name('request_join_page_setting_store');
+
+Route::get('contact_us_page_details', 'Admin\PageController@contactussetting_page_details')->name('contact_us_page_details');
+Route::post("contact_us_page_setting_store", "Admin\PageController@contactus_page_setting_store")->name('contact_us_page_setting_store');
+Route::get("contactusqueries", "Admin\PageController@contactusqeries")->name('contactusqueries');
+Route::get("joinRequests", "Admin\PageController@joinRequests")->name('joinRequests');
+
+
+
 //Settings
 Route::get('change-password','Admin\SettingController@index')->name('settings.change-password');
 Route::post('change-password/submit','Admin\SettingController@changePassword')->name('settings.change-password.submit');
@@ -322,3 +335,11 @@ Route::post("categories/change_status", "Admin\CategoryController@change_status"
 Route::get("categories/edit/{id}", "Admin\CategoryController@edit")->name('categories.edit');
 Route::get("categories/delete/{id}", "Admin\CategoryController@destroy")->name('categories.destroy');
 Route::post("save_category", "Admin\CategoryController@store")->name('categories.store');
+
+Route::get("webbanners", "Admin\WebbannerController@index")->name('webbanners.list');
+Route::post("webbanners/getdeligateList", "Admin\WebbannerController@getcategoryList")->name('getwebbanners');
+Route::get("webbanners/create", "Admin\WebbannerController@create")->name('webbanners.create');
+Route::post("categories/change_status", "Admin\WebbannerController@change_status")->name('categories.change_status');
+Route::get("webbanners/edit/{id}", "Admin\WebbannerController@edit")->name('webbanners.edit');
+Route::get("webbanners/delete/{id}", "Admin\WebbannerController@destroy")->name('webbanners.destroy');
+Route::post("save_webbanners", "Admin\WebbannerController@store")->name('webbanners.store');

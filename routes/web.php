@@ -13,9 +13,13 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
-    return view('welcome');
-});
+
+Route::get('/', [App\Http\Controllers\Front\HomeController::class, 'index'])->name('home');
+Route::get('/contactus', [App\Http\Controllers\Front\HomeController::class, 'contactus'])->name('contactus');
+Route::get('/privacy-policy', [App\Http\Controllers\Front\HomeController::class, 'privacypolicy'])->name('privacy-policy');
+Route::get('/terms-and-conditions', [App\Http\Controllers\Front\HomeController::class, 'termsandconditions'])->name('terms-and-conditions');
+Route::post('/join-request', [App\Http\Controllers\Front\HomeController::class, 'storeJoinRequest'])->name('join_request.store');
+Route::post('/contact-us', [App\Http\Controllers\Front\HomeController::class, 'storecontactus'])->name('contactus.submit');
 Route::get('/access-restricted', 'Admin\AuthController@access_restricted')->name('admin.access_restricted');
 Route::get('/admin', 'Admin\AuthController@login')->name('admin.login');
 Route::post('admin/check_login', 'Admin\AuthController@check_login')->name('admin.check_login');

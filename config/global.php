@@ -12,6 +12,7 @@ $config['upload_bucket']						        = 'public';//s3
 $config['upload_path']              					= 'storage/';
 $config['user_image_upload_dir']    					= 'users/';
 $config['category_image_upload_dir']    				= 'category/';
+
 $config['company_image_upload_dir']    				    = 'comapny/';
 $config['booking_pictures_upload_dir']    				= 'booking_pictures/';
 $config['deligates_upload_dir']                         = 'deligates/';

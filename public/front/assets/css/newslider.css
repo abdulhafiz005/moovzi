@@ -1,0 +1,117 @@
+.hero-area-l1 {
+    /* padding-top: 100px; */
+    padding-top: 40px;
+    padding-bottom: 80px;
+  }
+  
+  @media (min-width: 576px) {
+    .hero-area-l1 {
+      padding-top: 90px;
+    }
+  }
+  
+  @media (min-width: 768px) {
+    .hero-area-l1 {
+      padding-top: 90px;
+      padding-bottom: 90px;
+    }
+  }
+  
+  @media (min-width: 992px) {
+    .hero-area-l1 {
+      padding-top: 80px;
+      padding-bottom: 90px;
+    }
+  }
+  
+  /* .hero-area-l1 .content {
+    padding-top: 45px;
+  } */
+  
+  @media (min-width: 992px) {
+    .hero-area-l1 .content {
+      padding-top: 0;
+    }
+  }
+  
+  .hero-area-l1 .content h2 {
+    color: #000;
+    font-size: 34px;
+    font-weight: 800;
+    font-style: normal;
+    /* letter-spacing: -1px; */
+    line-height: 1.5;
+    margin-bottom: 20px;
+  }
+  
+  @media (min-width: 576px) {
+    .hero-area-l1 .content h2 {
+      font-size: 36px;
+      line-height: 1.5;
+    }
+  }
+  
+  @media (min-width: 768px) {
+    .hero-area-l1 .content h2 {
+      font-size: 40px;
+      line-height: 1.5;
+    }
+  }
+  
+  @media (min-width: 992px) {
+    .hero-area-l1 .content h2 {
+      font-size: 50px;
+      line-height: 1.5;
+    }
+  }
+  
+  @media (min-width: 1200px) {
+    .hero-area-l1 .content h2 {
+      font-size: 50px;
+      line-height: 1.5;
+    }
+  }
+  
+  .hero-area-l1 .content p {
+    opacity: 0.8;
+    color: var(--black-color);
+    font-size: 17px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: normal;
+    line-height: 30px;
+  }
+  
+  .hero-area-l1 .content span {
+    opacity: 0.8;
+    color: var(--black-color);
+    font-size: 15px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: normal;
+    display: inline-block;
+    line-height: 28px;
+    margin-top: 23px;
+  }
+
+
+  .slider-btns{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .slider-btns a img{
+    height: 50px;
+  }
+
+  
+  .hero-area-l1 .swiper-pagination {
+    bottom: 30px !important;
+  }
+
+
+  @media(max-width:768px){
+    .hero-area-l1 .swiper-pagination{
+        bottom: 10px !important;
+    }
+  }

@@ -22,7 +22,7 @@ class Category extends Model
     protected $table = "categories";
     public $hidden = ['created_at','deleted_at','updated_at'];
 
-    protected $fillable = ['name','icon','status'];
+    protected $fillable = ['name','icon','status','description'];
 
     public function getIconAttribute($icon){
 
