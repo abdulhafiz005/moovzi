@@ -46,6 +46,10 @@
                             <img id="image-preview" style="width:100px; height:90px;" class="img-responsive     "
                                     @if ($icon) src="{{ asset($icon) }}" @endif>
                         </div>
+                        <div class="col-md-12 form-group">
+                            <label>Description </label>
+                            <textarea id="editor1" class="form-control jqv-input description" name="description" placeholder="Enter Description 1" rows="5" required>{{ $description }}</textarea>
+                        </div>
 
                         <div class="col-md-12 mt-2">
                             <div class="form-group">
@@ -61,8 +65,9 @@
     </div>
 @stop
 @section('script')
+<script src="{{asset('')}}ckeditor/ckeditor.js"></script>
     <script>
-
+        CKEDITOR.replace('editor1');
         $('#select2').select2();
         App.initFormView();
         // $(document).ready(function() {

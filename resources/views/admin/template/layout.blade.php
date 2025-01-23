@@ -281,6 +281,31 @@
                 </a>
             </li>
             @endif
+
+            <li class="nav-item @if( in_array(\Route::currentRouteName(),["webbanners.list","webbanners.create","webbanners.edit"])) active @endif">
+                <a href="{{route('webbanners.list')}}">
+                            <span class="icon">
+                                <i class="bx bxs-bell"></i>
+                            </span>
+                    <span class="text"> Web Banners </span>
+                </a>
+            </li>
+            <li class="nav-item @if( in_array(\Route::currentRouteName(),["contactusqueries"])) active @endif">
+                <a href="{{route('contactusqueries')}}">
+                            <span class="icon">
+                                <i class="bx bxs-bell"></i>
+                            </span>
+                    <span class="text"> Contact Queries </span>
+                </a>
+            </li>
+            <li class="nav-item @if( in_array(\Route::currentRouteName(),["joinRequests"])) active @endif">
+                <a href="{{route('joinRequests')}}">
+                            <span class="icon">
+                                <i class="bx bxs-bell"></i>
+                            </span>
+                    <span class="text"> Join Requests </span>
+                </a>
+            </li>
 {{--
             @if(get_user_permission('reports','r'))
             <li class="nav-item nav-item-has-children @if($isAdministration) active @endif">
@@ -318,7 +343,7 @@
                 $isCMS = false;
                     if( in_array(\Route::currentRouteName(),
                         [
-                            "cms.pages.list","cms.pages.create","cms.pages.edit",
+                            "cms.pages.list","cms.pages.create","cms.pages.edit","aboutus_page_details","request_join_page_details","contact_us_page_details"
                         ])){
                         $isCMS = true;
                     }
@@ -342,6 +367,24 @@
                             </a>
                         </li>
                     @endif
+                    <li>
+                        <a href="{{ route('aboutus_page_details') }}"
+                            class="@if(in_array(\Route::currentRouteName(),["aboutus_page_details"])) active @endif">
+                            <span class="text"> About Us Setting</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="{{ route('request_join_page_details') }}"
+                            class="@if(in_array(\Route::currentRouteName(),["request_join_page_details"])) active @endif">
+                            <span class="text"> Join Us Setting</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="{{ route('contact_us_page_details') }}"
+                            class="@if(in_array(\Route::currentRouteName(),["contact_us_page_details"])) active @endif">
+                            <span class="text"> Contact Us Setting</span>
+                        </a>
+                    </li>
                 </ul>
             </li>
             @php

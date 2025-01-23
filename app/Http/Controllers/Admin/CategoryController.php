@@ -29,8 +29,9 @@ class CategoryController extends Controller
         $name = "";
         $icon = "";
         $status = "1";
+        $description= "";
         $route_back = route('category.list');
-        return view("admin.category.create", compact('page_heading', 'mode', 'id', 'name', 'icon', 'status','route_back'));
+        return view("admin.category.create", compact('page_heading', 'mode', 'id', 'name', 'icon', 'status','route_back','description'));
     }
 
     public function store(Request $request)
@@ -64,6 +65,7 @@ class CategoryController extends Controller
                     'name' => $request->name,
                     'updated_at' => gmdate('Y-m-d H:i:s'),
                     'status' => $request->status,
+                    'description' => $request->description,
                 ];
 
                 if($request->file("icon")){
@@ -109,8 +111,9 @@ class CategoryController extends Controller
             $name = $datamain->name;
             $icon = $datamain->icon;
             $status = $datamain->status;
+            $description = $datamain->description;
 
-        return view("admin.category.create", compact('page_heading', 'mode', 'id', 'name', 'icon', 'status'));
+        return view("admin.category.create", compact('page_heading', 'mode', 'id', 'name', 'icon', 'status','description'));
         } else {
             abort(404);
         }
