@@ -170,7 +170,7 @@
                 <div class="service-box h-100 position-relative">
                     <!-- <div class="service-box-icon"> </div> -->
                     <div class="service-img">
-                        <img src="{{$service->icon}}" class="w-100 img-fluid" alt="">
+                        <img src="{{$service->image}}" class="w-100 img-fluid" alt="">
                     </div>
                     <div class="service-box-content">
                         <h5>{{$service->name}}</h5>

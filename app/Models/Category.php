@@ -22,12 +22,16 @@ class Category extends Model
     protected $table = "categories";
     public $hidden = ['created_at','deleted_at','updated_at'];
 
-    protected $fillable = ['name','icon','status','description'];
+    protected $fillable = ['name','icon','image','status','description'];
 
     public function getIconAttribute($icon){
 
         return get_uploaded_image_url( $icon, 'category_image_upload_dir', 'placeholder.png' );
         
+    }
+    public function getImageAttribute($image)
+    {
+        return get_uploaded_image_url($image, 'category_image_upload_dir', 'placeholder.png');
     }
 
     public function companies()

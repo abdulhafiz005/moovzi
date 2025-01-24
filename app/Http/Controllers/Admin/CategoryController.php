@@ -28,10 +28,11 @@ class CategoryController extends Controller
         $id = "";
         $name = "";
         $icon = "";
+        $image = "";
         $status = "1";
         $description= "";
         $route_back = route('category.list');
-        return view("admin.category.create", compact('page_heading', 'mode', 'id', 'name', 'icon', 'status','route_back','description'));
+        return view("admin.category.create", compact('page_heading', 'mode', 'id', 'name','image', 'icon', 'status','route_back','description'));
     }
 
     public function store(Request $request)
@@ -74,6 +75,12 @@ class CategoryController extends Controller
                         $ins['icon'] = $response['link'];
                     }
                 }
+                if($request->file("image")){
+                    $response = image_upload($request,'category','image');
+                    if($response['status']){
+                        $ins['image'] = $response['link'];
+                    }
+                }
 
                 if ($request->id != "") {
                     $category = Category::find($request->id);
@@ -110,10 +117,11 @@ class CategoryController extends Controller
             $id = $datamain->id;
             $name = $datamain->name;
             $icon = $datamain->icon;
+            $image = $datamain->image;
             $status = $datamain->status;
             $description = $datamain->description;
 
-        return view("admin.category.create", compact('page_heading', 'mode', 'id', 'name', 'icon', 'status','description'));
+        return view("admin.category.create", compact('page_heading', 'mode', 'id','image', 'name', 'icon', 'status','description'));
         } else {
             abort(404);
         }
