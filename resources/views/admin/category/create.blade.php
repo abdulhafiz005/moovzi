@@ -46,6 +46,22 @@
                             <img id="image-preview" style="width:100px; height:90px;" class="img-responsive     "
                                     @if ($icon) src="{{ asset($icon) }}" @endif>
                         </div>
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label>Category Image</label>
+                                <!--<br>-->
+                                
+                                <!--<br><br>-->
+                                <input type="file" name="image" class="form-control" data-role="file-image" data-preview="image-preview1" data-parsley-trigger="change"
+                                    data-parsley-fileextension="jpg,png,gif,jpeg"
+                                    data-parsley-fileextension-message="Only files with type jpg,png,gif,jpeg are supported" data-parsley-max-file-size="5120" data-parsley-max-file-size-message="Max file size should be 5MB" >
+                                <span class="text-info">Upload Image</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <img id="image-preview1" style="width:100px; height:90px;" class="img-responsive     "
+                                    @if ($icon) src="{{ asset($image) }}" @endif>
+                        </div>
                         <div class="col-md-12 form-group">
                             <label>Description </label>
                             <textarea id="editor1" class="form-control jqv-input description" name="description" placeholder="Enter Description 1" rows="5" required>{{ $description }}</textarea>
