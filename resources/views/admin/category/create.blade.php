@@ -28,6 +28,10 @@
                                 </select>
                             </div>
                         </div>
+                        <div class="col-md-12 form-group">
+                            <label>Description </label>
+                            <textarea id="editor1" class="form-control jqv-input description" name="description" placeholder="Enter Description 1" rows="5" required>{{ $description }}</textarea>
+                        </div>
 
 
                         <div class="col-md-6">
@@ -62,10 +66,7 @@
                             <img id="image-preview1" style="width:100px; height:90px;" class="img-responsive     "
                                     @if ($icon) src="{{ asset($image) }}" @endif>
                         </div>
-                        <div class="col-md-12 form-group">
-                            <label>Description </label>
-                            <textarea id="editor1" class="form-control jqv-input description" name="description" placeholder="Enter Description 1" rows="5" required>{{ $description }}</textarea>
-                        </div>
+                        
 
                         <div class="col-md-12 mt-2">
                             <div class="form-group">
