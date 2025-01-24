@@ -523,7 +523,7 @@ $(document).ready(function() {
                 }
             },
             error: function(response) {
-                alert("here");
+                
                 $.each(response.responseJSON.errors, function(field, messages) {
                     // Get the first error message (in case there are multiple errors)
                     var errorMessage = messages[0];
