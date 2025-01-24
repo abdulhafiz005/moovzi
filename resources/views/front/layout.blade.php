@@ -211,11 +211,11 @@
             <ul class="mobile-nav__contact list-unstyled">
                 <li>
                     <i class="fas fa-phone-alt"></i>
-                    <a href="#!">Monday - Friday <br> 9:00AM - 5:00PM</a>
+                    <a href="#!">{!!$office_timings!!}</a>
                 </li>
                 <li>
                     <i class="fas fa-clock"></i>
-                    <a href="tel:+971-123456789">Contact Us<br> +971-123456789</a>
+                    <a href="tel:+971-123456789">Contact Us<br> {{$contact_number}}</a>
                 </li>
             </ul><!-- /.mobile-nav__contact -->
             <div class="mobile-nav__top">
