@@ -13,7 +13,7 @@
                     <div class="row">
                         <div class="col-md-6">
                         <div class="form-group">
-                            <label>Category Name<b class="text-danger">*</b></label>
+                            <label>Banner Name<b class="text-danger">*</b></label>
                             <input type="text" name="name" class="form-control" required
                                 data-parsley-required-message="Enter Category Name" value="{{ $name }}">
                         </div>
