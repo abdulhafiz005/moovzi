@@ -1,56 +1,64 @@
-@extends("admin.template.layout")
+@extends('front.layout')
 @section('header')
     <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+     <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet"/>
 @stop
 @section('content')
-<div class="container-xxl flex-grow-1 container-p-y">
-
-
-              <div class="card">
-                <div class="card-header d-flex justify-content-between align-items-center">
-                    <h5 class="mb-0"> {{$page_heading." ".$mode}}</h5>
-
+ <!--Page Header Start-->
+    <section class="page-header clearfix" style="background-image: url({{ asset('') }}front/assets/images/header.jpg);">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12">
+                    <div class="page-header__wrapper clearfix">
+                        <div class="page-header__title">
+                            <h2>Create an Account</h2>
+                        </div>
+                        <div class="page-header__menu">
+                            <ul class="page-header__menu-list list-unstyled clearfix">
+                                <li><a href="{{ route('home') }}">Home</a></li>
+                                <li class="active">Create an Account</li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
-                <form id="admin_form" method="post" action="{{route('company.submit')}}" enctype="multipart/form-data">
-                    <div class="card-body">
-                        <div class="row">
-
-                        {{--
-                        <div class="col-xs-12 col-md-6" id = "account-type-div">
-                            <label class="form-label">Account Type</label>
-                            <select class="form-control-plaintext" name = "account_type" id = "account_type" data-jqv-required="true"
-                            @if($id != '')
-                                {{'disabled'}}
-                            @endif
-                            >
-                                <option value = "">Select Account Type</option>
-                                @foreach(get_account_types() as $account_t)
-                                <option value = "{{$account_t->id}}" {{ $account_type == $account_t->id ? 'selected':'' }}>{{$account_t->type}}</option>
-                                @endforeach
-                            </select>
+            </div>
+        </div>
+    </section>
+    
+    <section class="contact-page pt-60 pb-60">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12">
+                    <div class="contact-page__left">
+                        <div class="section-title">
+                            <span class="section-title__tagline">Get in touch with us!</span>
+                            <h2 class="section-title__title">We Always Ready to Hear From You</h2>
                         </div>
                         
-                        @if($id != '')
-                            <input type = "hidden" name = "account_type" value = "{{$account_type}}" >
-                        @endif
-                        --}}
-                        <input type = "hidden" name = "account_type" value = "1" id = "account_type">
-                        
-                        <div class="col-xs-12 col-md-6" >
-                            <label class="form-label">Categories</label>
-                            <select class="form-control-plaintext select2" name = "categories[]" data-jqv-required="true" multiple >
+                         <form id="admin_form" method="post" action="{{route('company.fornt.submit')}}" enctype="multipart/form-data">
+                    
+                        <div class="row">
+                            <div class="col-lg-6 mb-4">
+                                  <label>Categories</label>
+                            <select class=" select2" name = "categories[]" data-jqv-required="true" multiple >
                                 <option value = "">Select Categories</option>
                                 @foreach(get_categories() as $category)
                                     <option value = "{{$category->id}}" {{in_array($category->id,$categories)?'selected':''}}>{{$category->name}}</option>
                                 @endforeach
                             </select>
-                        </div>
+                                </div>
+
+                        <input type = "hidden" name = "account_type" value = "1" id = "account_type">
                         
-                        <div class="col-xs-12 col-sm-6 individual">
-                                <label class="form-label" for="bs-validation-name">First Name<span class="text-danger">*</span> </label>
+
+                        
+                        
+                        
+                        <div class="col-lg-6 mb-4">
+                                <label>First Name<span class="text-danger">*</span> </label>
                                 <input
                                     type="text"
-                                    class="form-control-plaintext" data-jqv-required="true"
+                                    class="" data-jqv-required="true"
                                     id="first_name"
                                     name="first_name"
                                     value="{{$first_name ?? ''}}"
@@ -58,11 +66,11 @@
 
                         </div>
 
-                        <div class="col-xs-12 col-sm-6 individual">
+                        <div class="col-lg-6 mb-4">
                                 <label class="form-label" for="bs-validation-name">Last Name<span class="text-danger">*</span> </label>
                                 <input
                                     type="text"
-                                    class="form-control-plaintext" data-jqv-required="true"
+                                     data-jqv-required="true"
                                     id="last_name"
                                     name="last_name"
                                     value="{{$last_name ?? ''}}"
@@ -70,14 +78,14 @@
 
                         </div>
 
-                        <div class="col-xs-12 col-sm-6 company">
+                         <div class="col-lg-6 mb-4">
 
                             @csrf()
                             <input type="hidden" name="id" value="{{$id}}">
                                 <label class="form-label" for="bs-validation-name">Company Name<span class="text-danger">*</span> </label>
                                 <input
                                     type="text"
-                                    class="form-control-plaintext" data-jqv-required="true"
+                                    data-jqv-required="true"
                                     id="company_name"
                                     name="company_name"
                                     value="{{$company_name ?? ''}}"
@@ -85,99 +93,37 @@
 
                         </div>
 
-                            <div class="col-xs-12 col-sm-6 mb-3">
+                             <div class="col-lg-6 mb-4">
                                 <label class="form-label">Email</label>
-                                <input type = "email" class="form-control-plaintext" name = "email" value = "{{$company_email ?? ''}}" data-jqv-required="true">
+                                <input type = "email"  name = "email" value = "{{$company_email ?? ''}}" data-jqv-required="true">
                             </div>
-                            <div class="col-xs-12 col-sm-6 mb-3">
+                             <div class="col-lg-6 mb-4">
                                 <label class="form-label">Password</label>
-                                <input type = "password" class="form-control-plaintext" name = "password" value = "" id = "password" data-jqv-required="true">
+                                <input type = "password"  name = "password" value = "" id = "password" data-jqv-required="true">
                             </div>
-                            <div class="col-xs-12 col-sm-6 mb-3">
+                             <div class="col-lg-6 mb-4">
                                 <label class="form-label">Confirm Password</label>
-                                <input type = "password" class="form-control-plaintext" name = "confirm_password" value = "" id = "confirm_password" data-jqv-required="true">
+                                <input type = "password"  name = "confirm_password" value = "" id = "confirm_password" data-jqv-required="true">
                                 <span id='password-message'></span>
                             </div>
-                            <div class="col-xs-4 col-sm-2 mb-3">
+                             <div class="col-lg-6 mb-4">
                                 <label class="form-label">Phone</label>
-                                <select class="form-control-plaintext select2" name = "dial_code" data-jqv-required="true">
+                                <select class=" select2" name = "dial_code" data-jqv-required="true">
                                     <option value = "">Dial Code</option>
                                     @foreach(dial_codes() as $key => $country)
                                     <option value = "{{$key}}" {{ $key == $dial_code?'selected':'' }}>{{$country}}</option>
                                     @endforeach
                                 </select>
                             </div>
-                            <div class="col-xs-8 col-sm-4 mb-3">
+                             <div class="col-lg-6 mb-4">
                                 <label class="form-label">Number</label>
-                                <input type = "text" class="form-control-plaintext" name = "phone" value = "{{ $phone ?? '' }}" data-jqv-required="true">
+                                <input type = "text"  name = "phone" value = "{{ $phone ?? '' }}" data-jqv-required="true">
                             </div>
 
 
-                            <div class="col-xs-12 col-sm-6 mb-3">
-                                <label class="form-label">Company Status <span class="text-danger">*</span></label>
-                                @if($mode == 'Create')
-                                <select class="form-control-plaintext jqv-input" data-jqv-required="true" name="company_status">
-                                    <option @if($company_status=='active') selected @endif value="active">Active</option>
-                                    <option @if($company_status=='inactive') selected @endif value="inactive">InActive</option>
-                                </select>  
-                                @else                                
-                                    @if($is_approved == 'approved')
-                                    <select class="form-control-plaintext jqv-input" data-jqv-required="true" name="company_status">
-                                        <option @if($company_status=='active') selected @endif value="active">Active</option>
-                                        <option @if($company_status=='inactive') selected @endif value="inactive">InActive</option>
-                                    </select>
-                                    @else
-                                    <input type = "hidden" name="company_status" value = "inactive">
-                                        @php
-                                            $p_status = '';
-                                            $p_status_color = '';
-                                            if($is_approved == 'pending'){
-                                                $a_status = 'Pending';
-                                                $a_status_color = 'secondary';
-                                            }
-                                            else if($is_approved == 'approved'){
-                                                $a_status = 'Approved';
-                                                $a_status_color = 'info';
-                                            }
-                                            else if($is_approved == 'rejected'){
-                                                $a_status = 'Rejected';
-                                                $a_status_color = 'danger';
-                                            }
+                            
 
-                                            $a_statuses = ['pending','approved','rejected'];
-
-                                            $a_html = '';               
-                                            if($is_approved == 'pending'){
-                                                $a_html .= '<div class="dropdown float-left" >';
-                                                $a_html .=            '<button class="btn btn-'.$a_status_color.' dropdown-toggle" type="button" data-toggle="dropdown">
-                                                                '. $a_status.'
-                                                            <span class="caret"></span></button>';
-
-                                                $a_html .=   '<ul class="dropdown-menu">';
-                                                
-                                        
-                                                    $a_html .= '<a class="dropdown-item"
-                                                        href="' . route('company.approve', ['id' => encrypt($id)]) . '"><i
-                                                    class="fa fa-check"></i> Approve</a>';
-
-                                                    $a_html .= '<a class="dropdown-item"
-                                                        href="' . route('company.reject', ['id' => encrypt($id)]) . '"><i
-                                                    class="fa fa-times"></i> Reject</a>';
-                                                
-                                                $a_html .=    '</ul>';
-                                                $a_html .=    '</div>';
-                                            }
-                                            else{
-                                                $a_html = '<span class = "badge badge-'.$a_status_color.'">'.$a_status.'</span>';                    
-                                            }
-                                        @endphp
-                                        {!! $a_html !!}
-                                    @endif
-                                @endif
-                                
-                            </div>
-
-                                <div class="col-md-6 company">
+                                 <div class="col-lg-6 mb-4">
                                     
                                     <label class="form-label">Company Logo <span class="text-danger">*</span></label>
                                     <input type = "file" value="{{ $logo }}" name = "logo" class = "form-control-plaintext" >
@@ -205,19 +151,17 @@
                                     @endif
                                 </div>
                                 
-                                <div class="col-xs-12 col-sm-12 mb-3">
+                                <div class="col-lg-6 mb-4">
                                     <label class="form-label">About Us</label>
-                                    <textarea class="form-control-plaintext" name = "about_us" data-jqv-required="true">{{ $about_us ?? '' }}</textarea>
-                                </div>
-
-                                <div class="col-xs-12 col-sm-6 mb-3">
-                                    <label class="form-label">Moovzy Share %</label>
-                                    <input type = "text" class="form-control-plaintext" name = "admin_share" id = "admin_share" min = "1" max = "100" value = "{{ $admin_share==0 ? 5:$admin_share }}"  data-jqv-required="true">
+                                    <textarea placeholder="Message" style="resize: none;" name = "about_us" id="" cols="30" rows="4"></textarea>
+                                    
                                 </div>
 
                                 
 
-                            <div class="col-md-12">
+                                
+
+                            <div class="col-md-12 mb-4">
                                 <div class="form-group" value = "{{$address ?? ''}}">
 
                                     <x-elements.map-location  
@@ -232,22 +176,25 @@
 
 
                             <div class="col-12">
-                                <button type="submit" class="main-btn primary-btn btn-hover" disabled>
+                                <button type="submit" class="thm-btn w-100" >
                                     Submit
                                 </button>
                             </div>
 
                         </div>
                 </form>
-              </div>
-
-
-
-
-</div>
+    
+                </div>
+                
+            </div>
+        </div>
+    </section>
 @stop
 
 @section('script')
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script src="{{ asset('admin-assets/assets/js/app.js') }}"></script>
+<script src="{{ asset('js/app.js') }}"></script>
 <script>
 
     $(document).on('keyup','#admin_share',function(){
@@ -274,7 +221,9 @@
     $('.all-p').click(function(){
         $(this).siblings('.reader').prop('checked', true);
     });
+    
     App.initFormView();
+   
     let form_in_progress=0;
 
     $('body').off('submit', '#admin_form');
@@ -503,9 +452,7 @@
                         }
                     } else {
                         App.alert(res['message']||'Record saved successfully', 'Success!','success');
-                        setTimeout(function(){
-                            window.location.href = res['oData']['redirect'];
-                        },2500);
+                       
 
                     }
 

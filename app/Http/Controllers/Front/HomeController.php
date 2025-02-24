@@ -9,6 +9,12 @@ use App\Models\Category;
 use App\Models\Webbanner;
 use App\Models\Page;
 use Illuminate\Http\Request;
+use App\Models\Settings;
+use App\Models\Company;
+use App\Models\User;
+use Validator;
+use Hash;
+use Carbon\Carbon;
 
 class HomeController extends Controller
 {
@@ -99,9 +105,10 @@ class HomeController extends Controller
         return response()->json(['success' => true, 'message' => 'Your message has been sent!']);
     }
 
-    public function creatAccount()
+    public function creatAccount($id="")
     {
         $page_heading = 'Company';
+         $page_title = "Create an Account";
         $mode = "Create";
 
         $first_name  = '';
@@ -130,6 +137,306 @@ class HomeController extends Controller
         $site_modules = config('crud.site_modules');
         $operations   = config('crud.operations');
         $route_back = route('company.list');
-        return view('front.company_create',compact('mode', 'page_heading','company_license','id','company_name','first_name','last_name','account_type','company_status','logo','banner','about_us','operations','site_modules','address','latitude','longitude','company_email','dial_code','company_email','phone','categories','is_approved','admin_share','company_share','route_back'));
+        return view('front.company_create',compact('mode', 'page_heading','page_title','company_license','id','company_name','first_name','last_name','account_type','company_status','logo','banner','about_us','operations','site_modules','address','latitude','longitude','company_email','dial_code','company_email','phone','categories','is_approved','admin_share','company_share','route_back'));
+    }
+    
+    public function submit(REQUEST $request){
+        
+        $status     = "0";
+        $message    = "";
+        $o_data     = [];
+        $errors     = [];
+        $o_data['redirect'] = route('company.list');
+        $id = $request->id;
+
+            if($request->account_type == '' || $request->account_type == null){
+                // $message = "Company Already Addded";
+                // $errors['company_name'] = 'Company Already Exists With Same Name';
+                $message = 'Validation error';
+                $errors['account_type'] = 'Account type is required';
+            }else{
+                if($id){
+
+                    if($request->account_type == '0'){
+            
+                        $rules = [
+                            'categories'   => 'required',
+                            'account_type' => 'required',
+                            'first_name' => 'required',
+                            'last_name' => 'required',
+                            'email' => 'required|unique:users,email,'.$id,
+                            'dial_code' => 'required',
+                            'phone' => 'required|unique:users,phone,'.$id,
+                            'address' => 'required',
+                            'latitude' => 'required',
+                            'longitude' => 'required',
+                            'about_us' => 'required',
+                        ];
+                    }else{
+                        $rules = [
+                            'categories'   => 'required',
+                            'account_type' => 'required',
+                            'company_name' => 'required',
+                            'email' => 'required|unique:users,email,'.$id,
+                            'dial_code' => 'required',
+                            'phone' => 'required|unique:users,phone,'.$id,
+                            'address' => 'required',
+                            'latitude' => 'required',
+                            'longitude' => 'required',
+                            'about_us' => 'required',
+                        ];
+                    }
+
+                    $validator = Validator::make($request->all(),$rules);
+            
+                    if ($validator->fails()) {
+                        $status = "0";
+                        $message = "Validation error occured";
+                        $errors = $validator->messages();
+                    }
+                    else {
+
+                        if($request->file("logo") != null || $request->file("company_license") != null || $request->file("banner") != null){
+
+                            $user = User::find($id);
+                            $user->name = $request->company_name ?? ($request->first_name." ".$request->last_name);
+                            $user->email = $request->email;
+                            if($request->password != null){
+                                $user->password = Hash::make($request->password);
+                            }
+                            $user->dial_code = $request->dial_code;
+                            $user->phone = $request->phone;
+                            $user->phone_verified = 1;
+                            $user->role_id = 4;
+                            $user->status = $request->company_status;
+                            $user->address = $request->address;
+                            $user->latitude = $request->latitude;
+                            $user->longitude = $request->longitude;
+                            $user->save();
+
+                            if(!empty($user)){
+                            
+                                $company   = Company::where('user_id',$id)->first();
+                                $company->name    = $request->company_name;
+                                $company->first_name    = $request->first_name;
+                                $company->last_name    = $request->last_name;
+                                $company->account_type  = $request->account_type;
+                                $company->status  = $request->company_status;
+                                $company->about_us  = $request->about_us;
+                                $company->admin_share  =5;
+                                $company->company_share  = ($request->company_share)?$request->company_share:0;
+                                $response = image_upload($request,'comapny','logo');
+                                
+                                if($response['status']){
+                                    $company->logo= $response['link'];
+                                }
+
+                                $response = image_upload($request,'comapny','banner');
+                                
+                                if($response['status']){
+                                    $company->banner = $response['link'];
+                                }
+                                    
+                                $response = image_upload($request,'comapny','company_license');
+                                
+                                if($response['status']){
+                                    $company->company_license= $response['link'];
+                                }
+                                    
+                                $company->save();
+
+                                $selectedCategories = $request->categories;
+                                $allCategories = $company->categories->pluck('id');
+                                if(count($allCategories) > 0){
+                                    $allCategories = $allCategories->toArray();
+                                }else{
+                                    $allCategories = [];
+                                }
+                                
+                                // Filter out unselected categories
+                                $unselectedCategories = array_diff($allCategories, $selectedCategories);
+                               
+                                // Update selected categories
+                                $company->categories()->sync($selectedCategories);
+
+                                // Remove unselected categories
+                                $company->categories()->detach($unselectedCategories);
+                            }
+                        }
+                        else{   
+
+                            $user = User::find($id);
+                            $user->name = $request->company_name ?? ($request->first_name." ".$request->last_name);
+                            $user->email = $request->email;
+                            if($request->password != null){
+                                $user->password = Hash::make($request->password);
+                            }
+                            $user->dial_code = $request->dial_code;
+                            $user->phone = $request->phone;
+                            $user->phone_verified = 1;
+                            $user->role_id = 4;
+                            $user->status = $request->company_status;
+                            $user->address = $request->address;
+                            $user->latitude = $request->latitude;
+                            $user->longitude = $request->longitude;
+                            $user->save();
+
+                            if(!empty($user)){
+                                $company   = Company::where('user_id',$id)->first();
+                                $company->name    = $request->company_name;
+                                $company->first_name    = $request->first_name;
+                                $company->last_name    = $request->last_name;
+                                $company->account_type  = $request->account_type;
+                                $company->about_us  = $request->about_us;
+                                $company->admin_share  = 5;
+                                $company->company_share  = ($request->company_share)?$request->company_share:0;
+                                $company->status  = $request->company_status;
+                                $company->save();     
+
+                                $selectedCategories = $request->categories;
+                                $allCategories = $company->categories->pluck('id');
+                                if(count($allCategories) > 0){
+                                    $allCategories = $allCategories->toArray();
+                                }else{
+                                    $allCategories = [];
+                                }
+
+                                // Filter out unselected categories
+                                $unselectedCategories = array_diff($allCategories, $selectedCategories);
+                               
+                                // Update selected categories
+                                $company->categories()->sync($selectedCategories);
+
+                                // Remove unselected categories
+                                $company->categories()->detach($unselectedCategories);
+                            }
+
+
+                        }
+
+                        $status = "1";
+                        $message = "Company Updated Successfully";
+                    }
+                }else{
+
+                    if($request->account_type == '0'){
+                       
+                        $rules = [
+                            'categories'   => 'required',
+                            'account_type' => 'required',
+                            'first_name' => 'required',
+                            'last_name' => 'required',
+                            'email'     => 'required|unique:users',
+                            'password'  => 'required',
+                            'dial_code' => 'required',
+                            'phone'     => 'required|unique:users',
+                            'address' => 'required',
+                            'latitude' => 'required',
+                            'longitude' => 'required',
+                            'about_us' => 'required',
+                        ];
+
+                    }else{
+
+                        $rules = [
+                            'categories'   => 'required',
+                            'account_type' => 'required',
+                            'company_name' => 'required',
+                            'email'     => 'required|unique:users',
+                            'password'  => 'required',
+                            'dial_code' => 'required',
+                            'phone'     => 'required|unique:users',
+                            'logo' => 'required',
+                            'banner' => 'required',
+                            'company_license' => 'required',
+                            'address' => 'required',
+                            'latitude' => 'required',
+                            'longitude' => 'required',
+                            'about_us' => 'required',
+                        ];
+                    }
+
+                    $validator = Validator::make($request->all(),$rules);
+            
+                    if ($validator->fails()) {
+                        $status = "0";
+                        $message = "Validation error occured";
+                        $errors = $validator->messages();
+                    }
+                    else {
+                        
+                        $user = new User();
+                        $user->name = $request->company_name ?? ($request->first_name." ".$request->last_name);
+                        $user->email = $request->email;
+                        $user->password = Hash::make($request->password);
+                        $user->dial_code = $request->dial_code;
+                        $user->phone = $request->phone;
+                        $user->phone_verified = 1;
+                        $user->role_id = 4;
+                        $user->email_verified_at = Carbon::now();
+                        $user->status ='inactive';
+                        $user->address = $request->address;
+                        $user->latitude = $request->latitude;
+                        $user->longitude = $request->longitude;
+                        $user->save();     
+
+                        if(!empty($user)){
+                            $company   = new Company();
+                            $company->name    = $request->company_name;
+                            $company->first_name    = $request->first_name;
+                            $company->last_name    = $request->last_name;
+                            $company->account_type  = $request->account_type;
+                            $company->status  ='inactive';
+                            $company->about_us  = $request->about_us;
+                            $company->admin_share  = 5;
+                            $company->company_share  = ($request->company_share)?$request->company_share:0;
+                            $company->user_id  = $user->id;
+
+                            if($request->file("logo") != null){
+                                $response = image_upload($request,'comapny','logo');
+                                
+                                if($response['status']){
+                                    $company->logo= $response['link'];
+                                }
+                            }
+
+                            if($request->file("banner") != null){
+                                $response = image_upload($request,'comapny','banner');
+                                
+                                if($response['status']){
+                                    $company->banner= $response['link'];
+                                }
+                            }
+
+                            if($request->file("company_license") != null){
+                                $response = image_upload($request,'comapny','company_license');
+                                
+                                if($response['status']){
+                                    $company->company_license= $response['link'];
+                                }
+                            }
+
+                            $company->save();
+
+                            $selectedCategories = $request->categories;
+                           
+                            $selectedCategories = array_filter($request->categories);
+
+                            $company->categories()->sync($selectedCategories);
+
+                            $status = "1";
+                            $message = "Company Created Successfully";
+                        }
+                        else{
+                            $status = "0";
+                            $message = "Company Could Not Created";
+                        }    
+                    }
+
+                }
+            
+        }
+
+        echo json_encode(['status' => $status, 'errors' => $errors, 'message' => $message, 'oData' => $o_data]);
     }
 }

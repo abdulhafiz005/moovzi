@@ -26,6 +26,7 @@ Route::post('admin/check_login', 'Admin\AuthController@check_login')->name('admi
 Route::get('/admin/logout', 'Admin\AuthController@logout')->name('admin.logout');
 
 Route::get('company/create',[App\Http\Controllers\Front\HomeController::class, 'creatAccount'])->name('company.fornt.create');
+Route::post('company/submit',[App\Http\Controllers\Front\HomeController::class, 'submit'])->name('company.fornt.submit');
 
 
 // socail login page

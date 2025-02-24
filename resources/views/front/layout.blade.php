@@ -176,7 +176,7 @@
                                 <div class="main-menu__right">
                                     <div class="main-menu__right-cart-search">
                                         <div class="main-menu__right-search-box">
-                                            <a href="#!" class="thm-btn search-toggler">For companies</a>
+                                            <a href="{{route('company.fornt.create')}}" class="thm-btn search-toggler">For companies</a>
                                         </div>
                                     </div>
                                 </div>
@@ -546,4 +546,6 @@ $(document).ready(function() {
 
 
 </script>
+@yield('script')
+@stack('js')
 </html>
