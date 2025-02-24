@@ -98,4 +98,38 @@ class HomeController extends Controller
 
         return response()->json(['success' => true, 'message' => 'Your message has been sent!']);
     }
+
+    public function creatAccount()
+    {
+        $page_heading = 'Company';
+        $mode = "Create";
+
+        $first_name  = '';
+        $last_name  = '';
+        $account_type  = '';
+        $company_name  = '';
+        $company_email = '';
+        $dial_code = '';
+        $phone = '';
+        $company_status = '';
+        $address = '';
+        $latitude = '';
+        $longitude = '';
+        $logo= '';
+        $banner = '';
+        $about_us = '';
+        $company_license= '';
+        $categories = [];
+        $permissions= [];
+        $is_approved = '';
+        $datamain = Settings::find('1');
+        
+        $admin_share = $datamain->service_charge;
+        $company_share = '';
+       
+        $site_modules = config('crud.site_modules');
+        $operations   = config('crud.operations');
+        $route_back = route('company.list');
+        return view('front.company_create',compact('mode', 'page_heading','company_license','id','company_name','first_name','last_name','account_type','company_status','logo','banner','about_us','operations','site_modules','address','latitude','longitude','company_email','dial_code','company_email','phone','categories','is_approved','admin_share','company_share','route_back'));
+    }
 }

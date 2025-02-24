@@ -25,6 +25,8 @@ Route::get('/admin', 'Admin\AuthController@login')->name('admin.login');
 Route::post('admin/check_login', 'Admin\AuthController@check_login')->name('admin.check_login');
 Route::get('/admin/logout', 'Admin\AuthController@logout')->name('admin.logout');
 
+Route::get('company/create',[App\Http\Controllers\Front\HomeController::class, 'creatAccount'])->name('company.fornt.create');
+
 
 // socail login page
 Route::get('/login', 'User\SocailLoginController@userLogin')->name('user.login');
