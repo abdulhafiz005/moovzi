@@ -2,6 +2,45 @@
 @section('header')
     <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
      <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet"/>
+     <style>
+         .select2-container--default .select2-selection--single {
+            border: 1px solid #eee;
+            border-radius: 5px;
+            padding: 3px 20px;
+            height: 56px;
+            border-color: #d1d2e1;
+            background-color: #f8f8f8;
+            font-size: 15px;
+            font-weight: 600;
+        }
+        .select2-container--default .select2-selection--single .select2-selection__rendered {
+            line-height: 50px;
+        }
+        .select2-container--default .select2-selection--single .select2-selection__arrow {
+            height: 50px;
+        }
+        .select2-container--default .select2-selection--multiple {
+            border: 1px solid #eee;
+            border-radius: 5px;
+            padding: 3px 20px;
+            min-height: 56px;
+            /*color: #ababab;*/
+            border-color: #d1d2e1;
+            background-color: #f8f8f8;
+            font-size: 15px;
+            font-weight: 600;
+        }
+        .form-control-plaintext{
+            border: 1px solid #d1d2e1;
+            background-color: #f8f8f8;
+        }
+        input.form-control-plaintext::file-selector-button {
+          font-weight: bold;
+          padding: 0.5em;
+          border: thin solid grey;
+          border-radius: 3px;
+        }
+     </style>
 @stop
 @section('content')
  <!--Page Header Start-->
@@ -39,8 +78,8 @@
                     
                         <div class="row">
                             <div class="col-lg-6 mb-4">
-                                  <label>Categories</label>
-                            <select class=" select2" name = "categories[]" data-jqv-required="true" multiple >
+                                  <label class="form-label" >Categories</label>
+                            <select class=" select2 w-100" name = "categories[]" data-jqv-required="true" multiple >
                                 <option value = "">Select Categories</option>
                                 @foreach(get_categories() as $category)
                                     <option value = "{{$category->id}}" {{in_array($category->id,$categories)?'selected':''}}>{{$category->name}}</option>
@@ -55,7 +94,7 @@
                         
                         
                         <div class="col-lg-6 mb-4">
-                                <label>First Name<span class="text-danger">*</span> </label>
+                                <label class="form-label" >First Name<span class="text-danger">*</span> </label>
                                 <input
                                     type="text"
                                     class="" data-jqv-required="true"
@@ -107,23 +146,30 @@
                                 <span id='password-message'></span>
                             </div>
                              <div class="col-lg-6 mb-4">
-                                <label class="form-label">Phone</label>
-                                <select class=" select2" name = "dial_code" data-jqv-required="true">
-                                    <option value = "">Dial Code</option>
-                                    @foreach(dial_codes() as $key => $country)
-                                    <option value = "{{$key}}" {{ $key == $dial_code?'selected':'' }}>{{$country}}</option>
-                                    @endforeach
-                                </select>
+                                        <label class="form-label">Phone</label>
+                                 <div class="row">
+                                     <div class="col-lg-4 col-5 pe-0">
+                                        <select class=" select2 w-100" name = "dial_code" data-jqv-required="true">
+                                            <option value = "">Dial Code</option>
+                                            @foreach(dial_codes() as $key => $country)
+                                            <option value = "{{$key}}" {{ $key == $dial_code?'selected':'' }}>{{$country}}</option>
+                                            @endforeach
+                                        </select>
+                                     </div>
+                                     <div class="col-lg-8 col-7">
+                                        <input type = "text" placeholder="Number"  name = "phone" value = "{{ $phone ?? '' }}" data-jqv-required="true">
+                                     </div>
+                                 </div>
                             </div>
-                             <div class="col-lg-6 mb-4">
-                                <label class="form-label">Number</label>
-                                <input type = "text"  name = "phone" value = "{{ $phone ?? '' }}" data-jqv-required="true">
-                            </div>
+                            <!-- <div class="col-lg-6 mb-4">-->
+                            <!--    <label class="form-label">Number</label>-->
+                            <!--    <input type = "text"  name = "phone" value = "{{ $phone ?? '' }}" data-jqv-required="true">-->
+                            <!--</div>-->
 
 
                             
 
-                                 <div class="col-lg-6 mb-4">
+                                 <div class="col-lg-4 col-md-6 mb-4">
                                     
                                     <label class="form-label">Company Logo <span class="text-danger">*</span></label>
                                     <input type = "file" value="{{ $logo }}" name = "logo" class = "form-control-plaintext" >
@@ -133,7 +179,7 @@
                                 </div>
 
 
-                                <div class="col-md-6 mb-3 company">
+                                <div class="col-lg-4 col-md-6 mb-3 company">
                                     
                                     <label class="form-label">Company License <span class="text-danger">*</span></label>
                                     <input type = "file" name = "company_license" class = "form-control-plaintext" >
@@ -142,7 +188,7 @@
                                     @endif
                                 </div>
 
-                                <div class="col-md-6 company">
+                                <div class="col-lg-4 col-md-6 company">
                                     
                                     <label class="form-label">Company Banner <span class="text-danger">*</span></label>
                                     <input type = "file"  name = "banner" class = "form-control-plaintext" >
@@ -151,7 +197,7 @@
                                     @endif
                                 </div>
                                 
-                                <div class="col-lg-6 mb-4">
+                                <div class="col-lg-12 mb-4">
                                     <label class="form-label">About Us</label>
                                     <textarea placeholder="Message" style="resize: none;" name = "about_us" id="" cols="30" rows="4"></textarea>
                                     
@@ -175,8 +221,8 @@
                             </div>    
 
 
-                            <div class="col-12">
-                                <button type="submit" class="thm-btn w-100" >
+                            <div class="col-12 text-center">
+                                <button type="submit" style="width:230px;" class="thm-btn" >
                                     Submit
                                 </button>
                             </div>

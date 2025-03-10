@@ -1,0 +1,20 @@
+[05-Feb-2025 18:00:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Kernel.php on line 7
+[07-Feb-2025 10:05:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Kernel.php on line 7
+[12-Feb-2025 14:52:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Kernel.php on line 7
+[19-Feb-2025 10:59:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Kernel.php on line 7
+[10-Mar-2025 15:57:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Kernel.php on line 7

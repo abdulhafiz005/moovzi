@@ -1,0 +1,52 @@
+[02-Feb-2025 22:16:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14
+[05-Feb-2025 18:20:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14
+[06-Feb-2025 11:24:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14
+[16-Feb-2025 08:04:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14
+[17-Feb-2025 17:21:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14
+[17-Feb-2025 18:20:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14
+[18-Feb-2025 05:55:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14
+[18-Feb-2025 09:17:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14
+[19-Feb-2025 22:31:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14
+[20-Feb-2025 10:13:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14
+[25-Feb-2025 15:28:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14
+[07-Mar-2025 13:05:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14
+[09-Mar-2025 17:57:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14

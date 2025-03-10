@@ -272,12 +272,12 @@ label {
 input {
     width: 100%;
     outline: none;
-    border: 1px solid #eee;
+    border: 1px solid #d1d2e1;
     border-radius: 5px;
     padding: 3px 20px;
     height: 56px;
     color: #ababab;
-    border-color: #f8f8f8;
+    border-color: #d1d2e1;
     background-color: #f8f8f8;
     font-size: 15px;
     font-weight: 600;
@@ -287,12 +287,12 @@ input {
 textarea {
     width: 100%;
     outline: none;
-    border: 1px solid #eee;
+    border: 1px solid #d1d2e1;
     border-radius: 5px;
     padding: 3px 20px;
     /* height: 56px; */
     color: #ababab;
-    border-color: #f8f8f8;
+    border-color: #d1d2e1;
     background-color: #f8f8f8;
     font-size: 15px;
     font-weight: 600;

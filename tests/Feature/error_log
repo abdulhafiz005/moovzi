@@ -1,0 +1,24 @@
+[27-Jan-2025 02:25:20 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php on line 8
+[07-Feb-2025 10:17:43 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php on line 8
+[09-Feb-2025 10:49:06 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php on line 8
+[15-Feb-2025 12:39:08 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php on line 8
+[21-Feb-2025 20:11:03 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php on line 8
+[08-Mar-2025 15:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php on line 8

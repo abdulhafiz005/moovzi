@@ -1,0 +1,28 @@
+[25-Feb-2025 09:14:06 UTC] PHP Fatal error:  Uncaught Error: Class "App\Models\ContactusSetting" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/cms/pages/contactus.blade.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/cms/pages/contactus.blade.php on line 24
+[25-Feb-2025 09:14:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Models\AboutusPageSetting" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/cms/pages/requestjoin.blade.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/cms/pages/requestjoin.blade.php on line 24
+[25-Feb-2025 09:14:22 UTC] PHP Fatal error:  Uncaught Error: Class "App\Models\AboutusPageSetting" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/cms/pages/aboutus.blade.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/cms/pages/aboutus.blade.php on line 24
+[05-Mar-2025 06:11:15 UTC] PHP Fatal error:  Uncaught Error: Class "App\Models\AboutusPageSetting" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/cms/pages/aboutus.blade.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/cms/pages/aboutus.blade.php on line 24
+[05-Mar-2025 06:11:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Models\ContactusSetting" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/cms/pages/contactus.blade.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/cms/pages/contactus.blade.php on line 24
+[05-Mar-2025 06:11:19 UTC] PHP Fatal error:  Uncaught Error: Class "App\Models\AboutusPageSetting" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/cms/pages/requestjoin.blade.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/cms/pages/requestjoin.blade.php on line 24
+[09-Mar-2025 17:54:44 UTC] PHP Fatal error:  Uncaught Error: Class "App\Models\AboutusPageSetting" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/cms/pages/requestjoin.blade.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/cms/pages/requestjoin.blade.php on line 24

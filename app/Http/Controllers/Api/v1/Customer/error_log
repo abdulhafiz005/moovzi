@@ -1,0 +1,4 @@
+[03-Mar-2025 13:43:57 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Api/v1/Customer/BookingController.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Api/v1/Customer/BookingController.php on line 26

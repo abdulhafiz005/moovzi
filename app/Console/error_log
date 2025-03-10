@@ -1,0 +1,40 @@
+[25-Jan-2025 04:27:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php on line 8
+[07-Feb-2025 10:09:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php on line 8
+[09-Feb-2025 11:06:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php on line 8
+[15-Feb-2025 08:55:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php on line 8
+[18-Feb-2025 22:03:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php on line 8
+[20-Feb-2025 18:02:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php on line 8
+[20-Feb-2025 18:52:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php on line 8
+[20-Feb-2025 22:02:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php on line 8
+[23-Feb-2025 06:01:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php on line 8
+[09-Mar-2025 13:56:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php on line 8
