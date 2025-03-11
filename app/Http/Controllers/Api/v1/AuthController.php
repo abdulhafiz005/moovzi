@@ -341,9 +341,9 @@ class AuthController extends Controller
         }
         
         if (config('global.server_mode') == 'local') {
-            \Artisan::call('update:firebase_node ' . $user->id);
+        //    \Artisan::call('update:firebase_node ' . $user->id);
         } else {
-            exec("php " . base_path() . "/artisan update:firebase_node " . $user->id . " > /dev/null 2>&1 & ");
+        //    exec("php " . base_path() . "/artisan update:firebase_node " . $user->id . " > /dev/null 2>&1 & ");
         }
         return response()->json([
             'status' => "1",
@@ -587,9 +587,9 @@ class AuthController extends Controller
             $user->user_access_token = $token;
             $user->save();
             if (config('global.server_mode') == 'local') {
-                \Artisan::call('update:firebase_node ' . $user->id);
+            //    \Artisan::call('update:firebase_node ' . $user->id);
             } else {
-                exec("php " . base_path() . "/artisan update:firebase_node " . $user->id . " > /dev/null 2>&1 & ");
+             //   exec("php " . base_path() . "/artisan update:firebase_node " . $user->id . " > /dev/null 2>&1 & ");
             }
 
             $uname = $user->name ?? $user->first_name . ' ' . $user->last_name;
