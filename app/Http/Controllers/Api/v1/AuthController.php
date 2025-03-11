@@ -489,7 +489,7 @@ class AuthController extends Controller
             'status' => "1",
             // 'message' => trans('validation.registration_successful_please_verify_email'),
             'message' => "Registration Successful please verify your Mobile",
-            'user' =>is_array($TempUser)? convert_all_elements_to_string($TempUser):'',
+            'user' =>is_array($TempUser)? convert_all_elements_to_string($TempUser):$TempUser,
             // 'access_token' => $token,
         ], 201);
     }
