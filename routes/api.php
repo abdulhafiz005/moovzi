@@ -242,7 +242,7 @@ Route::namespace('App\Http\Controllers\Api\v1')->prefix("v1")->name("api.v1.")->
   Route::post('previous_moda_list', 'ModaController@previous_moda_list');
 });
 
-Route::namespace('App\Http\Controllers\Api\v1')->prefix("v1/auth")->name("api.v1.auth")->group(function () {
+Route::namespace('Api\v1')->prefix("v1/auth")->name("api.v1.auth")->group(function () {
   Route::post('signup', 'AuthController@signup')->name('signup');
   Route::post('resend_code', 'AuthController@resend_code')->name('resend_code');
   Route::post('confirm_code', 'AuthController@confirm_code')->name('confirm_code');

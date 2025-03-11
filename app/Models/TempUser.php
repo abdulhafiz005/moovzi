@@ -9,5 +9,5 @@ class TempUser extends Model
 {
     use HasFactory;
     protected $table = 'temp_users';
-    protected $primaryKey = 'temp_user_id';
+    protected $primaryKey = 'id';
 }

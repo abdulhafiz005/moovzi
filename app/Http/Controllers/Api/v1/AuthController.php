@@ -364,8 +364,7 @@ class AuthController extends Controller
             'dial_code' => 'required',
             'phone' => 'required',
             'device_type' => 'required',
-            'fcm_token' => 'required',
-            'trade_license'=>'required'
+            'fcm_token' => 'required'
         ];
         if($request->is_social!=1){
             $rules[ 'password']=  'required';
@@ -440,7 +439,9 @@ class AuthController extends Controller
         $TempUser = $TempUser ? $TempUser : new TempUser();
         $otps=get_otp();
         // Upload files
+        if($request->file('trade_license')){
         $tradeLicensePath = $request->file('trade_license')->store('uploads/trade_licenses', 'public');
+        }
         $TempUser->fill([
             'first_name' => $request->first_name,
             'last_name' => $request->last_name,
@@ -459,29 +460,10 @@ class AuthController extends Controller
             'role_id' => $request->role_id, // 3 for customer and 4 business
             'phone_verified' => 0,
             'active' => 1,
-            'trade_license' => $tradeLicensePath
+            'trade_license' => ($request->file('trade_license'))?$tradeLicensePath:''
         ]);
 
         $TempUser->save();
-
-        // if(isset($request->device_cart_id) && $request->device_cart_id){
-        //     \App\Models\Cart::where('device_cart_id',$request->device_cart_id)->update(['user_id'=>$user->id]);
-        // }
-
-        // $fb_user_refrence = $this->database->getReference('Users/')
-        //     ->push([
-        //         'fcm_token' => $user->fcm_token,
-        //         'name' => $user->name,
-        //         'email' => $user->email,
-        //         'user_id' => $user->id,
-        //         'user_image' => $user->user_image,
-        //     ]);
-        // $user->firebase_user_key = $fb_user_refrence->getKey();
-        // $tokenResult = $user->createToken('Personal Access Token')->accessToken;
-        // $token = $tokenResult->token;
-        // $tokenResult->expires_at = Carbon::now()->addWeeks(100);        
-        // $user->user_access_token = $token;        
-        // $user->save();
 
 
         $mobile = $request->dial_code . $request->phone;
