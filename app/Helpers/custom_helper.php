@@ -23,6 +23,13 @@ if (! function_exists('get_storage_path') ) {
         return '';
     }
 }
+if (!function_exists('get_otp')) {
+    function get_otp()
+    {
+        return generate_otp();
+    }
+}
+
 if (! function_exists('get_uploaded_image_url') ) {
     function get_uploaded_image_url( $filename='', $dir='', $default_file='placeholder.png' )
     {
