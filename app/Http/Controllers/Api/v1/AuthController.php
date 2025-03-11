@@ -702,32 +702,28 @@ class AuthController extends Controller
 
             $user = User::where('email', $TempUser->email)->where('phone', $TempUser->phone)->first();
             $user = $user ? $user : new User();
-            $role='customer';
-            if(!empty($tempUser->id_card)){
-                $role='owner';
-            }
-            $is_social=$TempUser->password?0:1;
-            $user->fill([
-                'first_name' => $TempUser->first_name,
-                'last_name' => $TempUser->last_name,
-                'name' => $TempUser->first_name . ' ' . $TempUser->last_name,
-                'email' => $TempUser->email,
-                'phone' => $TempUser->phone ?? '',
-                'dial_code' => $TempUser->dial_code ?? '',
-                'email_verified_at' => Carbon::now(),
-                'email_verified' => 1,
-                'user_device_type' => $TempUser->user_device_type,
-                'user_device_token' => $TempUser->user_device_token,
-                'password' => $TempUser->password,
-                'user_phone_otp' => '',
-                'user_email_otp' => '',
-                'id_card' => $TempUser->id_card,
-                'role' => 'owner',
-                'trade_license' => $TempUser->trade_license,
-                'phone_verified' => 1,
-                'active' => 1,
-                'is_social' => $is_social,
-            ]);
+            
+                $is_social=$TempUser->password?0:1;
+            
+                $user->first_name= $TempUser->first_name;
+                 $user->last_name= $TempUser->last_name;
+                 $user->name= $TempUser->first_name . ' ' . $TempUser->last_name;
+                 $user->email= $TempUser->email;
+                 $user->phone= $TempUser->phone ?? '';
+                 $user->dial_code= $TempUser->dial_code ?? '';
+                 $user->email_verified_at= Carbon::now();
+                 $user->email_verified= 1;
+                 $user->user_device_type= $TempUser->user_device_type;
+                 $user->user_device_token= $TempUser->user_device_token;
+                 $user->password= $TempUser->password;
+                 $user->user_phone_otp= '';
+                 $user->user_email_otp= '';
+                 $user->role_id= $TempUser->role;
+                 $user->trade_license= $TempUser->trade_license;
+                 $user->phone_verified= 1;
+                 $user->active= 1;
+                 $user->is_social= $is_social;
+            
 
             $user->save();
 
