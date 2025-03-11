@@ -457,7 +457,7 @@ class AuthController extends Controller
             'password' => bcrypt($request->password),
             'user_phone_otp' => (string)$otps,
             'user_email_otp' => (string)$otps,
-            'role_id' => $request->role_id, // 3 for customer and 4 business
+            'role' => $request->role_id, // 2 for customer and 3 business
             'phone_verified' => 0,
             'active' => 1,
             'trade_license' => ($request->file('trade_license'))?$tradeLicensePath:''
