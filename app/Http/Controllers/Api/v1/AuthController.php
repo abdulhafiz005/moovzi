@@ -138,7 +138,7 @@ class AuthController extends Controller
             ], 200);
             } else {
                 $o_data['user']=(object) array();
-                return response()->json(['oData' => $o_data,'status' => "0", 'error' => (object) array(), 'message' => trans('validation.invalid_credentials')], 200);
+                return response()->json(['oData' => $o_data,'status' => "0", 'error' => (object) array(), 'message' => trans('invalid credentials')], 200);
             }
         } else {
             return response()->json(['status' => "0", 'error' => (object) array(), 'message' => trans('validation.invalid_credentials'), 'user' => null], 200);
