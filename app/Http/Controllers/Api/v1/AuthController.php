@@ -137,7 +137,7 @@ class AuthController extends Controller
                 'message' => "To Sign in Successful please verify your Mobile otp",
             ], 200);
             } else {
-                $o_data['user']=[];
+                $o_data['user']=(object) array();
                 return response()->json(['oData' => $o_data,'status' => "0", 'error' => (object) array(), 'message' => trans('validation.invalid_credentials')], 200);
             }
         } else {
