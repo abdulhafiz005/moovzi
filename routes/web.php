@@ -28,6 +28,10 @@ Route::get('/admin/logout', 'Admin\AuthController@logout')->name('admin.logout')
 Route::get('company/create',[App\Http\Controllers\Front\HomeController::class, 'creatAccount'])->name('company.fornt.create');
 Route::post('company/submit',[App\Http\Controllers\Front\HomeController::class, 'submit'])->name('company.fornt.submit');
 
+//vendor auth routes
+Route::get('/vendor', 'Vendor\AuthController@login')->name('vendor.login');
+Route::post('vendor/check_login', 'Vendor\AuthController@check_login')->name('vendor.check_login');
+Route::get('/vendor/logout', 'Vendor\AuthController@logout')->name('vendor.logout');
 
 // socail login page
 Route::get('/login', 'User\SocailLoginController@userLogin')->name('user.login');
