@@ -113,7 +113,7 @@ class AuthController extends Controller
             ], 200);
         }
         $lemail = strtolower($request->email);
-        $user = User::whereRaw("LOWER(email) = '$lemail'")->where('deleted', 0)->first();
+        $user = User::whereRaw("LOWER(email) = '$lemail'")->first();
         if ($user != null) {
             if (Hash::check($request->password, $user->password)) {
                 $msg = '';
