@@ -90,7 +90,7 @@ class BookingController extends Controller
         $booking->booking_number="#MZ-".$formattedNumber;
         $booking->save();
       
-        $users['booking'] = convert_all_elements_to_string($booking);
+        $o_data['booking'] = convert_all_elements_to_string($booking);
 
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
         
