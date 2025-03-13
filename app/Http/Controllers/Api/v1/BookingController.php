@@ -109,7 +109,6 @@ class BookingController extends Controller
         $rules = [
             'access_token' => 'required',
             'booking_id'=>'required',
-            'category_id' => 'required',
             'move_out_date' => 'required',
             'city_from' => 'required',
             'area_from' => 'required',
