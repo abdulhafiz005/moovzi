@@ -17,3 +17,7 @@ Route::get('bookings/view/{id}','Vendor\BookingController@view')->name('vendor.b
 //Earnings
 Route::get('earnings/list','Vendor\EarningController@index')->name('vendor.earnings.list');
 Route::match(['get', 'post'], 'bookings/get_earning_list/{from?}/{to?}', 'Vendor\EarningController@getearningList')->name('vendor.getearningList');
+
+//Vendor
+Route::get('profile','Vendor\CompaniesController@create')->name('vendor.profile.edit');
+Route::post('profile/submit','Vendor\CompaniesController@submit')->name('vendor.profile.submit');
