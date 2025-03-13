@@ -250,6 +250,9 @@ Route::namespace('Api\v1')->prefix("v1/auth")->name("api.v1.auth")->group(functi
   Route::post('mobile_login', 'AuthController@mobile_login')->name('mobile_login');
   Route::post('social_login', 'AuthController@social_login')->name('social_login');
 
+  Route::post('create_domastic_booking', 'BookingController@createDomasticBooking')->name('create_domastic_booking');
+  
+
   Route::post('resend_phone_code', 'AuthController@resend_phone_code')->name('resend_phone_code');
   Route::post('confirm_phone_code', 'AuthController@confirm_phone_code')->name('confirm_phone_code');
   Route::post('delete_user', 'AuthController@delete_account')->name('delete_user');

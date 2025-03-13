@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Http\Controllers\Api\v1\Customer;
+namespace App\Http\Controllers\Api\v1;
 
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
@@ -9,6 +9,8 @@ use App\Models\Company;
 use App\Models\TruckType;
 use App\Models\DriverDetail;
 use App\Models\Booking;
+use App\Models\BookingHomeRelocation;
+use App\Models\BookingPicture;
 use App\Models\BookingQoute;
 use App\Models\Deligate;
 use Validator;
@@ -40,9 +42,134 @@ class BookingController extends Controller
      *
      * @return \Illuminate\Http\Response
      */
-    public function create()
+    public function createDomasticBooking(Request $request)
     {
-        //
+
+        $status = "1";
+        $message = "Booking Created";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            'category_id' => 'required',
+            'move_out_date' => 'required',
+            'move_in_date' => 'required',
+            'city_from' => 'required',
+            'city_to' => 'required',
+            'area_from' => 'required',
+            'area_to' => 'required',
+            'building_from_name' => 'required',
+            'building_to_name' => 'required',
+            'address_from' => 'required',
+            'address_to' => 'required',
+            'latitude_from' => 'required',
+            'latitude_to' => 'required',
+            'longitude_from' => 'required',
+            'longitude_to' => 'required',
+            'property_from_type' => 'required',
+            'property_to_type' => 'required',
+            'no_of_bedrooms_from' => 'required',
+            'no_of_bedrooms_to' => 'required',
+            'details_of_items_to_be_excluded' => 'required',
+            'handyman_services_to_dismantle' => 'required',
+            'handyman_services_to_assemble' => 'required',
+            'include_insurance' => 'required',
+            'extra_details_from' => 'required',
+            'extra_details_to' => 'required',
+            'building_from_no' => 'required',
+            'building_to_no' => 'required',
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+        $user = User::where(['user_access_token' => $request->access_token])->first();
+        if (!$user) {
+            
+            return response()->json([
+                'status' => "0",
+                'message' => 'User Session Expired',
+                'oData' => [],
+                'errors' => (object) [],
+            ]);
+        }
+        
+        $booking = new Booking();
+        $booking->category_id=$request->category_id;
+        $booking->sender_id=$user->id;
+        $booking->admin_response='pending';
+        $booking->status='customer_requested';
+        $booking->is_paid='no';
+        $booking->save();
+        
+        $formattedNumber = str_pad($booking->id, 6, '0', STR_PAD_LEFT);
+        $booking->booking_number="#MZ-".$formattedNumber;
+        $booking->save();
+
+        $relocation=new BookingHomeRelocation;
+        $relocation->booking_id=$booking->id;
+        $relocation->move_out_date=$booking->move_out_date;
+        $relocation->move_in_date=$request->move_in_date;
+        $relocation->city_from=$request->city_from;
+        $relocation->city_to=$request->city_to;
+        $relocation->area_from=$request->area_from;
+        $relocation->area_to=$request->area_to;
+        $relocation->building_from_name=$request->building_from_name;
+        $relocation->building_to_name=$request->building_to_name;
+        $relocation->address_from=$request->address_from;
+        $relocation->address_to=$request->address_to;
+        $relocation->latitude_from=$request->latitude_from;
+        $relocation->latitude_to=$request->latitude_to;
+        $relocation->longitude_from=$request->longitude_from;
+        $relocation->longitude_to=$request->longitude_to;
+        $relocation->property_from_type=$request->property_from_type;
+        $relocation->property_to_type=$request->property_to_type;
+        $relocation->no_of_bedrooms_from=$request->no_of_bedrooms_from;
+        $relocation->no_of_bedrooms_to=$request->no_of_bedrooms_to;
+        $relocation->details_of_items_to_be_excluded=$request->details_of_items_to_be_excluded;
+        $relocation->handyman_services_to_dismantle=$request->handyman_services_to_dismantle;
+        $relocation->handyman_services_to_assemble=$request->handyman_services_to_assemble;
+        $relocation->include_insurance=$request->include_insurance;
+        $relocation->extra_details_from=$request->extra_details_from;
+        $relocation->extra_details_to=$request->extra_details_to;
+        $relocation->building_from_no=$request->building_from_no;
+        $relocation->building_to_no=$request->building_to_no;
+        $relocation->save(); 
+
+        if ($request->hasFile('pictures')) {
+            foreach ($request->file('pictures') as $file) {
+                if ($file->isValid()) {
+                    // Retrieve the original file name
+                    $originalName = $file->getClientOriginalName();
+                    
+                    // Store the file
+                    $tradeLicensePath = $file->store('booking_pictures', 'public');
+
+                    $picture = new BookingPicture;
+                    $picture->booking_id=$booking->id;
+                    $picture->picture=$originalName;
+
+                    $picture->save();
+        
+                    // You can now save $tradeLicensePath and $originalName to your database or perform other actions
+                }
+            }
+        }
+        return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+        
+        
+
+       
     }
 
     /**
