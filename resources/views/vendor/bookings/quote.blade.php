@@ -17,6 +17,7 @@
                         <div class="row">
 
                             <div class="col--12 col-sm-6 individual">
+                                <div class="form-group">
                                     <label class="form-label" for="bs-validation-name">Quote Amount<span class="text-danger">*</span> </label>
                                     <input
                                         type="number"
@@ -26,7 +27,7 @@
                                         id="quote_amount"
                                         name="quote_amount"
                                     />
-
+                                </div>
                             </div>
 
                             <input type="hidden" name="booking_id" value="{{$id}}">
