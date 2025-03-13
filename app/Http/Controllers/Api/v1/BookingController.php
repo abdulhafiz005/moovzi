@@ -181,7 +181,55 @@ class BookingController extends Controller
 
        
     }
+    public function deleteImage(Request $request){
+        $status = "1";
+        $message = "Booking Created";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            'image_id' => 'required',
+            
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
 
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+        $user = User::where(['user_access_token' => $request->access_token])->first();
+        if (!$user) {
+            
+            return response()->json([
+                'status' => "0",
+                'message' => 'User Session Expired',
+                'oData' => [],
+                'errors' => (object) [],
+            ]);
+        }
+        
+
+        $picture = BookingPicture::find($request->image_id);
+        $request->booking_id=$picture->booking_id;
+        $picture->delete();
+        $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
+        $booking = Booking::find($request->booking_id);
+        $relocation=BookingHomeRelocation::where('booking_id',$request->booking_id)->first();
+        $o_data['booking'] = convert_all_elements_to_string($booking);
+        $o_data['domastic_booking'] = convert_all_elements_to_string($relocation);
+        $o_data['pictures']=convert_all_elements_to_string($pictures);
+        return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+        
+
+    }
     public function createDomasticBookingStep3(Request $request)
     {
 

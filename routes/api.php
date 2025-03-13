@@ -247,6 +247,8 @@ Route::post('create_domastic_booking_step1', 'BookingController@createDomasticBo
 Route::post('create_domastic_booking_step2', 'BookingController@createDomasticBookingStep2')->name('create_domastic_booking_step2');
 Route::post('create_domastic_booking_step3', 'BookingController@createDomasticBookingStep3')->name('create_domastic_booking_step3');
 Route::post('create_domastic_booking_step4', 'BookingController@createDomasticBookingStep4')->name('create_domastic_booking_step4');
+Route::post('delete_image', 'BookingController@deleteImage')->name('delete_image');
+
 });
 Route::namespace('Api\v1')->prefix("v1/auth")->name("api.v1.auth")->group(function () {
   Route::post('signup', 'AuthController@signup')->name('signup');
