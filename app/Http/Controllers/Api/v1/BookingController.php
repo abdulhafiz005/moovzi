@@ -75,7 +75,6 @@ class BookingController extends Controller
             'handyman_services_to_assemble' => 'required',
             'include_insurance' => 'required',
             'extra_details_from' => 'required',
-            'extra_details_to' => 'required',
             'building_from_no' => 'required',
             'building_to_no' => 'required',
         ];        
