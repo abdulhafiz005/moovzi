@@ -242,7 +242,7 @@ Route::namespace('App\Http\Controllers\Api\v1')->prefix("v1")->name("api.v1.")->
   Route::post('previous_moda_list', 'ModaController@previous_moda_list');
 });
 
-Route::namespace('Api\v1')->prefix("v1/auth")->group(function () {
+Route::namespace('Api\v1')->prefix("v1")->name("api.v1")->group(function () {
 Route::post('create_domastic_booking_step1', 'BookingController@createDomasticBookingStep1')->name('create_domastic_booking_step1');
 Route::post('create_domastic_booking_step2', 'BookingController@createDomasticBookingStep2')->name('create_domastic_booking_step2');
 Route::post('create_domastic_booking_step3', 'BookingController@createDomasticBookingStep3')->name('create_domastic_booking_step3');
