@@ -42,6 +42,47 @@ class BookingController extends Controller
      *
      * @return \Illuminate\Http\Response
      */
+
+     public function createDomasticBookingStep5(Request $request)
+     {
+        $status = "1";
+        $message = "Booking Created";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            'booking_id' => 'required',
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+        $user = User::where(['user_access_token' => $request->access_token])->first();
+        if (!$user) {
+            
+            return response()->json([
+                'status' => "0",
+                'message' => 'User Session Expired',
+                'oData' => [],
+                'errors' => (object) [],
+            ]);
+        }
+        
+        $booking =Booking::find($request->booking_id);
+        $booking->admin_response='pending';
+        $booking->save();
+
+     }
     public function createDomasticBookingStep1(Request $request)
     {
 
@@ -81,7 +122,7 @@ class BookingController extends Controller
         $booking = new Booking();
         $booking->category_id=$request->category_id;
         $booking->sender_id=$user->id;
-        $booking->admin_response='pending';
+        $booking->admin_response='not_completed';
         $booking->status='customer_requested';
         $booking->is_paid='no';
         $booking->save();
