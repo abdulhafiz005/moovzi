@@ -75,6 +75,7 @@ class BookingController extends Controller
             'handyman_services_to_assemble' => 'required',
             'include_insurance' => 'required',
             'extra_details_from' => 'required',
+            'extra_details_to' => 'required',
             'building_from_no' => 'required',
             'building_to_no' => 'required',
         ];        
@@ -114,10 +115,11 @@ class BookingController extends Controller
         $formattedNumber = str_pad($booking->id, 6, '0', STR_PAD_LEFT);
         $booking->booking_number="#MZ-".$formattedNumber;
         $booking->save();
-
+      
         $relocation=new BookingHomeRelocation;
         $relocation->booking_id=$booking->id;
-        $relocation->move_out_date=$booking->move_out_date;
+        $relocation->category_id=$booking->category_id;
+        $relocation->move_out_date=$request->move_out_date;
         $relocation->move_in_date=$request->move_in_date;
         $relocation->city_from=$request->city_from;
         $relocation->city_to=$request->city_to;
@@ -145,25 +147,24 @@ class BookingController extends Controller
         $relocation->building_to_no=$request->building_to_no;
         $relocation->save(); 
 
-        if ($request->hasFile('pictures')) {
+       if ($request->hasFile('pictures')) {
             foreach ($request->file('pictures') as $file) {
                 if ($file->isValid()) {
-                    // Retrieve the original file name
-                    $originalName = $file->getClientOriginalName();
+                    // Store the file and get the path
+                    $storedPath = $file->store('booking_pictures', 'public');
                     
-                    // Store the file
-                    $tradeLicensePath = $file->store('booking_pictures', 'public');
-
-                    $picture = new BookingPicture;
-                    $picture->booking_id=$booking->id;
-                    $picture->picture=$originalName;
-
-                    $picture->save();
+                    // Extract the filename from the stored path
+                    $storedFilename = basename($storedPath);
         
-                    // You can now save $tradeLicensePath and $originalName to your database or perform other actions
+                    // Create a new BookingPicture record
+                    $picture = new BookingPicture;
+                    $picture->booking_id = $booking->id;
+                    $picture->picture = $storedFilename;
+                    $picture->save();
                 }
             }
         }
+
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
         
         
