@@ -155,6 +155,7 @@ class BookingController extends Controller
         $relocation->booking_id=$booking->id;
         $relocation->category_id=$booking->category_id;
         $relocation->move_out_date=$request->move_out_date;
+        $relocation->move_in_date=$request->move_out_date;
         $relocation->city_from=$request->city_from;
         $relocation->area_from=$request->area_from;
         $relocation->building_from_name=$request->building_from_name;
@@ -242,7 +243,7 @@ class BookingController extends Controller
         $relocation=BookingHomeRelocation::where('booking_id',$request->booking_id)->first();
         $o_data['booking'] = convert_all_elements_to_string($booking);
         $o_data['domastic_booking'] = convert_all_elements_to_string($relocation);
-        $pictures['pictures']=convert_all_elements_to_string($pictures);
+        $o_data['pictures']=convert_all_elements_to_string($pictures);
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
         
         
