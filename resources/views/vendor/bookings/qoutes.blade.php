@@ -1,4 +1,4 @@
-@extends("admin.template.layout")
+@extends("vendor.template.layout")
 @section('header')
     <style>
         .load{
@@ -26,7 +26,7 @@
                 <div class="card-body">
                   <div class="card-datatable text-nowrap">
                     <div class="table-responsive">
-                      <table class="datatables-ajax table table-condensed" data-role="ui-datatable" data-src="{{route('getBookingQouteList',['id' => $id])}}" >
+                      <table class="datatables-ajax table table-condensed" data-role="ui-datatable" data-src="{{route('vendor.getBookingQouteList',['id' => $id])}}" >
                         <thead>
                             <tr>
                                 <th class="pt-0" data-colname="id">Sr.</th>
