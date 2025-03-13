@@ -42,7 +42,7 @@ class BookingController extends Controller
      *
      * @return \Illuminate\Http\Response
      */
-    public function createDomasticBooking(Request $request)
+    public function createDomasticBookingStep1(Request $request)
     {
 
         $status = "1";
@@ -52,32 +52,6 @@ class BookingController extends Controller
         $rules = [
             'access_token' => 'required',
             'category_id' => 'required',
-            'move_out_date' => 'required',
-            'move_in_date' => 'required',
-            'city_from' => 'required',
-            'city_to' => 'required',
-            'area_from' => 'required',
-            'area_to' => 'required',
-            'building_from_name' => 'required',
-            'building_to_name' => 'required',
-            'address_from' => 'required',
-            'address_to' => 'required',
-            'latitude_from' => 'required',
-            'latitude_to' => 'required',
-            'longitude_from' => 'required',
-            'longitude_to' => 'required',
-            'property_from_type' => 'required',
-            'property_to_type' => 'required',
-            'no_of_bedrooms_from' => 'required',
-            'no_of_bedrooms_to' => 'required',
-            'details_of_items_to_be_excluded' => 'required',
-            'handyman_services_to_dismantle' => 'required',
-            'handyman_services_to_assemble' => 'required',
-            'include_insurance' => 'required',
-            'extra_details_from' => 'required',
-            'extra_details_to' => 'required',
-            'building_from_no' => 'required',
-            'building_to_no' => 'required',
         ];        
         $messages = [
             'access_token.required' => trans('validation.access_token_required'),
@@ -116,36 +90,136 @@ class BookingController extends Controller
         $booking->booking_number="#MZ-".$formattedNumber;
         $booking->save();
       
+        $users['booking'] = convert_all_elements_to_string($booking);
+
+        return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+        
+        
+
+       
+    }
+
+    public function createDomasticBookingStep2(Request $request)
+    {
+
+        $status = "1";
+        $message = "Booking Created";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            'booking_id'=>'required',
+            'category_id' => 'required',
+            'move_out_date' => 'required',
+            'city_from' => 'required',
+            'area_from' => 'required',
+            'building_from_name' => 'required',
+            'address_from' => 'required',
+            'latitude_from' => 'required',
+            'longitude_from' => 'required',
+            'property_from_type' => 'required',
+            'no_of_bedrooms_from' => 'required',
+            'details_of_items_to_be_excluded' => 'required',
+            'handyman_services_to_dismantle' => 'required',
+            'include_insurance' => 'required',
+            'extra_details_from' => 'required',
+            'building_from_no' => 'required',
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+        $user = User::where(['user_access_token' => $request->access_token])->first();
+        if (!$user) {
+            
+            return response()->json([
+                'status' => "0",
+                'message' => 'User Session Expired',
+                'oData' => [],
+                'errors' => (object) [],
+            ]);
+        }
+        
+        $booking = Booking::find($request->booking_id);
+      
         $relocation=new BookingHomeRelocation;
         $relocation->booking_id=$booking->id;
         $relocation->category_id=$booking->category_id;
         $relocation->move_out_date=$request->move_out_date;
-        $relocation->move_in_date=$request->move_in_date;
         $relocation->city_from=$request->city_from;
-        $relocation->city_to=$request->city_to;
         $relocation->area_from=$request->area_from;
-        $relocation->area_to=$request->area_to;
         $relocation->building_from_name=$request->building_from_name;
-        $relocation->building_to_name=$request->building_to_name;
         $relocation->address_from=$request->address_from;
-        $relocation->address_to=$request->address_to;
         $relocation->latitude_from=$request->latitude_from;
-        $relocation->latitude_to=$request->latitude_to;
         $relocation->longitude_from=$request->longitude_from;
-        $relocation->longitude_to=$request->longitude_to;
         $relocation->property_from_type=$request->property_from_type;
-        $relocation->property_to_type=$request->property_to_type;
         $relocation->no_of_bedrooms_from=$request->no_of_bedrooms_from;
-        $relocation->no_of_bedrooms_to=$request->no_of_bedrooms_to;
         $relocation->details_of_items_to_be_excluded=$request->details_of_items_to_be_excluded;
         $relocation->handyman_services_to_dismantle=$request->handyman_services_to_dismantle;
-        $relocation->handyman_services_to_assemble=$request->handyman_services_to_assemble;
         $relocation->include_insurance=$request->include_insurance;
         $relocation->extra_details_from=$request->extra_details_from;
-        $relocation->extra_details_to=$request->extra_details_to;
         $relocation->building_from_no=$request->building_from_no;
-        $relocation->building_to_no=$request->building_to_no;
         $relocation->save(); 
+
+        $o_data['booking'] = convert_all_elements_to_string($booking);
+        $o_data['domastic_booking'] = convert_all_elements_to_string($relocation);
+
+
+        return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+        
+        
+
+       
+    }
+
+    public function createDomasticBookingStep3(Request $request)
+    {
+
+        $status = "1";
+        $message = "Booking Created";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            'pictures' => 'required',
+            'booking_id' => 'required',
+            
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+        $user = User::where(['user_access_token' => $request->access_token])->first();
+        if (!$user) {
+            
+            return response()->json([
+                'status' => "0",
+                'message' => 'User Session Expired',
+                'oData' => [],
+                'errors' => (object) [],
+            ]);
+        }
+        
 
        if ($request->hasFile('pictures')) {
             foreach ($request->file('pictures') as $file) {
@@ -158,12 +232,92 @@ class BookingController extends Controller
         
                     // Create a new BookingPicture record
                     $picture = new BookingPicture;
-                    $picture->booking_id = $booking->id;
+                    $picture->booking_id = $request->booking_id;
                     $picture->picture = $storedFilename;
                     $picture->save();
                 }
             }
         }
+        $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
+        $booking = Booking::find($request->booking_id);
+        $relocation=BookingHomeRelocation::where('booking_id',$request->booking_id)->first();
+        $o_data['booking'] = convert_all_elements_to_string($booking);
+        $o_data['domastic_booking'] = convert_all_elements_to_string($relocation);
+        $pictures['pictures']=convert_all_elements_to_string($pictures);
+        return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+        
+        
+
+       
+    }
+
+    public function createDomasticBookingStep4(Request $request)
+    {
+
+        $status = "1";
+        $message = "Booking Created";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            'move_in_date' => 'required',
+            'city_to' => 'required',
+            'area_to' => 'required',
+            'building_to_name' => 'required',
+            'address_to' => 'required',
+            'latitude_to' => 'required',
+            'longitude_to' => 'required',
+            'property_to_type' => 'required',
+            'no_of_bedrooms_to' => 'required',
+            'handyman_services_to_assemble' => 'required',
+            'extra_details_to' => 'required',
+            'building_to_no' => 'required',
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+        $user = User::where(['user_access_token' => $request->access_token])->first();
+        if (!$user) {
+            
+            return response()->json([
+                'status' => "0",
+                'message' => 'User Session Expired',
+                'oData' => [],
+                'errors' => (object) [],
+            ]);
+        }
+        
+        $relocation=BookingHomeRelocation::where('booking_id',$request->booking_id)->first();
+        $relocation->move_in_date=$request->move_in_date;
+        $relocation->city_to=$request->city_to;
+        $relocation->area_to=$request->area_to;
+        $relocation->building_to_name=$request->building_to_name;
+        $relocation->address_to=$request->address_to;
+        $relocation->latitude_to=$request->latitude_to;
+        $relocation->longitude_to=$request->longitude_to;
+        $relocation->property_to_type=$request->property_to_type;
+        $relocation->no_of_bedrooms_to=$request->no_of_bedrooms_to;
+        $relocation->handyman_services_to_assemble=$request->handyman_services_to_assemble;
+        $relocation->extra_details_to=$request->extra_details_to;
+        $relocation->building_to_no=$request->building_to_no;
+        $relocation->save(); 
+
+        $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
+        $booking = Booking::find($request->booking_id);
+        $o_data['booking'] = convert_all_elements_to_string($booking);
+        $o_data['domastic_booking'] = convert_all_elements_to_string($relocation);
+        $pictures['pictures']=convert_all_elements_to_string($pictures);
 
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
         

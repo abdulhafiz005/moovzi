@@ -242,6 +242,12 @@ Route::namespace('App\Http\Controllers\Api\v1')->prefix("v1")->name("api.v1.")->
   Route::post('previous_moda_list', 'ModaController@previous_moda_list');
 });
 
+
+Route::post('create_domastic_booking_step1', 'BookingController@createDomasticBookingStep1')->name('create_domastic_booking_step1');
+Route::post('create_domastic_booking_step2', 'BookingController@createDomasticBookingStep2')->name('create_domastic_booking_step2');
+Route::post('create_domastic_booking_step3', 'BookingController@createDomasticBookingStep3')->name('create_domastic_booking_step3');
+Route::post('create_domastic_booking_step4', 'BookingController@createDomasticBookingStep4')->name('create_domastic_booking_step4');
+
 Route::namespace('Api\v1')->prefix("v1/auth")->name("api.v1.auth")->group(function () {
   Route::post('signup', 'AuthController@signup')->name('signup');
   Route::post('resend_code', 'AuthController@resend_code')->name('resend_code');
@@ -250,7 +256,7 @@ Route::namespace('Api\v1')->prefix("v1/auth")->name("api.v1.auth")->group(functi
   Route::post('mobile_login', 'AuthController@mobile_login')->name('mobile_login');
   Route::post('social_login', 'AuthController@social_login')->name('social_login');
 
-  Route::post('create_domastic_booking', 'BookingController@createDomasticBooking')->name('create_domastic_booking');
+  
   
 
   Route::post('resend_phone_code', 'AuthController@resend_phone_code')->name('resend_phone_code');
