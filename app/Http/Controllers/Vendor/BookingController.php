@@ -639,6 +639,12 @@ class BookingController extends Controller
                 $html .= '<a class="dropdown-item"
                         href="' . route('vendor.bookings.view', ['id' => encrypt($data['id'])]) . '"><i
                             class="bx bx-show"></i> View</a>';
+                $html .= '<a class="dropdown-item"
+                            href="' . route('vendor.booking.sendquote', ['id' => encrypt($data['id']), 'type'=>'Companies']) . '">
+                            <i class="fa-solid fa-sack-dollar"></i> Send Quote</a>';
+                $html .= '<a class="dropdown-item"
+                            href="' . route('vendor.booking.qoutes', ['id' => encrypt($data['id']), 'type'=>'Companies']) . '"><i
+                        class="bx bxs-truck"></i> Company Quotes</a>';
             $html .= '</div>
             </div>';
             return $html;
@@ -727,8 +733,7 @@ class BookingController extends Controller
         $page_heading = $type;
         $mode = "Request Quotes against ".$booking->booking_number;;
         $exist_drivers = $booking->booking_qoutes->pluck('driver_id')->toArray();
-        
-        $drivers = User::join('driver_details' ,'driver_details.user_id','=','users.id')->where('truck_type_id',$booking->truck_type_id)->whereNotIn('users.id',$exist_drivers)->where('users.status','active')->get();
+        $drivers = User::join('driver_details' ,'driver_details.user_id','=','users.id')->where('truck_type_id',$booking->truck_type_id)->whereNotIn('users.id',$exist_drivers)->where('users.id',Auth::user()->id)->where('users.status','active')->get();
 
         return view('vendor.bookings.qoutes', compact('mode', 'page_heading','id','drivers'));
     }
@@ -745,7 +750,9 @@ class BookingController extends Controller
             'booking_qoutes.comission_amount as comission_amount',
             'booking_qoutes.created_at as created_at',
             'booking_qoutes.is_admin_approved as is_admin_approved',
-        ])->where('booking_qoutes.booking_id',$id)->orderBy('booking_qoutes.id','DESC');
+        ])->where('booking_qoutes.booking_id',$id)
+        ->where('companies.id',Auth::user()->company->id)
+        ->orderBy('booking_qoutes.id','DESC');
 
         return DataTables::of($sqlBuilder)
         ->editColumn('qouted_amount', function ($data) {
@@ -1199,6 +1206,12 @@ class BookingController extends Controller
                 $html .= '<a class="dropdown-item"
                         href="' . route('bookings.view', ['id' => encrypt($data['id'])]) . '"><i
                             class="bx bx-show"></i> View</a>';
+                $html .= '<a class="dropdown-item"
+                            href="' . route('vendor.booking.sendquote', ['id' => encrypt($data['id']), 'type'=>'Companies']) . '"><i
+                        class="bx bxs-dollar"></i> Send Quote</a>';
+                $html .= '<a class="dropdown-item"
+                            href="' . route('vendor.booking.qoutes', ['id' => encrypt($data['id']), 'type'=>'Companies']) . '"><i
+                        class="bx bxs-truck"></i> Company Quotes</a>';
             $html .= '</div>
             </div>';
             return $html;
@@ -1348,6 +1361,9 @@ class BookingController extends Controller
                 $html .= '<a class="dropdown-item"
                         href="' . route('vendor.bookings.view', ['id' => encrypt($data['id'])]) . '"><i
                             class="bx bx-show"></i> View</a>';
+                $html .= '<a class="dropdown-item"
+                            href="' . route('vendor.booking.qoutes', ['id' => encrypt($data['id']), 'type'=>'Companies']) . '"><i
+                        class="bx bxs-truck"></i> Company Quotes</a>';
             $html .= '</div>
             </div>';
             return $html;
@@ -1427,6 +1443,62 @@ class BookingController extends Controller
         }
 
         return redirect()->back();
+    }
+
+    public function send_quote($id){
+        $page_heading = "Quote Request";
+        $mode = "Send";
+        $id = decrypt($id);
+
+        $booking = Booking::find($id);
+        $id = encrypt($id);
+        return view('vendor.bookings.quote',compact('page_heading','mode','booking','id'));
+
+    }
+
+    public function submit_quote(Request $request, $id){
+
+        $id = decrypt($id);
+        $booking = Booking::find($id);
+
+            if($booking){
+
+                $rules = [
+                    'quote_amount' => 'required',
+                ];
+        
+                $validator = Validator::make($request->all(),$rules);
+        
+                if ($validator->fails()) {
+                    $status = "0";
+                    $message = "Validation error occured";
+                    $errors = $validator->messages();
+                    
+                }
+
+                $user = User::find(Auth::user()->id);
+                $booking_qoute = new BookingQoute();
+                $booking_qoute->booking_id = $booking->id;
+                $booking_qoute->company_id = $user->company->id;
+                $booking_qoute->price = $request->get('quote_amount');
+                $booking_qoute->hours = 0;
+                $booking_qoute->status = 'pending';
+                $booking_qoute->save(); 
+                $data['company'] = User::find($booking_qoute->company_id);
+                $data['booking'] = $booking;
+                if(env('MAILS_ENABLE')){
+                    Mail::to($data['company']->email)->send(new DriverRequestMail($data));
+                }
+
+                $o_data['redirect'] = route('vendor.bookings.list');
+                $status = "1";
+                $message = "Quote Sent Successfully";
+                $errors     = [];
+                return json_encode(['status' => $status, 'errors' => $errors, 'message' => $message, 'oData' => $o_data]);
+            } else {
+            session()->flash('error','Quotation Could Not Send');
+        }
+
     }
     
 }

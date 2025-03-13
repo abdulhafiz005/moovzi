@@ -251,6 +251,10 @@
                                     </a>
                                 </li>
                                 <li>
+                                    <a href="{{ url('vendor/profile') }}"> <i class="bx bx-grid-alt"></i> profile
+                                    </a>
+                                </li>
+                                <li>
                                     <a href="{{ route('settings.change-password') }}"> <i class="bx bxs-key"></i> Change
                                         Password </a>
                                 </li>
