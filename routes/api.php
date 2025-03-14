@@ -243,27 +243,8 @@ Route::namespace('App\Http\Controllers\Api\v1')->prefix("v1")->name("api.v1.")->
 });
 
 Route::namespace('Api\v1')->prefix("v1")->name("api.v1")->group(function () {
-Route::post('create_domastic_booking_step1', 'BookingController@createDomasticBookingStep1')->name('create_domastic_booking_step1');
-Route::post('create_domastic_booking_step2', 'BookingController@createDomasticBookingStep2')->name('create_domastic_booking_step2');
-Route::post('create_domastic_booking_step3', 'BookingController@createDomasticBookingStep3')->name('create_domastic_booking_step3');
-Route::post('create_domastic_booking_step4', 'BookingController@createDomasticBookingStep4')->name('create_domastic_booking_step4');
-Route::post('create_domastic_booking_step5', 'BookingController@createDomasticBookingStep5')->name('create_domastic_booking_step5');
-Route::post('delete_image', 'BookingController@deleteImage')->name('delete_image');
-Route::post('create_international_booking_step1', 'BookingController@createInternationalBookingStep1')->name('create_international_booking_step1');
-Route::post('create_international_booking_step2', 'BookingController@createInternationalBookingStep2')->name('create_international_booking_step2');
-Route::post('create_international_booking_step3', 'BookingController@createInternationalBookingStep3')->name('create_international_booking_step3');
-Route::post('create_international_booking_step4', 'BookingController@createInternationalBookingStep4')->name('create_international_booking_step4');
-Route::post('create_international_booking_step5', 'BookingController@createInternationalBookingStep5')->name('create_international_booking_step5');
-Route::post('create_office_booking_step1', 'BookingController@createOfficeBookingStep1')->name('create_office_booking_step1');
-Route::post('create_office_booking_step2', 'BookingController@createOfficeBookingStep2')->name('create_office_booking_step2');
-Route::post('create_office_booking_step3', 'BookingController@createOfficeBookingStep3')->name('create_office_booking_step3');
-Route::post('create_office_booking_step4', 'BookingController@createOfficeBookingStep4')->name('create_office_booking_step4');
-Route::post('create_office_booking_step5', 'BookingController@createOfficeBookingStep5')->name('create_office_booking_step5');
-
-Route::post('create_storage_booking_step1', 'BookingController@createStorageBookingStep1')->name('create_storage_booking_step1');
-Route::post('create_storage_booking_step2', 'BookingController@createStorageBookingStep2')->name('create_storage_booking_step2');
-Route::post('create_storage_booking_step3', 'BookingController@createStorageBookingStep3')->name('create_storage_booking_step3');
-Route::post('create_storage_booking_step4', 'BookingController@createStorageBookingStep4')->name('create_storage_booking_step4');
+  Route::post('create_booking', 'BookingController@createBooking')->name('create_booking');
+  Route::post('delete_image', 'BookingController@deleteImage')->name('delete_image');
 });
 Route::namespace('Api\v1')->prefix("v1/auth")->name("api.v1.auth")->group(function () {
   Route::post('signup', 'AuthController@signup')->name('signup');
