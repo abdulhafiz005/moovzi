@@ -246,7 +246,14 @@ Route::namespace('Api\v1')->prefix("v1")->name("api.v1")->group(function () {
 
   Route::post('create_booking', 'BookingController@createBooking')->name('create_booking');
   Route::post('delete_image', 'BookingController@deleteImage')->name('delete_image');
-
+  Route::post('my_booking_list', 'BookingController@bookingList')->name('bookingList');
+  Route::post('booking_detail', 'BookingController@bookingDetail')->name('bookingDetail');
+  Route::post('booking_get_offers', 'BookingController@getOffers')->name('getOffers');
+  Route::post('get_single_offer', 'BookingController@getSingleOffer')->name('getSingleOffer');
+  Route::post('accept_offer', 'BookingController@acceptOffer')->name('acceptOffer');
+  Route::post('reject_offer', 'BookingController@rejectOffer')->name('rejectOffer');
+  Route::post('cancel_booking', 'BookingController@cancelBooking')->name('cancelBooking');
+  
   Route::post('create_booking_step1', 'BookingController@createBookingStep1')->name('create_booking_step1');
   Route::post('create_booking_step2', 'BookingController@createBookingStep2')->name('create_booking_step2');
   Route::post('create_booking_step3', 'BookingController@createBookingStep3')->name('create_booking_step3');

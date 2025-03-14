@@ -2817,6 +2817,8 @@ class BookingController extends Controller
                 'booking_qoutes.is_admin_approved as is_admin_approved',
             ])
             ->where('booking_qoutes.booking_id', $request->booking_id)
+            ->where('booking_qoutes.status', '!=','rejected')
+            
             ->orderByDesc('booking_qoutes.id')
             ->get();
 
@@ -2884,7 +2886,99 @@ class BookingController extends Controller
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
 
     }
+    public function acceptOffer(Request $request){
 
+        $status = "1";
+         $message = "Offer Accepted";
+         $o_data = [];
+         $errors = [];
+         $rules = [
+             'access_token' => 'required',
+             'offer_id' => 'required',
+         ];        
+         $messages = [
+             'access_token.required' => trans('validation.access_token_required'),
+         ];
+         $validator = Validator::make($request->all(), $rules, $messages);
+ 
+         if ($validator->fails()) {
+             $message = trans('validation.validation_error_occured');
+             $errors = $validator->messages();
+             return response()->json([
+                 'status' => "0",
+                 'message' => $message,
+                 'error' => (object) $errors,
+             ], 200);
+         }
+         $user = User::where(['user_access_token' => $request->access_token])->first();
+         if (!$user) {
+             
+             return response()->json([
+                 'status' => "0",
+                 'message' => 'User Session Expired',
+                 'oData' => [],
+                 'errors' => (object) [],
+             ]);
+         }
+
+         $offer = BookingQoute::find($request->offer_id);
+         $offer->status='accepted';
+         $offer->save();
+
+         $booking =Booking::find($offer->booking_id);
+         $booking->company_id=$offer->company_id;
+         $booking->qouted_amount=$offer->price;
+         $booking->status='customer_accepted';
+         $booking->save();
+
+         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+ 
+
+    }
+
+    public function rejectOffer(Request $request){
+
+        $status = "1";
+         $message = "Offer Rejected";
+         $o_data = [];
+         $errors = [];
+         $rules = [
+             'access_token' => 'required',
+             'offer_id' => 'required',
+         ];        
+         $messages = [
+             'access_token.required' => trans('validation.access_token_required'),
+         ];
+         $validator = Validator::make($request->all(), $rules, $messages);
+ 
+         if ($validator->fails()) {
+             $message = trans('validation.validation_error_occured');
+             $errors = $validator->messages();
+             return response()->json([
+                 'status' => "0",
+                 'message' => $message,
+                 'error' => (object) $errors,
+             ], 200);
+         }
+         $user = User::where(['user_access_token' => $request->access_token])->first();
+         if (!$user) {
+             
+             return response()->json([
+                 'status' => "0",
+                 'message' => 'User Session Expired',
+                 'oData' => [],
+                 'errors' => (object) [],
+             ]);
+         }
+
+         $offer = BookingQoute::find($request->offer_id);
+         $offer->status='rejected';
+         $offer->save();
+
+         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+ 
+
+    }
     public function cancelBooking(Request $request)
       {
          $status = "1";
