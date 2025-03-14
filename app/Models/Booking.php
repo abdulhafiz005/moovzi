@@ -75,8 +75,12 @@ class Booking extends Model
         return $this->hasOne(BookingStorageService::class);
     }
 
-    public function booking_vehicle_services(){
+    public function booking_vehicle_service(){
         return $this->hasOne(BookingVehicleRelocation::class);
+    }
+
+    public function booking_vehicle_recovery(){
+        return $this->hasOne(BookingVehicleRecovery::class);
     }
 
     public function category()

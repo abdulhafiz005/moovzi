@@ -245,6 +245,12 @@ Route::namespace('App\Http\Controllers\Api\v1')->prefix("v1")->name("api.v1.")->
 Route::namespace('Api\v1')->prefix("v1")->name("api.v1")->group(function () {
   Route::post('create_booking', 'BookingController@createBooking')->name('create_booking');
   Route::post('delete_image', 'BookingController@deleteImage')->name('delete_image');
+
+  Route::post('create_booking_step1', 'BookingController@createBookingStep1')->name('create_booking_step1');
+  Route::post('create_booking_step2', 'BookingController@createBookingStep2')->name('create_booking_step2');
+  Route::post('create_booking_step3', 'BookingController@createBookingStep3')->name('create_booking_step3');
+  Route::post('create_booking_step4', 'BookingController@createBookingStep4')->name('create_booking_step4');
+  Route::post('create_booking_step5', 'BookingController@createBookingStep5')->name('create_booking_step5');
 });
 Route::namespace('Api\v1')->prefix("v1/auth")->name("api.v1.auth")->group(function () {
   Route::post('signup', 'AuthController@signup')->name('signup');

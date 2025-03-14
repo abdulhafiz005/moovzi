@@ -19,6 +19,16 @@ class Category extends Model
     const ItemRemoval = 5;
     const ItemDelivery = 5;
 
+    const staticCategorySlug = [
+        1 => 'Domastic',
+        2 => 'International',
+        3 => 'Office',
+        4 => 'Storage',
+        5 => 'Vehicle',
+        6 => 'VehicleRecovery',
+        7 => 'Item',
+    ];
+
     protected $table = "categories";
     public $hidden = ['created_at','deleted_at','updated_at'];
 

@@ -26,8 +26,8 @@ use App\Mail\DriverQoutedRequest;
 use App\Models\BookingItemDelivery;
 use App\Models\BookingOfficeRelocation;
 use App\Models\BookingStorageService;
+use App\Models\BookingVehicleRecovery;
 use App\Models\BookingVehicleRelocation;
-use App\Models\Category;
 use Mail;
 
 class BookingController extends Controller
@@ -84,7 +84,237 @@ class BookingController extends Controller
             6 => 'Item',
         ];
 
-        $methodName = 'create'.$categorySlug[$request->category_id].'BookingStep'.$request->step_id;
+        $methodName = 'create'.Category::staticCategorySlug[$request->category_id].'BookingStep'.$request->step_id;
+
+        if(!method_exists($this, $methodName)){
+            $message = "Invalid Action Requested";
+            $status = "0";
+            return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 422);
+        }
+        
+
+        return $this->$methodName($request); 
+        
+        
+    }
+
+    public function createBookingStep1(Request $request)
+    {
+        $status = "1";
+        $message = "Booking Created";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            'category_id' => 'required',
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+
+        $category = Category::find($request->category_id);
+        if(!$category){
+            $message = "Invalid Category";
+            $status = "0";
+            return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 422);
+        }
+
+        $methodName = 'create'.Category::staticCategorySlug[$request->category_id].'BookingStep1';
+
+        if(!method_exists($this, $methodName)){
+            $message = "Invalid Action Requested";
+            $status = "0";
+            return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 422);
+        }
+        
+
+        return $this->$methodName($request); 
+        
+        
+    }
+
+    public function createBookingStep2(Request $request)
+    {
+        $status = "1";
+        $message = "Booking Created";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            'booking_id' => 'required',
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+
+        $booking = Booking::find($request->booking_id);
+        if(!$booking){
+            $message = "Invalid Booking";
+            $status = "0";
+            return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 422);
+        }
+
+        $methodName = 'create'.Category::staticCategorySlug[$booking->category_id].'BookingStep2';
+
+        if(!method_exists($this, $methodName)){
+            $message = "Invalid Action Requested";
+            $status = "0";
+            return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 422);
+        }
+        
+
+        return $this->$methodName($request); 
+        
+        
+    }
+
+    public function createBookingStep3(Request $request)
+    {
+        $status = "1";
+        $message = "Booking Created";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            'booking_id' => 'required',
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+
+        $booking = Booking::find($request->booking_id);
+        if(!$booking){
+            $message = "Invalid Booking";
+            $status = "0";
+            return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 422);
+        }
+
+        $methodName = 'create'.Category::staticCategorySlug[$booking->category_id].'BookingStep3';
+
+        if(!method_exists($this, $methodName)){
+            $message = "Invalid Action Requested";
+            $status = "0";
+            return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 422);
+        }
+        
+
+        return $this->$methodName($request); 
+        
+        
+    }
+
+    public function createBookingStep4(Request $request)
+    {
+        $status = "1";
+        $message = "Booking Created";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            'booking_id' => 'required',
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+
+        $booking = Booking::find($request->booking_id);
+        if(!$booking){
+            $message = "Invalid Booking";
+            $status = "0";
+            return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 422);
+        }
+
+        $methodName = 'create'.Category::staticCategorySlug[$booking->category_id].'BookingStep4';
+
+        if(!method_exists($this, $methodName)){
+            $message = "Invalid Action Requested";
+            $status = "0";
+            return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 422);
+        }
+        
+
+        return $this->$methodName($request); 
+        
+        
+    }
+
+    public function createBookingStep5(Request $request)
+    {
+        $status = "1";
+        $message = "Booking Created";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            'booking_id' => 'required',
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+
+        $booking = Booking::find($request->booking_id);
+        if(!$booking){
+            $message = "Invalid Booking";
+            $status = "0";
+            return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 422);
+        }
+
+        $methodName = 'create'.Category::staticCategorySlug[$booking->category_id].'BookingStep5';
 
         if(!method_exists($this, $methodName)){
             $message = "Invalid Action Requested";
@@ -1476,6 +1706,8 @@ class BookingController extends Controller
             'latitude_to' => 'required',
             'longitude_from' => 'required',
             'longitude_to' => 'required',
+            'vehicle_model' => 'required',
+            'vehicle_type' => 'required',
             'extra_details' => 'required',
         ];        
         $messages = [
@@ -1526,6 +1758,8 @@ class BookingController extends Controller
         $relocation->address_to=$request->address_to;
         $relocation->latitude_to=$request->latitude_to;
         $relocation->longitude_to=$request->longitude_to;
+        $relocation->vehicle_model=$request->vehicle_model;
+        $relocation->vehicle_type=$request->vehicle_type;
         $relocation->extra_details=$request->extra_details;
         $relocation->save();
 
@@ -1655,7 +1889,7 @@ class BookingController extends Controller
 
      }
 
-     public function createItemBookingStep1(Request $request)
+     public function createVehicleRecoveryBookingStep1(Request $request)
     {
 
         $status = "1";
@@ -1712,7 +1946,7 @@ class BookingController extends Controller
        
     }
 
-    public function createItemBookingStep2(Request $request)
+    public function createVehicleRecoveryBookingStep2(Request $request)
     {
 
         $status = "1";
@@ -1731,8 +1965,8 @@ class BookingController extends Controller
             'address_from' => 'required',
             'latitude_from' => 'required',
             'longitude_from' => 'required',
-            'no_of_items' => 'required',
-            'item_description' => 'required',
+            'vehicle_model' => 'required',
+            'vehicle_type' => 'required',
             'extra_details_from' => 'required',
         ];        
         $messages = [
@@ -1762,11 +1996,11 @@ class BookingController extends Controller
         
         $booking = Booking::find($request->booking_id);
       
-        $relocation=new BookingItemDelivery();
+        $relocation=new BookingVehicleRecovery();
         $relocation->booking_id=$booking->id;
         $relocation->category_id=$booking->category_id;
         $relocation->pickup_date=$request->pickup_date;
-        $relocation->dropoff_date=$request->pickup_date;
+        $relocation->collection_date=$request->pickup_date;
         $relocation->country_from=$request->country_from;
         $relocation->city_from=$request->city_from;
         $relocation->area_from=$request->area_from;
@@ -1776,12 +2010,12 @@ class BookingController extends Controller
         $relocation->longitude_from=$request->longitude_from;
         $relocation->extra_details_from=$request->extra_details_from;
         $relocation->building_from_no=$request->building_from_no;
-        $relocation->no_of_items=$request->no_of_items;
-        $relocation->item_description=$request->item_description;
+        $relocation->vehicle_model=$request->vehicle_model;
+        $relocation->vehicle_type=$request->vehicle_type;
         $relocation->save(); 
 
         $o_data['booking'] = convert_all_elements_to_string($booking);
-        $o_data['item_delivery_booking'] = convert_all_elements_to_string($relocation);
+        $o_data['vehicle_recovery_booking'] = convert_all_elements_to_string($relocation);
 
 
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
@@ -1791,7 +2025,7 @@ class BookingController extends Controller
        
     }
 
-    public function createItemBookingStep3(Request $request)
+    public function createVehicleRecoveryBookingStep3(Request $request)
     {
 
         $status = "1";
@@ -1849,9 +2083,9 @@ class BookingController extends Controller
         }
         $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
         $booking = Booking::find($request->booking_id);
-        $relocation=BookingItemDelivery::where('booking_id',$request->booking_id)->first();
+        $relocation=BookingVehicleRecovery::where('booking_id',$request->booking_id)->first();
         $o_data['booking'] = convert_all_elements_to_string($booking);
-        $o_data['item_delivery_booking'] = convert_all_elements_to_string($relocation);
+        $o_data['vehicle_recovery_booking'] = convert_all_elements_to_string($relocation);
         $o_data['pictures']=convert_all_elements_to_string($pictures);
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
         
@@ -1860,7 +2094,7 @@ class BookingController extends Controller
        
     }
 
-    public function createItemBookingStep4(Request $request)
+    public function createVehicleRecoveryBookingStep4(Request $request)
     {
 
         $status = "1";
@@ -1869,7 +2103,7 @@ class BookingController extends Controller
         $errors = [];
         $rules = [
             'access_token' => 'required',
-            'dropoff_date' => 'required',
+            'collection_date' => 'required',
             'country_to' => 'required',
             'city_to' => 'required',
             'area_to' => 'required',
@@ -1879,8 +2113,7 @@ class BookingController extends Controller
             'longitude_to' => 'required',
             'extra_details_to' => 'required',
             'building_to_no' => 'required',
-            'receiver_name' => 'required',
-            'receiver_phone' => 'required',
+            'name_of_recipient' => 'required',
         ];        
         $messages = [
             'access_token.required' => trans('validation.access_token_required'),
@@ -1907,8 +2140,8 @@ class BookingController extends Controller
             ]);
         }
         
-        $relocation=BookingItemDelivery::where('booking_id',$request->booking_id)->first();
-        $relocation->dropoff_date=$request->dropoff_date;
+        $relocation=BookingVehicleRecovery::where('booking_id',$request->booking_id)->first();
+        $relocation->collection_date=$request->collection_date;
         $relocation->country_to=$request->country_to;
         $relocation->city_to=$request->city_to;
         $relocation->area_to=$request->area_to;
@@ -1918,14 +2151,13 @@ class BookingController extends Controller
         $relocation->longitude_to=$request->longitude_to;
         $relocation->extra_details_to=$request->extra_details_to;
         $relocation->building_to_no=$request->building_to_no;
-        $relocation->receiver_name=$request->receiver_name;
-        $relocation->receiver_phone=$request->receiver_phone;
+        $relocation->name_of_recipient=$request->name_of_recipient;
         $relocation->save(); 
 
         $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
         $booking = Booking::find($request->booking_id);
         $o_data['booking'] = convert_all_elements_to_string($booking);
-        $o_data['item_delivery_booking'] = convert_all_elements_to_string($relocation);
+        $o_data['vehicle_recovery_booking'] = convert_all_elements_to_string($relocation);
         $o_data['pictures']=convert_all_elements_to_string($pictures);
 
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
@@ -1935,7 +2167,7 @@ class BookingController extends Controller
        
     }
 
-    public function createItemBookingStep5(Request $request)
+    public function createVehicleRecoveryBookingStep5(Request $request)
      {
         $status = "1";
         $message = "Booking Created";
@@ -1974,15 +2206,344 @@ class BookingController extends Controller
         $booking->admin_response='pending';
         $booking->save();
       
-        $relocation=BookingItemDelivery::where('booking_id',$request->booking_id)->first();
+        $relocation=BookingVehicleRecovery::where('booking_id',$request->booking_id)->first();
         $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
         $o_data['booking'] = convert_all_elements_to_string($booking);
-        $o_data['item_delivery_booking'] = convert_all_elements_to_string($relocation);
+        $o_data['vehicle_recovery_booking'] = convert_all_elements_to_string($relocation);
         $o_data['pictures']=convert_all_elements_to_string($pictures);
 
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
 
      }
+
+     public function createItemBookingStep1(Request $request)
+     {
+ 
+         $status = "1";
+         $message = "Booking Created";
+         $o_data = [];
+         $errors = [];
+         $rules = [
+             'access_token' => 'required',
+             'category_id' => 'required',
+         ];        
+         $messages = [
+             'access_token.required' => trans('validation.access_token_required'),
+         ];
+         $validator = Validator::make($request->all(), $rules, $messages);
+ 
+         if ($validator->fails()) {
+             $message = trans('validation.validation_error_occured');
+             $errors = $validator->messages();
+             return response()->json([
+                 'status' => "0",
+                 'message' => $message,
+                 'error' => (object) $errors,
+             ], 200);
+         }
+         $user = User::where(['user_access_token' => $request->access_token])->first();
+         if (!$user) {
+             
+             return response()->json([
+                 'status' => "0",
+                 'message' => 'User Session Expired',
+                 'oData' => [],
+                 'errors' => (object) [],
+             ]);
+         }
+ 
+         $booking = new Booking();
+         $booking->category_id=$request->category_id;
+         $booking->sender_id=$user->id;
+         $booking->admin_response='not_completed';
+         $booking->status='customer_requested';
+         $booking->is_paid='no';
+         $booking->save();
+         
+         $formattedNumber = str_pad($booking->id, 6, '0', STR_PAD_LEFT);
+         $booking->booking_number="#MZ-".$formattedNumber;
+         $booking->save();
+       
+         $o_data['booking'] = convert_all_elements_to_string($booking);
+ 
+         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+         
+         
+ 
+        
+     }
+ 
+     public function createItemBookingStep2(Request $request)
+     {
+ 
+         $status = "1";
+         $message = "Booking Created";
+         $o_data = [];
+         $errors = [];
+         $rules = [
+             'access_token' => 'required',
+             'booking_id'=>'required',
+             'pickup_date' => 'required',
+             'country_from' => 'required',
+             'city_from' => 'required',
+             'area_from' => 'required',
+             'building_from_name' => 'required',
+             'building_from_no' => 'required',
+             'address_from' => 'required',
+             'latitude_from' => 'required',
+             'longitude_from' => 'required',
+             'no_of_items' => 'required',
+             'item_description' => 'required',
+             'extra_details_from' => 'required',
+         ];        
+         $messages = [
+             'access_token.required' => trans('validation.access_token_required'),
+         ];
+         $validator = Validator::make($request->all(), $rules, $messages);
+ 
+         if ($validator->fails()) {
+             $message = trans('validation.validation_error_occured');
+             $errors = $validator->messages();
+             return response()->json([
+                 'status' => "0",
+                 'message' => $message,
+                 'error' => (object) $errors,
+             ], 200);
+         }
+         $user = User::where(['user_access_token' => $request->access_token])->first();
+         if (!$user) {
+             
+             return response()->json([
+                 'status' => "0",
+                 'message' => 'User Session Expired',
+                 'oData' => [],
+                 'errors' => (object) [],
+             ]);
+         }
+         
+         $booking = Booking::find($request->booking_id);
+       
+         $relocation=new BookingItemDelivery();
+         $relocation->booking_id=$booking->id;
+         $relocation->category_id=$booking->category_id;
+         $relocation->pickup_date=$request->pickup_date;
+         $relocation->dropoff_date=$request->pickup_date;
+         $relocation->country_from=$request->country_from;
+         $relocation->city_from=$request->city_from;
+         $relocation->area_from=$request->area_from;
+         $relocation->building_from_name=$request->building_from_name;
+         $relocation->address_from=$request->address_from;
+         $relocation->latitude_from=$request->latitude_from;
+         $relocation->longitude_from=$request->longitude_from;
+         $relocation->extra_details_from=$request->extra_details_from;
+         $relocation->building_from_no=$request->building_from_no;
+         $relocation->no_of_items=$request->no_of_items;
+         $relocation->item_description=$request->item_description;
+         $relocation->save(); 
+ 
+         $o_data['booking'] = convert_all_elements_to_string($booking);
+         $o_data['item_delivery_booking'] = convert_all_elements_to_string($relocation);
+ 
+ 
+         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+         
+         
+ 
+        
+     }
+ 
+     public function createItemBookingStep3(Request $request)
+     {
+ 
+         $status = "1";
+         $message = "Booking Created";
+         $o_data = [];
+         $errors = [];
+         $rules = [
+             'access_token' => 'required',
+             'pictures' => 'required',
+             'booking_id' => 'required',
+             
+         ];        
+         $messages = [
+             'access_token.required' => trans('validation.access_token_required'),
+         ];
+         $validator = Validator::make($request->all(), $rules, $messages);
+ 
+         if ($validator->fails()) {
+             $message = trans('validation.validation_error_occured');
+             $errors = $validator->messages();
+             return response()->json([
+                 'status' => "0",
+                 'message' => $message,
+                 'error' => (object) $errors,
+             ], 200);
+         }
+         $user = User::where(['user_access_token' => $request->access_token])->first();
+         if (!$user) {
+             
+             return response()->json([
+                 'status' => "0",
+                 'message' => 'User Session Expired',
+                 'oData' => [],
+                 'errors' => (object) [],
+             ]);
+         }
+         
+ 
+        if ($request->hasFile('pictures')) {
+             foreach ($request->file('pictures') as $file) {
+                 if ($file->isValid()) {
+                     // Store the file and get the path
+                     $storedPath = $file->store('booking_pictures', 'public');
+                     
+                     // Extract the filename from the stored path
+                     $storedFilename = basename($storedPath);
+         
+                     // Create a new BookingPicture record
+                     $picture = new BookingPicture;
+                     $picture->booking_id = $request->booking_id;
+                     $picture->picture = $storedFilename;
+                     $picture->save();
+                 }
+             }
+         }
+         $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
+         $booking = Booking::find($request->booking_id);
+         $relocation=BookingItemDelivery::where('booking_id',$request->booking_id)->first();
+         $o_data['booking'] = convert_all_elements_to_string($booking);
+         $o_data['item_delivery_booking'] = convert_all_elements_to_string($relocation);
+         $o_data['pictures']=convert_all_elements_to_string($pictures);
+         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+         
+         
+ 
+        
+     }
+ 
+     public function createItemBookingStep4(Request $request)
+     {
+ 
+         $status = "1";
+         $message = "Booking Created";
+         $o_data = [];
+         $errors = [];
+         $rules = [
+             'access_token' => 'required',
+             'dropoff_date' => 'required',
+             'country_to' => 'required',
+             'city_to' => 'required',
+             'area_to' => 'required',
+             'building_to_name' => 'required',
+             'address_to' => 'required',
+             'latitude_to' => 'required',
+             'longitude_to' => 'required',
+             'extra_details_to' => 'required',
+             'building_to_no' => 'required',
+             'receiver_name' => 'required',
+             'receiver_phone' => 'required',
+         ];        
+         $messages = [
+             'access_token.required' => trans('validation.access_token_required'),
+         ];
+         $validator = Validator::make($request->all(), $rules, $messages);
+ 
+         if ($validator->fails()) {
+             $message = trans('validation.validation_error_occured');
+             $errors = $validator->messages();
+             return response()->json([
+                 'status' => "0",
+                 'message' => $message,
+                 'error' => (object) $errors,
+             ], 200);
+         }
+         $user = User::where(['user_access_token' => $request->access_token])->first();
+         if (!$user) {
+             
+             return response()->json([
+                 'status' => "0",
+                 'message' => 'User Session Expired',
+                 'oData' => [],
+                 'errors' => (object) [],
+             ]);
+         }
+         
+         $relocation=BookingItemDelivery::where('booking_id',$request->booking_id)->first();
+         $relocation->dropoff_date=$request->dropoff_date;
+         $relocation->country_to=$request->country_to;
+         $relocation->city_to=$request->city_to;
+         $relocation->area_to=$request->area_to;
+         $relocation->building_to_name=$request->building_to_name;
+         $relocation->address_to=$request->address_to;
+         $relocation->latitude_to=$request->latitude_to;
+         $relocation->longitude_to=$request->longitude_to;
+         $relocation->extra_details_to=$request->extra_details_to;
+         $relocation->building_to_no=$request->building_to_no;
+         $relocation->receiver_name=$request->receiver_name;
+         $relocation->receiver_phone=$request->receiver_phone;
+         $relocation->save(); 
+ 
+         $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
+         $booking = Booking::find($request->booking_id);
+         $o_data['booking'] = convert_all_elements_to_string($booking);
+         $o_data['item_delivery_booking'] = convert_all_elements_to_string($relocation);
+         $o_data['pictures']=convert_all_elements_to_string($pictures);
+ 
+         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+         
+         
+ 
+        
+     }
+ 
+     public function createItemBookingStep5(Request $request)
+      {
+         $status = "1";
+         $message = "Booking Created";
+         $o_data = [];
+         $errors = [];
+         $rules = [
+             'access_token' => 'required',
+             'booking_id' => 'required',
+         ];        
+         $messages = [
+             'access_token.required' => trans('validation.access_token_required'),
+         ];
+         $validator = Validator::make($request->all(), $rules, $messages);
+ 
+         if ($validator->fails()) {
+             $message = trans('validation.validation_error_occured');
+             $errors = $validator->messages();
+             return response()->json([
+                 'status' => "0",
+                 'message' => $message,
+                 'error' => (object) $errors,
+             ], 200);
+         }
+         $user = User::where(['user_access_token' => $request->access_token])->first();
+         if (!$user) {
+             
+             return response()->json([
+                 'status' => "0",
+                 'message' => 'User Session Expired',
+                 'oData' => [],
+                 'errors' => (object) [],
+             ]);
+         }
+         
+         $booking =Booking::find($request->booking_id);
+         $booking->admin_response='pending';
+         $booking->save();
+       
+         $relocation=BookingItemDelivery::where('booking_id',$request->booking_id)->first();
+         $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
+         $o_data['booking'] = convert_all_elements_to_string($booking);
+         $o_data['item_delivery_booking'] = convert_all_elements_to_string($relocation);
+         $o_data['pictures']=convert_all_elements_to_string($pictures);
+ 
+         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+ 
+      }
 
     
      /**

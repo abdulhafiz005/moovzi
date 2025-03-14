@@ -35,6 +35,8 @@ return new class extends Migration
             $table->string('latitude_to')->nullable();
             $table->string('longitude_from')->nullable();
             $table->string('longitude_to')->nullable();
+            $table->string('vehicle_model')->nullable();
+            $table->string('vehicle_type')->nullable();
             $table->text('extra_details')->nullable();
             $table->timestamps();
         });
