@@ -12,7 +12,7 @@ use App\Models\Booking;
 use App\Models\BookingHomeRelocation;
 use App\Models\BookingPicture;
 use App\Models\BookingQoute;
-use App\Models\Deligate;
+use App\Models\Category;
 use Validator;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
@@ -234,7 +234,7 @@ class BookingController extends Controller
     }
     public function deleteImage(Request $request){
         $status = "1";
-        $message = "Booking Created";
+        $message = "Booking deleted";
         $o_data = [];
         $errors = [];
         $rules = [
@@ -1440,73 +1440,120 @@ class BookingController extends Controller
      * @param  int  $id
      * @return \Illuminate\Http\Response
      */
-    public function show($id)
-    {
-        //
+    
+
+    public function bookingDetail(Request $request){
+        $status = "1";
+        $message = "Booking deleted";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            'booking_id' => 'required',
+            
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+        $user = User::where(['user_access_token' => $request->access_token])->first();
+        if (!$user) {
+            
+            return response()->json([
+                'status' => "0",
+                'message' => 'User Session Expired',
+                'oData' => [],
+                'errors' => (object) [],
+            ]);
+        }
+
+        $booking =Booking::withCount('booking_qoutes')->find($request->booking_id);
+        
+        $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
+        $o_data['booking'] = convert_all_elements_to_string($booking);
+        
+        if($booking->category_id == Category::DomesticHomeRelocation){
+            $o_data['booking']['other_details']=$booking->booking_home_relocation;
+        }
+        else if($booking->category_id == Category::InternationalHomeRelocation){
+            $o_data['booking']['other_details']=$booking->booking_home_relocation;
+        }
+        else if($booking->category_id == Category::OfficeRelocation){
+            $o_data['booking']['other_details']=$booking->booking_office_relocation;
+        }
+        else if($booking->category_id == Category::StorageServices){
+            $o_data['booking']['other_details']=$booking->booking_storage_services;
+        }
+        $o_data['booking']['pictures']=convert_all_elements_to_string($pictures);
+        return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
     }
 
-    /**
-     * Show the form for editing the specified resource.
-     *
-     * @param  int  $id
-     * @return \Illuminate\Http\Response
-     */
-    public function edit($id)
-    {
-        //
-    }
+    public function bookingList(Request $request){
+        $status = "1";
+        $message = "Booking list";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
 
-    /**
-     * Update the specified resource in storage.
-     *
-     * @param  \Illuminate\Http\Request  $request
-     * @param  int  $id
-     * @return \Illuminate\Http\Response
-     */
-    public function update(Request $request, $id)
-    {
-        //
-    }
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+        $user = User::where(['user_access_token' => $request->access_token])->first();
+        if (!$user) {
+            
+            return response()->json([
+                'status' => "0",
+                'message' => 'User Session Expired',
+                'oData' => [],
+                'errors' => (object) [],
+            ]);
+        }
+        $all_bookings=[];
 
-    /**
-     * Remove the specified resource from storage.
-     *
-     * @param  int  $id
-     * @return \Illuminate\Http\Response
-     */
-    public function destroy($id)
-    {
-        //
-    }
-
-
-    public function qoutes($id){
-        $qoutes = Booking::join('booking_qoutes','booking_qoutes.booking_id','=','bookings.id')->join('users','booking_qoutes.driver_id','=','users.id')->where('admin_response','approved_by_admin')->where('booking_qoutes.is_admin_approved','yes')->get();
-        dd($qoutes);
-
-    }
-
-    public function approve_qoute($id){
-       
-        $qoute = BookingQoute::find($id);
-        $qoute->status = 'accepted';
-        $qoute->save();
-       
-        BookingQoute::where('booking_id',$qoute->booking_id)->where('id','!=',$qoute->id)->update(['status' => 'rejected']);
-
-        Booking::where('id',$qoute->booking_id)->update(['status' => 'accepted','driver_id' => $qoute->driver_id,'qouted_amount' => $qoute->price]);
-
-             if(!empty($qoute)){
-               
-                $status = "1";
-                $message = "The qoute has been accepted successfully";
-               
+        $bookings =Booking::withCount('booking_qoutes')->where('sender_id',$user->id)->get();
+        if($bookings->count()>0){
+            foreach($bookings as $booking){
+                $booking->pictures = BookingPicture::where('booking_id',$booking->id)->get();
+                if($booking->category_id == Category::DomesticHomeRelocation){
+                    $booking->other_details=$booking->booking_home_relocation;
+                }
+                else if($booking->category_id == Category::InternationalHomeRelocation){
+                    $booking->other_details=$booking->booking_home_relocation;
+                }
+                else if($booking->category_id == Category::OfficeRelocation){
+                    $booking->other_details=$booking->booking_office_relocation;
+                }
+                else if($booking->category_id == Category::StorageServices){
+                    $booking->other_details=$booking->booking_storage_services;
+                }
+                $all_bookings[]=$booking;
             }
-            else
-            {
-                $status = "0";
-                $message = "Qoute could not be accepted";
-            }
+        }
+        $o_data['bookings']=convert_all_elements_to_string($all_bookings);
 
+        return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
     }
 }

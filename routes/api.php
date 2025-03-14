@@ -243,17 +243,24 @@ Route::namespace('App\Http\Controllers\Api\v1')->prefix("v1")->name("api.v1.")->
 });
 
 Route::namespace('Api\v1')->prefix("v1")->name("api.v1")->group(function () {
+
 Route::post('create_domastic_booking_step1', 'BookingController@createDomasticBookingStep1')->name('create_domastic_booking_step1');
 Route::post('create_domastic_booking_step2', 'BookingController@createDomasticBookingStep2')->name('create_domastic_booking_step2');
 Route::post('create_domastic_booking_step3', 'BookingController@createDomasticBookingStep3')->name('create_domastic_booking_step3');
 Route::post('create_domastic_booking_step4', 'BookingController@createDomasticBookingStep4')->name('create_domastic_booking_step4');
 Route::post('create_domastic_booking_step5', 'BookingController@createDomasticBookingStep5')->name('create_domastic_booking_step5');
+
 Route::post('delete_image', 'BookingController@deleteImage')->name('delete_image');
+Route::post('categories', 'CategoryController@getCategoryList')->name('getCategoryList');
+Route::post('booking_detail', 'BookingController@bookingDetail')->name('bookingDetail');
+
+
 Route::post('create_international_booking_step1', 'BookingController@createInternationalBookingStep1')->name('create_international_booking_step1');
 Route::post('create_international_booking_step2', 'BookingController@createInternationalBookingStep2')->name('create_international_booking_step2');
 Route::post('create_international_booking_step3', 'BookingController@createInternationalBookingStep3')->name('create_international_booking_step3');
 Route::post('create_international_booking_step4', 'BookingController@createInternationalBookingStep4')->name('create_international_booking_step4');
 Route::post('create_international_booking_step5', 'BookingController@createInternationalBookingStep5')->name('create_international_booking_step5');
+
 Route::post('create_office_booking_step1', 'BookingController@createOfficeBookingStep1')->name('create_office_booking_step1');
 Route::post('create_office_booking_step2', 'BookingController@createOfficeBookingStep2')->name('create_office_booking_step2');
 Route::post('create_office_booking_step3', 'BookingController@createOfficeBookingStep3')->name('create_office_booking_step3');

@@ -85,5 +85,10 @@ class Booking extends Model
         return $this->belongsTo(Company::class,'company_id','user_id');
     }
 
+    public function details()
+    {
+        return $this->morphTo();
+    }
+
 
 }
