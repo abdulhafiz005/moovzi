@@ -2884,4 +2884,54 @@ class BookingController extends Controller
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
 
     }
+
+    public function cancelBooking(Request $request)
+      {
+         $status = "1";
+         $message = "Booking Canceled";
+         $o_data = [];
+         $errors = [];
+         $rules = [
+             'access_token' => 'required',
+             'booking_id' => 'required',
+         ];        
+         $messages = [
+             'access_token.required' => trans('validation.access_token_required'),
+         ];
+         $validator = Validator::make($request->all(), $rules, $messages);
+ 
+         if ($validator->fails()) {
+             $message = trans('validation.validation_error_occured');
+             $errors = $validator->messages();
+             return response()->json([
+                 'status' => "0",
+                 'message' => $message,
+                 'error' => (object) $errors,
+             ], 200);
+         }
+         $user = User::where(['user_access_token' => $request->access_token])->first();
+         if (!$user) {
+             
+             return response()->json([
+                 'status' => "0",
+                 'message' => 'User Session Expired',
+                 'oData' => [],
+                 'errors' => (object) [],
+             ]);
+         }
+         
+         $booking =Booking::find($request->booking_id);
+         $booking->admin_response='canceled';
+         $booking->status='canceled';
+         $booking->save();
+       
+         $relocation=BookingItemDelivery::where('booking_id',$request->booking_id)->first();
+         $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
+         $o_data['booking'] = convert_all_elements_to_string($booking);
+         $o_data['item_delivery_booking'] = convert_all_elements_to_string($relocation);
+         $o_data['pictures']=convert_all_elements_to_string($pictures);
+ 
+         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+ 
+      }
 }
