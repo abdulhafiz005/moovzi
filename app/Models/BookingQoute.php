@@ -25,4 +25,8 @@ class BookingQoute extends Model
     public function driver(){
         return $this->belongsTo(User::class,'driver_id');
     }
+    public function company()
+    {
+        return $this->belongsTo(User::class, 'company_id');
+    }
 }

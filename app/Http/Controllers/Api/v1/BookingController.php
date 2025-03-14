@@ -1556,4 +1556,122 @@ class BookingController extends Controller
 
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
     }
+
+    public function getOffers(Request $request){
+
+        $status = "1";
+        $message = "Booking deleted";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            'booking_id' => 'required',
+            
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+        $user = User::where(['user_access_token' => $request->access_token])->first();
+        if (!$user) {
+            
+            return response()->json([
+                'status' => "0",
+                'message' => 'User Session Expired',
+                'oData' => [],
+                'errors' => (object) [],
+            ]);
+        }
+
+
+        $offers = BookingQoute::joinRelationship('company')
+            ->select([
+                'booking_qoutes.id as id',
+                'booking_qoutes.booking_id as booking_id',
+                'companies.name as company_name',
+                'booking_qoutes.price as quoted_amount',
+                'booking_qoutes.hours as hours',
+                'booking_qoutes.status as quote_status',
+                'booking_qoutes.commission_amount as commission_amount',
+                'booking_qoutes.created_at as created_at',
+                'booking_qoutes.is_admin_approved as is_admin_approved',
+            ])
+            ->where('booking_qoutes.booking_id', $request->booking_id)
+            ->orderByDesc('booking_qoutes.id')
+            ->get();
+
+        
+        $o_data['offers']=convert_all_elements_to_string($offers);
+        return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+
+    }
+
+    public function getSingleOffer(Request $request){
+
+        $status = "1";
+        $message = "Booking deleted";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            'offer_id' => 'required',
+            
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+        $user = User::where(['user_access_token' => $request->access_token])->first();
+        if (!$user) {
+            
+            return response()->json([
+                'status' => "0",
+                'message' => 'User Session Expired',
+                'oData' => [],
+                'errors' => (object) [],
+            ]);
+        }
+
+
+        $offers = BookingQoute::joinRelationship('company')
+            ->select([
+                'booking_qoutes.id as id',
+                'booking_qoutes.booking_id as booking_id',
+                'companies.name as company_name',
+                'booking_qoutes.price as quoted_amount',
+                'booking_qoutes.hours as hours',
+                'booking_qoutes.status as quote_status',
+                'booking_qoutes.commission_amount as commission_amount',
+                'booking_qoutes.created_at as created_at',
+                'booking_qoutes.is_admin_approved as is_admin_approved',
+            ])
+            ->where('booking_qoutes.id', $request->offer_id)
+            ->orderByDesc('booking_qoutes.id')
+            ->first();
+
+        
+        $o_data['offer']=convert_all_elements_to_string($offers);
+        return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+
+    }
 }
