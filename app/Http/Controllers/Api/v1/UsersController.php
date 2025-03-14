@@ -4,7 +4,6 @@ namespace App\Http\Controllers\Api\v1;
 
 use App\Http\Controllers\Controller;
 use App\Models\User;
-use App\Models\UserAdress;
 use App\Models\UserFollow;
 use App\Models\WalletPaymentReport;
 use App\Models\VendorDetailsModel;
@@ -12,6 +11,7 @@ use App\Models\Likes;
 use App\Models\ProductModel;
 use App\Models\Settings;
 use App\Models\Rating;
+use App\Models\UserAddress;
 use DB;
 use Hash;
 use Illuminate\Http\Request;
@@ -34,7 +34,7 @@ class UsersController extends Controller
             http_response_code(401);
             echo json_encode([
                 'status' => (string) 0,
-                'message' => login_message(),
+                'message' => "Invalid access token",
                 'oData' => (object) array(),
                 'errors' => (object) [],
             ]);
@@ -47,14 +47,14 @@ class UsersController extends Controller
                 http_response_code(401);
                 echo json_encode([
                     'status' => (string) 0,
-                    'message' => login_message(),
+                    'message' =>  "Invalid access token",
                     'oData' => (object) array(),
                     'errors' => (object) [],
                 ]);
                 exit;
                 return response()->json([
                     'status' => (string) 0,
-                    'message' => login_message(),
+                    'message' =>  "Invalid access token",
                     'oData' => (object) array(),
                     'errors' => (object) [],
                 ], 401);
@@ -221,10 +221,15 @@ class UsersController extends Controller
             'latitude' => 'required',
             'longitude' => 'required',
             'location' => 'required',
+            'building_name' => 'required',
             'address' => 'required',
-            'email' => 'required',
             'access_token' => 'required',
             'is_default' => 'required',
+            'full_name' => 'required',
+            'email' => 'required',
+            'dial_code' => 'required',
+            'phone' => 'required',
+            'message' => 'required',
         ]);
 
         if ($validator->fails()) {
@@ -235,38 +240,28 @@ class UsersController extends Controller
             $user_id = $this->validateAccesToken($request->access_token);
 
             if ($request->is_default == 1) {
-                $removedefault = UserAdress::where('user_id', $user_id)->update(['is_default' => 0]);
+                $removedefault = UserAddress::where('user_id', $user_id)->update(['is_default' => 0]);
             }
-            $address = new UserAdress();
+            $address = new UserAddress();
             $address->user_id = $user_id;
             $address->full_name = $request->full_name ?? "";
             $address->dial_code = $request->dial_code ?? " ";
-            $address->phone = $request->phone ?? " ";
+            $address->phone = $request->phone ?? "";
             $address->address = $request->address;
-            $address->country_id = $request->country_id ?? 0;
-            $address->state_id = $request->emitrate_id ?? 0;
-            $address->city_id = $request->city_id ?? 0;
-            $address->area_id = $request->area_id ?? 0;
-
-            $address->apartment = $request->apartment??'';
-            $address->street = $request->street??'';
-            
             $address->land_mark = $request->land_mark??'';
             $address->building_name = $request->building_name??'';
             $address->latitude = $request->latitude;
             $address->longitude = $request->longitude;
             $address->location = $request->location;
-            $address->address_type = $request->address_type ?? 0;
+            $address->address_type = $request->address_type ?? 'Home';
             $address->is_default = $request->is_default;
-            $address->status = 1;
             $address->email=$request->email;
+            $address->message = $request->message;
             $address->save();
             $status = (string) 1;
             $message = "Address added successfully";
-            $o_data = UserAdress::get_address_details($address->id);
-            foreach ($o_data as $key => $value) {
-                //$o_data[$key]->land_mark = (string)$value->land_mark;
-            }
+            $o_data = UserAddress::get_address_details($address->id);
+            
         }
         return response()->json(['status' => $status, 'message' => $message, 'errors' => $errors, 'oData' => $o_data]);
     }
@@ -286,7 +281,12 @@ class UsersController extends Controller
             'address' => 'required',
             'access_token' => 'required',
             'is_default' => 'required',
+            'full_name' => 'required',
             'email' => 'required',
+            'dial_code' => 'required',
+            'phone' => 'required',
+            'message' => 'required',
+
         ]);
         
         if ($validator->fails()) {
@@ -295,43 +295,33 @@ class UsersController extends Controller
             $errors = $validator->messages();
         } else {
             $user_id = $this->validateAccesToken($request->access_token);
-            $address = UserAdress::find($request->address_id);
+            $address = UserAddress::find($request->address_id);
             if (!$address) {
                 $status = (string) 0;
                 $message = "No data found";
             } else {
                 if ($request->is_default == 1) {
-                    $removedefault = UserAdress::where('user_id', $user_id)->update(['is_default' => 0]);
+                    $removedefault = UserAddress::where('user_id', $user_id)->update(['is_default' => 0]);
                 }
-                $address = UserAdress::find($request->address_id);
+                $address = UserAddress::find($request->address_id);
                 $address->user_id = $user_id;
                 $address->full_name = $request->full_name ?? " ";
                 $address->dial_code = $request->dial_code ?? " ";
                 $address->phone = $request->phone ?? " ";
                 $address->address = $request->address;
-                $address->country_id = $request->country_id ?? 0;
-                $address->state_id = $request->emitrate_id ?? 0;
-                $address->city_id = $request->city_id ?? 0;
-                $address->area_id = $request->area_id ?? 0;
-                $address->apartment = $request->apartment??'';
-                $address->street = $request->street??'';
                 $address->land_mark = $request->land_mark;
                 $address->building_name = $request->building_name??'';
                 $address->latitude = $request->latitude;
                 $address->longitude = $request->longitude;
                 $address->location = $request->location;
-                $address->address_type = $request->address_type ?? 0;
+                $address->address_type = $request->address_type ?? 'Home';
                 $address->is_default = $request->is_default;
-                $address->email=$request->email;
-                $address->status = 1;
+                $address->message = $request->message;
                 $address->save();
                 $status = (string) 1;
                 $message = "Address updated successfully";
 
-                $o_data = UserAdress::get_address_details($address->id);
-                foreach ($o_data as $key => $value) {
-                   // $o_data[$key]->land_mark = (string)$value->land_mark;
-                }
+                $o_data = UserAddress::get_address_details($address->id);
             }
         }
         return response()->json(['status' => $status, 'message' => $message, 'errors' => $errors, 'oData' => $o_data]);
@@ -354,20 +344,17 @@ class UsersController extends Controller
             $errors = $validator->messages();
         } else {
             $user_id = $this->validateAccesToken($request->access_token);
-            $address = UserAdress::find($request->address_id);
+            $address = UserAddress::find($request->address_id);
             if (!$address) {
                 $status = (string) 0;
                 $message = "No data found";
             } else {
-                $removedefault = UserAdress::where('user_id', $user_id)->update(['is_default' => 0]);
+                $removedefault = UserAddress::where('user_id', $user_id)->update(['is_default' => 0]);
                 $address->is_default = 1;
                 $address->save();
                 $status = (string) 1;
                 $message = "Address set as default";
-                $o_data = UserAdress::get_address_list($user_id);
-                foreach ($o_data as $key => $value) {
-                    $o_data[$key]->land_mark = (string)$value->land_mark;
-                }
+                $o_data = UserAddress::get_address_list($user_id);
             }
         }
         return response()->json(['status' => $status, 'message' => $message, 'errors' => $errors, 'oData' => $o_data]);
@@ -389,7 +376,7 @@ class UsersController extends Controller
             $errors = $validator->messages();
         } else {
             $user_id = $this->validateAccesToken($request->access_token);
-            $address = UserAdress::find($request->address_id);
+            $address = UserAddress::find($request->address_id);
             if (!$address) {
                 $status = (string) 0;
                 $message = "No data found";
@@ -400,14 +387,14 @@ class UsersController extends Controller
                 if($address->is_default == 1){
                     $address->is_default = 0;
                     $address->save();
-                    $check = UserAdress::where('user_id','=' ,$user_id)->orderBy('id','desc')->get()->first();
+                    $check = UserAddress::where('user_id','=' ,$user_id)->orderBy('id','desc')->get()->first();
                     
-                    $ad = UserAdress::find($check->id);
+                    $ad = UserAddress::find($check->id);
                     $ad->is_default = 1;
                     $ad->save();
                 }
                 $message = "Address deleted successfully";
-                $o_data = UserAdress::get_address_list($user_id);
+                $o_data = UserAddress::get_address_list($user_id);
                 foreach ($o_data as $key => $value) {
                     $o_data[$key]->land_mark = (string)$value->land_mark;
                 }
@@ -433,7 +420,7 @@ class UsersController extends Controller
             $user_id = $this->validateAccesToken($request->access_token);
             $status = (string) 1;
             $message = "Address fetched successfully";
-            $o_data = UserAdress::get_address_list($user_id);
+            $o_data = UserAddress::get_address_list($user_id);
             foreach ($o_data as $key => $value) {
                 $o_data[$key]->land_mark = (string)$value->land_mark;
             }
@@ -718,7 +705,7 @@ class UsersController extends Controller
 
             // } else {
             $user = User::find($user_id);
-            // $address = UserAdress::get_user_default_address($user_id);
+            // $address = UserAddress::get_user_default_address($user_id);
             // if (empty($address)) {
             //     $status = (string) 0;
             //     $message = "You are not added any address, Please add address";

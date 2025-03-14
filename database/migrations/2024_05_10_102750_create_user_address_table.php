@@ -19,10 +19,8 @@ return new class extends Migration
             $table->string('full_name', 255);
             $table->string('dial_code', 5);
             $table->string('phone', 20);
+            $table->string('email');
             $table->text('address');
-            $table->unsignedInteger('country_id')->default(0);
-            $table->unsignedInteger('state_id')->default(0);
-            $table->unsignedInteger('city_id')->default(0);
             $table->string('address_type', 255)->default('Home');
             $table->integer('status')->default(1);
             $table->integer('is_default')->default(0);
@@ -31,9 +29,7 @@ return new class extends Migration
             $table->string('latitude', 600)->nullable();
             $table->string('longitude', 600)->nullable();
             $table->string('location', 1600)->nullable();
-            $table->string('area_id', 255)->default('');
-            $table->string('apartment', 255)->default('');
-            $table->string('street', 255)->default('');
+            $table->string('message', 1600)->nullable();
             $table->timestamps(true); 
         });
     }
@@ -45,8 +41,6 @@ return new class extends Migration
      */
     public function down()
     {
-        Schema::table('user_address', function (Blueprint $table) {
-            //
-        });
+        Schema::dropIfExists('user_address');
     }
 };
