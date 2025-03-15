@@ -145,6 +145,8 @@ class AuthController extends Controller
         }
     }
 
+    
+
     public function social_login(Request $request)
     {
 

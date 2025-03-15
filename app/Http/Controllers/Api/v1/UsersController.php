@@ -663,7 +663,7 @@ class UsersController extends Controller
         $message = "";
         $o_data = [];
         $errors = [];
-        $user_id = $this->validateAccesToken($request->access_token);
+        
         $validator = Validator::make($request->all(), [
             'access_token' => 'required',
             'old_password'         => 'required',
@@ -675,6 +675,17 @@ class UsersController extends Controller
             $message = "Validation error occured";
             $errors = $validator->messages();
         } else {
+            $user = User::where(['user_access_token' => $request->access_token])->first();
+            if (!$user) {
+                
+                return response()->json([
+                    'status' => "0",
+                    'message' => 'User Session Expired',
+                    'oData' => [],
+                    'errors' => (object) [],
+                ]);
+            }
+            $user_id=$user->id;
             $user = User::find($user_id);
             if (Hash::check($request->old_password, $user->password)) {
                 $user->password = bcrypt($request->new_password);
