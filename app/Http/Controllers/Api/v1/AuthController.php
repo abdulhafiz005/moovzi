@@ -897,11 +897,11 @@ class AuthController extends Controller
                 $res = false;
                 // $mailbody = view("email_templates.forgot_mail", compact('name', 'otp'));
 
-                if (config('global.server_mode') == 'local') {
-                    \Artisan::call("send:send_forgot_email --uri=" . urlencode($user->email) . " --uri2=" . $otp . " --uri3=" . urlencode($name));
-                } else {
-                    exec("php " . base_path() . "/artisan send:send_forgot_email --uri=" . urlencode($user->email) . " --uri2=" . $otp . " --uri3=" . urlencode($name) . " > /dev/null 2>&1 & ");
-                }
+                // if (config('global.server_mode') == 'local') {
+                //     \Artisan::call("send:send_forgot_email --uri=" . urlencode($user->email) . " --uri2=" . $otp . " --uri3=" . urlencode($name));
+                // } else {
+                //     exec("php " . base_path() . "/artisan send:send_forgot_email --uri=" . urlencode($user->email) . " --uri2=" . $otp . " --uri3=" . urlencode($name) . " > /dev/null 2>&1 & ");
+                // }
 
 
                     $res = true;
