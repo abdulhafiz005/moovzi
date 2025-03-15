@@ -125,7 +125,17 @@ class UsersController extends Controller
             $errors = $validator->messages();
         } else {
 
-            $user_id = $this->validateAccesToken($request->access_token);
+            $user = User::where(['user_access_token' => $request->access_token])->first();
+         if (!$user) {
+             
+             return response()->json([
+                 'status' => "0",
+                 'message' => 'User Session Expired',
+                 'oData' => [],
+                 'errors' => (object) [],
+             ]);
+         }
+         $user_id=$user->id;
            
             $data = User::where(['users.id' => $user_id])->get();
             if ($data->count() > 0) {
