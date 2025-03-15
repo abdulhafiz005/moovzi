@@ -166,7 +166,7 @@ class AuthController extends Controller
                 'error' => (object) $errors,
             ], 200);
         }
-        if ($user = User::where('email', $request->email)->where("deleted", 0)->first()) {
+        if ($user = User::where('email', $request->email)->first()) {
              $user->user_device_type =  $request->device_type;
                $user->user_device_token =  $request->fcm_token;
                $user->save();
