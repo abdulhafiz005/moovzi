@@ -880,7 +880,7 @@ class AuthController extends Controller
         } else {
 
             $lemail = strtolower($request->email);
-            $user = User::whereRaw("LOWER(email) = '$lemail'")->where('deleted', 0)->first();
+            $user = User::whereRaw("LOWER(email) = '$lemail'")->first();
             if ($user) {
                 if ($user->is_social) {
                     $status = "0";
