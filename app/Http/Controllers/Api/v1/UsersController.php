@@ -513,11 +513,11 @@ class UsersController extends Controller
             $message = "Profile updated Successfully";
 
             //enable exec on server
-            if (config('global.server_mode') == 'local') {
-                \Artisan::call('update:firebase_node ' . $user_id);
-            } else {
-                exec("php " . base_path() . "/artisan update:firebase_node " . $user_id . " > /dev/null 2>&1 & ");
-            }
+            // if (config('global.server_mode') == 'local') {
+            //     \Artisan::call('update:firebase_node ' . $user_id);
+            // } else {
+            //     exec("php " . base_path() . "/artisan update:firebase_node " . $user_id . " > /dev/null 2>&1 & ");
+            // }
         }
         return response()->json(['status' => $status, 'message' => $message, 'errors' => $errors, 'user' => $o_data]);
     }
