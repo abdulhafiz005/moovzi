@@ -110,10 +110,9 @@ Route::namespace('App\Http\Controllers\Api\v1')->prefix("v1")->name("api.v1.")->
   Route::post('/re_order_service', 'ServiceOrderController@re_order_service');
   
   Route::post('favourites', 'UsersController@favourites')->name('favourites');
-  Route::post('/my_profile', 'UsersController@my_profile')->name('my_profile');
+  
   Route::post('like_dislike', 'UsersController@like_dislike')->name('like_dislike');
   Route::post('rate', 'RatingController@add_rating')->name('rate');
-  Route::post('/update_user_profile', 'UsersController@update_user_profile');
   Route::post('list_products', 'ProductController@list')->name('list_products');
   Route::post('product_filters', 'ProductController@product_filters')->name('product_filters');
   Route::post('product_details', 'ProductController@details')->name('product_details');
@@ -266,6 +265,11 @@ Route::namespace('Api\v1')->prefix("v1")->name("api.v1")->group(function () {
   Route::post('/delete_address', 'UsersController@delete_address')->name('delete_address');
   Route::post('/list_address', 'UsersController@list_address')->name('list_address');
   Route::post('/set_default_address', 'UsersController@setdefault')->name('set_default_address');
+
+  Route::post('/my_profile', 'UsersController@my_profile')->name('my_profile');
+  Route::post('/update_user_profile', 'UsersController@update_user_profile');
+
+
 });
 Route::namespace('Api\v1')->prefix("v1/auth")->name("api.v1.auth")->group(function () {
   Route::post('signup', 'AuthController@signup')->name('signup');
