@@ -12,6 +12,7 @@ use App\Models\ProductModel;
 use App\Models\Settings;
 use App\Models\Rating;
 use App\Models\UserAddress;
+use App\Models\BusinessEnquiry;
 use DB;
 use Hash;
 use Illuminate\Http\Request;
@@ -1142,6 +1143,70 @@ class UsersController extends Controller
             
         }
         return response()->json(['status' => $status, 'message' => $message, 'errors' => $errors, 'oData' => ($d)]);
+    }
+
+    public function BusinessEnquiry(Request $request){
+
+        $validator = Validator::make($request->all(), [
+            'name' => 'required',
+            'email' => 'required',
+            'phone' => 'required',
+            'dial_code' => 'required',
+            'business_name' => 'required',
+            'enquiry'=>'required'
+           // 'access_token'=>'required'
+        ]);
+
+        $status = 1;
+        $message = "";
+        $o_data = [];
+        $errors = [];
+       
+
+        if ($validator->fails()) {
+            $message = "Validation error occured";
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => 0,
+                'message' => $message,
+                'errors' => (object) $errors,
+            ], 200);
+        }
+
+        if ($validator->fails()) {
+            return response()->error('Invalid request', $validator->messages());
+        }
+
+        //140
+        $user = User::where(['user_access_token' => $request->access_token])->first();
+        if (!$user) {
+            
+            return response()->json([
+                'status' => "0",
+                'message' => 'User Session Expired',
+                'oData' => [],
+                'errors' => (object) [],
+            ]);
+        }
+        $user_id=$user->id;
+        $vendor_message=new BusinessEnquiry;
+        $vendor_message->user_id=$user_id;
+        $vendor_message->name= $request->name;
+        $vendor_message->email=$request->email;
+        $vendor_message->phone=$request->phone;
+        $vendor_message->dial_code=$request->dial_code;
+        $vendor_message->business_name=$request->business_name;
+        $vendor_message->enquiry=$request->enquiry;
+        $vendor_message->save();
+
+        
+
+        $o_data['enquiry'] = convert_all_elements_to_string($vendor_message->toArray());
+        $message="Message sent Successfully";
+        
+        return response()->json(['status' => $status, 'message' => $message, 'errors' => (object) $errors, 'oData' => $o_data], 200);
+
+        
     }
     
 }
