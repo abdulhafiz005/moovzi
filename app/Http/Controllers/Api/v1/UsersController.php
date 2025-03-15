@@ -144,9 +144,7 @@ class UsersController extends Controller
                 
                 $img = !$o_data->profile_image ? asset("storage/placeholder.png") : asset("storage/user/".$o_data->profile_image);
                
-                $settings = Settings::find('1');
                 $o_data->user_image = (string) $img;
-                $o_data->reward_points = (string) $settings->booking_points;
                 $o_data = convert_all_elements_to_string($o_data);
                 $status = (string) 1;
                 $message = "data fetched Successfully";
@@ -443,7 +441,6 @@ class UsersController extends Controller
         $message = "";
         $o_data = [];
         $errors = [];
-        $user_id = $this->validateAccesToken($request->access_token);
         $validator = Validator::make($request->all(), [
             'access_token' => 'required',
             'first_name'  => 'required',
@@ -459,9 +456,19 @@ class UsersController extends Controller
             $message = "Validation error occured";
             $errors = $validator->messages();
         } else {
-            $user = User::find($user_id);
+            
 
-          
+            $user = User::where(['user_access_token' => $request->access_token])->first();
+            if (!$user) {
+                
+                return response()->json([
+                    'status' => "0",
+                    'message' => 'User Session Expired',
+                    'oData' => [],
+                    'errors' => (object) [],
+                ]);
+            }
+            $user_id=$user->id;
 
             if ($file = $request->file("user_image")) {
                 $response = image_upload($request, 'user', 'user_image');
@@ -485,15 +492,11 @@ class UsersController extends Controller
             $user->last_name    = $request->last_name;
             
             $user->name    = $user->first_name.' '.$user->last_name;
-            $user->customer_type    =  $request->customer_type;
-            if($trade_license){
-            $user->trade_license    =  $trade_license;
-            }
-            $user->company_name    = $request->company_name;
             
-            // $user->email      = $request->email;
-            // $user->dial_code         = $request->dial_code;
-            // $user->phone         = $request->phone;
+            
+             $user->email      = $request->email;
+             $user->dial_code         = $request->dial_code;
+             $user->phone         = $request->phone;
             // $user->country_id         = $request->country_id;
             $user->save();
 
