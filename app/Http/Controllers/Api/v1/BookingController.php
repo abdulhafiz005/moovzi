@@ -2691,10 +2691,12 @@ class BookingController extends Controller
         
         $pictures = BookingPicture::where('booking_id',$request->booking_id)->with('category')->get();
         $o_data['booking'] = convert_all_elements_to_string($booking);
-        $booking-$o_data['booking']['other_details']=(object) [];
-        if($booking->category_id == Category::DomesticHomeRelocation){
-            $o_data['booking']['other_details']=$booking->booking_home_relocation;
-        }
+        $o_data['booking']['other_details'] = (object) []; 
+
+            if ($booking->category_id == Category::DomesticHomeRelocation) {
+                $o_data['booking']['other_details'] = $booking->booking_home_relocation;
+            }
+
         else if($booking->category_id == Category::InternationalHomeRelocation){
             $o_data['booking']['other_details']=$booking->booking_home_relocation;
         }
@@ -2750,6 +2752,7 @@ class BookingController extends Controller
         if($bookings->count()>0){
             foreach($bookings as $booking){
                 $booking->other_details=(object) [];
+                $booking->pictures=(object) [];
                 $booking->pictures = BookingPicture::where('booking_id',$booking->id)->get();
                 if($booking->category_id == Category::DomesticHomeRelocation){
                     $booking->other_details=$booking->booking_home_relocation;
