@@ -2743,7 +2743,10 @@ class BookingController extends Controller
         }
         $all_bookings=[];
 
-        $bookings =Booking::withCount('booking_qoutes')->where('sender_id',$user->id)->get();
+        $limit = isset($request->limit) ? $request->limit : 10;
+        $offset = isset($request->page) ? ($request->page - 1) * $request->limit : 0;
+    
+        $bookings =Booking::withCount('booking_qoutes')->where('sender_id',$user->id)->limit($limit)->skip($offset)->get();
         if($bookings->count()>0){
             foreach($bookings as $booking){
                 $booking->pictures = BookingPicture::where('booking_id',$booking->id)->get();
@@ -2806,7 +2809,7 @@ class BookingController extends Controller
 
         $offers = BookingQoute::with('company')
         ->where('booking_id', $request->booking_id)
-        ->first();
+        ->get();
 
         
         $o_data['offers']=convert_all_elements_to_string($offers);
