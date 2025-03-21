@@ -2692,7 +2692,7 @@ class BookingController extends Controller
         $pictures = BookingPicture::where('booking_id',$request->booking_id)->with('category')->get();
         $o_data['booking'] = convert_all_elements_to_string($booking);
         $o_data['booking']['other_details'] = (object) []; 
-
+        $o_data['booking']['category']=$booking->category;
             if ($booking->category_id == Category::DomesticHomeRelocation) {
                 $o_data['booking']['other_details'] = $booking->booking_home_relocation;
             }
