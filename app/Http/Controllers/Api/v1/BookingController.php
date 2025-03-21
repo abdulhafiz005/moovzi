@@ -2687,11 +2687,11 @@ class BookingController extends Controller
             ]);
         }
 
-        $booking =Booking::withCount('booking_qoutes')->find($request->booking_id);
+        $booking =Booking::withCount('booking_qoutes')->with('category')->find($request->booking_id);
         
-        $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
+        $pictures = BookingPicture::where('booking_id',$request->booking_id)->with('category')->get();
         $o_data['booking'] = convert_all_elements_to_string($booking);
-        
+        $booking-$o_data['booking']['other_details']=(object) [];
         if($booking->category_id == Category::DomesticHomeRelocation){
             $o_data['booking']['other_details']=$booking->booking_home_relocation;
         }
@@ -2746,9 +2746,10 @@ class BookingController extends Controller
         $limit = isset($request->limit) ? $request->limit : 10;
         $offset = isset($request->page) ? ($request->page - 1) * $request->limit : 0;
     
-        $bookings =Booking::withCount('booking_qoutes')->where('sender_id',$user->id)->orderBy('id','desc')->limit($limit)->skip($offset)->get();
+        $bookings =Booking::withCount('booking_qoutes')->with('category')->where('admin_response','!=','not_completed')->where('sender_id',$user->id)->orderBy('id','desc')->limit($limit)->skip($offset)->get();
         if($bookings->count()>0){
             foreach($bookings as $booking){
+                $booking->other_details=(object) [];
                 $booking->pictures = BookingPicture::where('booking_id',$booking->id)->get();
                 if($booking->category_id == Category::DomesticHomeRelocation){
                     $booking->other_details=$booking->booking_home_relocation;
