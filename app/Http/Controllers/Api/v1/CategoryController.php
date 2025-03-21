@@ -23,7 +23,7 @@ class CategoryController extends Controller
         $o_data = [];
         $errors = [];
 
-        $categories = Category::get();
+        $categories = Category::orderBy('id', 'asc')->get();
         $o_data['categories']=convert_all_elements_to_string($categories);
 
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200);

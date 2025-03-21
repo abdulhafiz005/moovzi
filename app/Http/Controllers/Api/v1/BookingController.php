@@ -2804,23 +2804,9 @@ class BookingController extends Controller
         }
 
 
-        $offers = BookingQoute::joinRelationship('company')
-            ->select([
-                'booking_qoutes.id as id',
-                'booking_qoutes.booking_id as booking_id',
-                'companies.name as company_name',
-                'booking_qoutes.price as quoted_amount',
-                'booking_qoutes.hours as hours',
-                'booking_qoutes.status as quote_status',
-                'booking_qoutes.commission_amount as commission_amount',
-                'booking_qoutes.created_at as created_at',
-                'booking_qoutes.is_admin_approved as is_admin_approved',
-            ])
-            ->where('booking_qoutes.booking_id', $request->booking_id)
-            ->where('booking_qoutes.status', '!=','rejected')
-            
-            ->orderByDesc('booking_qoutes.id')
-            ->get();
+        $offers = BookingQoute::with('company')
+        ->where('booking_id', $request->booking_id)
+        ->first();
 
         
         $o_data['offers']=convert_all_elements_to_string($offers);
@@ -2865,21 +2851,12 @@ class BookingController extends Controller
         }
 
 
-        $offers = BookingQoute::joinRelationship('company')
-            ->select([
-                'booking_qoutes.id as id',
-                'booking_qoutes.booking_id as booking_id',
-                'companies.name as company_name',
-                'booking_qoutes.price as quoted_amount',
-                'booking_qoutes.hours as hours',
-                'booking_qoutes.status as quote_status',
-                'booking_qoutes.commission_amount as commission_amount',
-                'booking_qoutes.created_at as created_at',
-                'booking_qoutes.is_admin_approved as is_admin_approved',
-            ])
-            ->where('booking_qoutes.id', $request->offer_id)
-            ->orderByDesc('booking_qoutes.id')
-            ->first();
+        $offers = BookingQoute::with('company')
+        ->where('id', $request->offer_id)
+        ->first();
+    
+    
+
 
         
         $o_data['offer']=convert_all_elements_to_string($offers);
