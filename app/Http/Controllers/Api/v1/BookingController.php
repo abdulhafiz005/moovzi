@@ -2746,7 +2746,7 @@ class BookingController extends Controller
         $limit = isset($request->limit) ? $request->limit : 10;
         $offset = isset($request->page) ? ($request->page - 1) * $request->limit : 0;
     
-        $bookings =Booking::withCount('booking_qoutes')->where('sender_id',$user->id)->limit($limit)->skip($offset)->orderBy('desc','id')->get();
+        $bookings =Booking::withCount('booking_qoutes')->where('sender_id',$user->id)->orderBy('desc','id')->limit($limit)->skip($offset)->get();
         if($bookings->count()>0){
             foreach($bookings as $booking){
                 $booking->pictures = BookingPicture::where('booking_id',$booking->id)->get();
