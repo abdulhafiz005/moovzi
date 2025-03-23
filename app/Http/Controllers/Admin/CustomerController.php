@@ -230,7 +230,7 @@ class CustomerController extends Controller
             $query->select('user_id')
                 ->from('blacklists')
                 ->whereColumn('users.id', '=', 'blacklists.user_id');
-        })->where('role_id', 3)
+        })->where('phone_verified', 1)
             ->addSelect(['total_new_requests' => Booking::selectRaw('count(*) as total_new_requests')
                 ->whereColumn('users.id', 'bookings.sender_id')
                 ->where('bookings.admin_response', 'pending')])
