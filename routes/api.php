@@ -253,6 +253,7 @@ Route::namespace('Api\v1')->prefix("v1")->name("api.v1")->group(function () {
   Route::post('reject_offer', 'BookingController@rejectOffer')->name('rejectOffer');
   Route::post('cancel_booking', 'BookingController@cancelBooking')->name('cancelBooking');
   Route::post('get_category_list', 'CategoryController@getCategoryList')->name('getCategoryList');
+  Route::post('get_company_detail', 'CompanyController@getCompanyDetail')->name('get_company_detail');
 
   Route::post('create_booking_step1', 'BookingController@createBookingStep1')->name('create_booking_step1');
   Route::post('create_booking_step2', 'BookingController@createBookingStep2')->name('create_booking_step2');
