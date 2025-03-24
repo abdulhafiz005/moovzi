@@ -20,7 +20,8 @@ class VehicleModelController extends Controller
     {
         $page_heading = "Vehicle Models";
         $mdels = VehicleModel::get();
-        return view('admin.vehicle_model.list',compact('mdels'));
+        
+        return view('admin.vehicle_model.list',compact('mdels','page_heading'));
     }
 
     /**
