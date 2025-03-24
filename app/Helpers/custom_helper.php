@@ -5,6 +5,23 @@ use Twilio\Rest\Client;
 use Twilio\Exceptions\TwilioException;
 use Illuminate\Support\Facades\DB;
 use App\Models\Category;
+
+if (! function_exists('web_date_in_timezone') ) {
+    function web_date_in_timezone($date, $format="d M Y h:i A",$server_time_zone="Etc/GMT")
+    {
+//            $timezone = session('user_timezone');
+         // $timezone = 'Asia/Dubai';
+        $timezone = 'Asia/Dubai';
+        if(!$timezone){
+            $timezone = $server_time_zone;
+        }
+        $timezone_server    = new DateTimeZone($server_time_zone);
+        $timezone_user      = new DateTimeZone($timezone);
+        $dt = new DateTime($date, $timezone_server);
+        $dt->setTimezone($timezone_user);
+        return $dt->format($format);
+    }
+}
 if (! function_exists('get_storage_path') ) {
     function get_storage_path( $filename='', $dir='' )
     {
