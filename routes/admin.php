@@ -242,6 +242,13 @@ Route::get("vehilce/model/create", "Admin\VehicleModelController@create");
     Route::delete("vehilce/type/delete/{id}", "Admin\VehicleTypeController@destroy");
     Route::post("vehilce/type/store", "Admin\VehicleTypeController@store");
 
+
+    Route::get("faq", "Admin\FaqController@index");
+    Route::match(array('GET', 'POST'), 'faq/create', 'Admin\FaqController@create');
+    Route::get("faq/edit/{id}", "Admin\FaqController@edit");
+    Route::post("faq/update", "Admin\FaqController@update");
+    Route::delete("faq/delete/{id}", "Admin\FaqController@delete");
+
 // customres
 
 Route::get('customers/lists/all','Admin\CustomerController@listCust')->name('customers.list.all');

@@ -275,6 +275,9 @@ Route::namespace('Api\v1')->prefix("v1")->name("api.v1")->group(function () {
   Route::post('/update_user_profile', 'UsersController@update_user_profile');
   Route::post('/change_password', 'UsersController@change_password');
   Route::post('/business_enquiry', 'UsersController@BusinessEnquiry');
+
+  Route::post('/get_page', 'CMS@get_page');
+  Route::post('/get_faq', 'CMS@get_faq');
   
 
 

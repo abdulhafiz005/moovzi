@@ -383,6 +383,11 @@ if (isset($urlParts['query'])) {
                             </a>
                         </li>
                     @endif
+                    @if(check_permission('faq','View'))
+                    <li>
+                        <a class="{{preg_match('/admin\/faq/', $CurrentUrl) ? 'active' : null}}" href="{{ url('admin/faq') }}"> <span class="text">FAQ</span></a>
+                    </li>
+                    @endif
                     <li>
                         <a href="{{ route('aboutus_page_details') }}"
                             class="@if(in_array(\Route::currentRouteName(),["aboutus_page_details"])) active @endif">
