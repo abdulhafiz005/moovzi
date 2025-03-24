@@ -15,10 +15,9 @@ return new class extends Migration
     {
        
         Schema::table('manufacturers', function (Blueprint $table) {
-            $table->id();
-            $table->string('name')->nullable();
-            $table->string('status')->nullable();
-            $table->timestamps();
+           
+            $table->string('name')->nullable()->change();;
+            $table->string('status')->nullable()->change();;
         });
     }
 
