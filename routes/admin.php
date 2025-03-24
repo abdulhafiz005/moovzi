@@ -235,6 +235,13 @@ Route::get("vehilce/model/create", "Admin\VehicleModelController@create");
     Route::delete("vehilce/model/delete/{id}", "Admin\VehicleModelController@destroy");
     Route::post("vehilce/model/store", "Admin\VehicleModelController@store");
 
+    Route::get("vehilce/type/create", "Admin\VehicleTypeController@create");
+    Route::get("vehilce/type", "Admin\VehicleTypeController@index");
+    Route::get("vehilce/type/edit/{id}", "Admin\VehicleTypeController@edit");
+    Route::post("vehilce/type/update/{id}", "Admin\VehicleTypeController@update");
+    Route::delete("vehilce/type/delete/{id}", "Admin\VehicleTypeController@destroy");
+    Route::post("vehilce/type/store", "Admin\VehicleTypeController@store");
+
 // customres
 
 Route::get('customers/lists/all','Admin\CustomerController@listCust')->name('customers.list.all');

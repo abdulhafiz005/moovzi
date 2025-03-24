@@ -497,6 +497,12 @@ if (isset($urlParts['query'])) {
                         <a class="{{preg_match('/admin\/vehilce\/model/', $CurrentUrl) ? 'active' : null}}" href="{{ url('admin/vehilce/model') }}"><span class="text">Models</span></a>
                     </li>   
                     @endif
+
+                    @if(check_permission('model','View'))
+                    <li>
+                        <a class="{{preg_match('/admin\/vehilce\/type/', $CurrentUrl) ? 'active' : null}}" href="{{ url('admin/vehilce/type') }}"><span class="text">Vehicle Type</span></a>
+                    </li>   
+                    @endif  
 {{--                   
 
                     @if(get_user_permission('languages','u'))
