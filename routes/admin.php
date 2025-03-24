@@ -228,12 +228,12 @@ Route::post("manufacturer/update/{id}", "Admin\ManufacturerController@update")->
 Route::delete("manufacturer/delete/{id}", "Admin\ManufacturerController@delete")->name('manufacturer.delete');
 Route::post("manufacturer_save", "Admin\ManufacturerController@store")->name('manufacturer.store');
 
-Route::get("vehilce/model/create", "VehicleModelController@create");
-    Route::get("vehilce/model", "VehicleModelController@index");
-    Route::get("vehilce/model/edit/{id}", "VehicleModelController@edit");
-    Route::post("vehilce/model/update/{id}", "VehicleModelController@update");
-    Route::delete("vehilce/model/delete/{id}", "VehicleModelController@destroy");
-    Route::post("vehilce/model/store", "VehicleModelController@store");
+Route::get("vehilce/model/create", "Admin\VehicleModelController@create");
+    Route::get("vehilce/model", "Admin\VehicleModelController@index");
+    Route::get("vehilce/model/edit/{id}", "Admin\VehicleModelController@edit");
+    Route::post("vehilce/model/update/{id}", "Admin\VehicleModelController@update");
+    Route::delete("vehilce/model/delete/{id}", "Admin\VehicleModelController@destroy");
+    Route::post("vehilce/model/store", "Admin\VehicleModelController@store");
 
 // customres
 
