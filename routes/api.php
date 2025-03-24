@@ -255,6 +255,9 @@ Route::namespace('Api\v1')->prefix("v1")->name("api.v1")->group(function () {
   Route::post('get_category_list', 'CategoryController@getCategoryList')->name('getCategoryList');
   Route::post('get_company_detail', 'CompanyController@getCompanyDetail')->name('get_company_detail');
 
+  Route::post('/vehicle_make', 'VehicleController@vehicle_make')->name('vehicle_make');
+    Route::post('/vehicle_model', 'VehicleController@vehicle_model')->name('vehicle_model');
+
   Route::post('create_booking_step1', 'BookingController@createBookingStep1')->name('create_booking_step1');
   Route::post('create_booking_step2', 'BookingController@createBookingStep2')->name('create_booking_step2');
   Route::post('create_booking_step3', 'BookingController@createBookingStep3')->name('create_booking_step3');

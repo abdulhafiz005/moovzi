@@ -220,6 +220,21 @@ Route::get('company/bookings/{id}/{status}','Admin\CompaniesController@company_b
 Route::post('getCompanyBookingList/{id}/{status}','Admin\CompaniesController@getCompanyBookingList')->name('getCompanyBookingList');
 
 
+Route::get("manufacturer", "Admin\ManufacturerController@index")->name('manufacturer.index');
+Route::get("manufacturer/create", "Admin\ManufacturerController@create")->name('manufacturer.create');
+Route::post("manufacturer/change_status", "Admin\CitiesController@change_status")->name('manufacturer.change_status');
+Route::get("manufacturer/edit/{id}", "Admin\ManufacturerController@edit")->name('manufacturer.edit');
+Route::post("manufacturer/update/{id}", "Admin\ManufacturerController@update")->name('manufacturer.update');
+Route::delete("manufacturer/delete/{id}", "Admin\ManufacturerController@delete")->name('manufacturer.delete');
+Route::post("manufacturer_save", "Admin\ManufacturerController@store")->name('manufacturer.store');
+
+Route::get("vehilce/model/create", "VehicleModelController@create");
+    Route::get("vehilce/model", "VehicleModelController@index");
+    Route::get("vehilce/model/edit/{id}", "VehicleModelController@edit");
+    Route::post("vehilce/model/update/{id}", "VehicleModelController@update");
+    Route::delete("vehilce/model/delete/{id}", "VehicleModelController@destroy");
+    Route::post("vehilce/model/store", "VehicleModelController@store");
+
 // customres
 
 Route::get('customers/lists/all','Admin\CustomerController@listCust')->name('customers.list.all');

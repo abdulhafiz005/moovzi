@@ -1,3 +1,19 @@
+<?php
+// $_current_user = \Request::get('_current_user');
+// $userid = Auth::user()->id;
+// if ($userid > 1) {
+//     $privileges = \App\Models\UserPrivileges::privilege();
+//     $privileges = json_decode($privileges, true);
+// }
+$_current_user = \Request::get('_current_user');
+    $CurrentUrl = url()->current();
+    $currentUrlfull = url()->full(); 
+$urlParts = parse_url($currentUrlfull);
+$query = [];
+if (isset($urlParts['query'])) {
+    parse_str($urlParts['query'], $query);
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -470,7 +486,17 @@
                             </a>
                         </li>
                     @endif
-
+                    @if(check_permission('manufacturer','View'))
+                    <li>
+                        <a class="{{preg_match('/admin\/manufacturer/', $CurrentUrl) ? 'active' : null}}" href="{{ url('admin/manufacturer') }}"><span class="text">Make</span></a>
+                    </li>
+                    @endif
+                    
+                    @if(check_permission('model','View'))
+                    <li>
+                        <a class="{{preg_match('/admin\/vehilce\/model/', $CurrentUrl) ? 'active' : null}}" href="{{ url('admin/vehilce/model') }}"><span class="text">Models</span></a>
+                    </li>   
+                    @endif
 {{--                   
 
                     @if(get_user_permission('languages','u'))
