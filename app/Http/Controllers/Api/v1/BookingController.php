@@ -2689,7 +2689,7 @@ class BookingController extends Controller
 
         $booking =Booking::withCount('booking_qoutes')->with('category')->find($request->booking_id);
         
-        $pictures = BookingPicture::where('booking_id',$request->booking_id)->with('category')->get();
+        $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
         $o_data['booking'] = convert_all_elements_to_string($booking);
         $o_data['booking']['other_details'] = (object) []; 
         $o_data['booking']['category']=$booking->category;
