@@ -1,40 +1,48 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, shrink-to-fit=no">
-    <title>{{env('APP_NAME')}} | Vendor Login </title>
-    <meta name="csrf-token" content="{{ csrf_token() }}"/>
-    <link rel="apple-touch-icon" sizes="76x76" href="{{ asset('') }}admin-assets/assets/img/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('') }}admin-assets/assets/img/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('') }}admin-assets/assets/img/favicon/favicon-16x16.png">
-    <link rel="manifest" href="{{ asset('') }}admin-assets/assets/img/favicon/site.webmanifest">
-    <link rel="mask-icon" href="{{ asset('') }}admin-assets/assets/img/favicon/safari-pinned-tab.svg" color="#ac772b">
-    <meta name="msapplication-TileColor" content="#da532c">
-    <meta name="theme-color" content="#ffffff">
-    <!-- <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'> -->
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link href="{{ asset('admin-assets/bootstrap/css/bootstrap.min.css') }}" rel="stylesheet" type="text/css" />
-    <link href="{{ asset('admin-assets/assets/css/plugins.css') }}" rel="stylesheet" type="text/css" />
-    <link href="{{ asset('admin-assets/assets/css/users/login-3.css') }}" rel="stylesheet" type="text/css" />
-    <link rel="stylesheet" type="text/css" href="{{ asset('admin-assets/plugins/jqvalidation/custom-jqBootstrapValidation.css') }}">
-    <link href="{{ asset('admin-assets/plugins/notification/toastr/toastr.min.css') }}" rel="stylesheet" type="text/css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <style type="text/css">
-        .invalid-feedback{
-            color: red;
-            display: block;
+@extends('front.layout')
+@section('header')
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+     <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet"/>
+     <style>
+         .select2-container--default .select2-selection--single {
+            border: 1px solid #eee;
+            border-radius: 5px;
+            padding: 3px 20px;
+            height: 56px;
+            border-color: #d1d2e1;
+            background-color: #f8f8f8;
+            font-size: 15px;
+            font-weight: 600;
         }
-    </style>
-
-</head>
-<body class="login" style="font-family: 'Quicksand', sans-serif; background: url('{{ asset('') }}admin-assets/assets/img/bg-1920x1080.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
-
+        .select2-container--default .select2-selection--single .select2-selection__rendered {
+            line-height: 50px;
+        }
+        .select2-container--default .select2-selection--single .select2-selection__arrow {
+            height: 50px;
+        }
+        .select2-container--default .select2-selection--multiple {
+            border: 1px solid #eee;
+            border-radius: 5px;
+            padding: 3px 20px;
+            min-height: 56px;
+            /*color: #ababab;*/
+            border-color: #d1d2e1;
+            background-color: #f8f8f8;
+            font-size: 15px;
+            font-weight: 600;
+        }
+        .form-control-plaintext{
+            border: 1px solid #d1d2e1;
+            background-color: #f8f8f8;
+        }
+        input.form-control-plaintext::file-selector-button {
+          font-weight: bold;
+          padding: 0.5em;
+          border: thin solid grey;
+          border-radius: 3px;
+        }
+     </style>
+@stop
+@section('content')
     <form method="POST" id="login-form" class="form-login" action="{{ route('vendor.check_login') }}">
         @csrf
         <input type="hidden" name="vendor" value="1">
@@ -78,7 +86,8 @@
 
         </div>
     </form>
-
+    @stop
+    @section('script')
     <!-- BEGIN GLOBAL MANDATORY SCRIPTS -->
     <script src="{{ asset('admin-assets/assets/js/libs/jquery-3.1.1.min.js') }}"></script>
     <script src="{{ asset('admin-assets/bootstrap/js/popper.min.js') }}"></script>
@@ -173,5 +182,4 @@
     </script>
 
     <!-- END GLOBAL MANDATORY SCRIPTS -->
-</body>
-</html>
+    @stop

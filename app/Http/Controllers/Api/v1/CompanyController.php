@@ -19,7 +19,7 @@ class CompanyController extends Controller
     public function getCompanyDetail(Request $request){
 
         $status = "1";
-        $message = "Booking deleted";
+        $message = "Company Detail";
         $o_data = [];
         $errors = [];
         $rules = [
