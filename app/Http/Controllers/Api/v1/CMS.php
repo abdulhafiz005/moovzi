@@ -6,7 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\Cities;
 use App\Models\CountryModel;
 use App\Models\States;
-use App\Models\Article;
+use App\Models\Page;
 use App\Models\Area;
 use App\Models\HelpModel;
 use App\Models\ContactUsModel;
@@ -117,7 +117,7 @@ class CMS extends Controller
         $o_data = [];
 
 
-        $page_data = Article::where(['id' => $request->page_id])->get();
+        $page_data = Page::where(['slug' => $request->page_type])->get();
         if ($page_data->count() > 0) {
             $status = (string) 1;
             $message = "data fetched successfully";
