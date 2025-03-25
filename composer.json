@@ -16,6 +16,7 @@
         "laravel/tinker": "^2.7",
         "maatwebsite/excel": "^3.1",
         "mstaack/laravel-postgis": "^6.1",
+        "phpmailer/phpmailer": "^6.9",
         "phpoffice/phpspreadsheet": "^1.28",
         "simplesoftwareio/simple-qrcode": "~4",
         "yajra/laravel-datatables": "^9.0",
