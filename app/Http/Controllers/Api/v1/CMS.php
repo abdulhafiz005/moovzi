@@ -4,7 +4,7 @@ namespace App\Http\Controllers\Api\v1;
 
 use App\Http\Controllers\Controller;
 use App\Models\Cities;
-use App\Models\CountryModel;
+use App\Models\Country;
 use App\Models\States;
 use App\Models\Page;
 use App\Models\Area;
@@ -33,7 +33,7 @@ class CMS extends Controller
     }
     public function countrylist(Request $request)
     {
-        $countries = CountryModel::where('active', 1)->get();
+        $countries = Country::get();
         if (!empty($countries)) {
             foreach ($countries as $key => $value) {
                 $value->dial_code = (string) $value->dial_code;
