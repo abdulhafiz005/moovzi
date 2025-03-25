@@ -278,6 +278,7 @@ Route::namespace('Api\v1')->prefix("v1")->name("api.v1")->group(function () {
 
   Route::post('/get_page', 'CMS@get_page');
   Route::post('/get_faq', 'CMS@get_faq');
+  Route::get('/countries', 'CMS@countrylist')->name('countries');
   
   Route::post('/submit_contact_us', 'CMS@submit_contact_us');
 
