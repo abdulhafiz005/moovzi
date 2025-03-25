@@ -3004,6 +3004,7 @@ class BookingController extends Controller
             $rules = [
                 'access_token' => 'required',
                 'booking_id' => 'required',
+                'vendor_id' => 'required',
                 'rating' => 'required|numeric|min:0|max:5'
             ];        
             $messages = [
@@ -3039,7 +3040,12 @@ class BookingController extends Controller
 
 //            dd($exists_review);
             if ($exists_review) {
-                return return_response('0', 200, 'You already rated this booking');
+                return response()->json([
+                    'status' => "0",
+                    'message' => 'Rating already added',
+                    'oData' => [],
+                    'errors' => (object) [],
+                ]);
             }
 
             UserRating::create([
@@ -3070,9 +3076,19 @@ class BookingController extends Controller
             $oData['booking'] = convertNumbersToStrings($booking->toArray());
             $oData['vendor'] = convertNumbersToStrings($vendor->toArray());
 
-            return return_response('1', 200, 'Ratings Succeeded', [], $oData);
+            return response()->json([
+                'status' => "1",
+                'message' => 'Rating added',
+                'oData' => [],
+                'errors' => (object) [],
+            ]);
         } catch (\Exception $exception) {
-            return return_response('0', 500, 'Something went wrong');
+            return response()->json([
+                'status' => "0",
+                'message' => 'Internal Server Error',
+                'oData' => [],
+                'errors' => (object) [],
+            ],500);
         }
     }
     public function cancelBooking(Request $request)
@@ -3107,7 +3123,7 @@ class BookingController extends Controller
                  'message' => 'User Session Expired',
                  'oData' => [],
                  'errors' => (object) [],
-             ]);
+             ],401);
          }
          
          $booking =Booking::find($request->booking_id);
