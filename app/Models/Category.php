@@ -17,7 +17,7 @@ class Category extends Model
     const StorageServices = 4;
     const VehicleRelocation = 5;
     const ItemRemoval = 5;
-    const ItemDelivery = 5;
+    const ItemDelivery = 7;
 
     const staticCategorySlug = [
         1 => 'Domastic',
