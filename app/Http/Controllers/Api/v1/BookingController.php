@@ -28,6 +28,7 @@ use App\Models\BookingOfficeRelocation;
 use App\Models\BookingStorageService;
 use App\Models\BookingVehicleRecovery;
 use App\Models\BookingVehicleRelocation;
+use App\Models\UserRating;
 use Mail;
 
 class BookingController extends Controller
@@ -2990,6 +2991,89 @@ class BookingController extends Controller
          return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
  
 
+    }
+
+    public function addRating(Request $request)
+    {
+        try {
+
+            $status = "1";
+            $message = "Booking Canceled";
+            $o_data = [];
+            $errors = [];
+            $rules = [
+                'access_token' => 'required',
+                'booking_id' => 'required',
+                'rating' => 'required|numeric|min:0|max:5'
+            ];        
+            $messages = [
+                'access_token.required' => trans('validation.access_token_required'),
+            ];
+            $validator = Validator::make($request->all(), $rules, $messages);
+    
+            if ($validator->fails()) {
+                $message = trans('validation.validation_error_occured');
+                $errors = $validator->messages();
+                return response()->json([
+                    'status' => "0",
+                    'message' => $message,
+                    'error' => (object) $errors,
+                ], 200);
+            }
+            $user = User::where(['user_access_token' => $request->access_token])->first();
+            if (!$user) {
+                
+                return response()->json([
+                    'status' => "0",
+                    'message' => 'User Session Expired',
+                    'oData' => [],
+                    'errors' => (object) [],
+                ],401);
+            }
+
+            $exists_review = UserRating::where([
+                'user_id' => $user->id,
+                'vendor_id' => $request->vendor_id,
+                'booking_id' => $request->booking_id
+            ])->exists();
+
+//            dd($exists_review);
+            if ($exists_review) {
+                return return_response('0', 200, 'You already rated this booking');
+            }
+
+            UserRating::create([
+                'rating' => $request->rating,
+                'review' => $request->review,
+                'user_id' => $user->id,
+                'vendor_id' => $request->vendor_id,
+                'booking_id' => $request->booking_id
+            ]);
+
+            $ratings = UserRating::where('vendor_id', $request->vendor_id);
+            $total_ratings = $ratings->sum('rating');
+            $total_count = $ratings->count();
+
+            $average_rating = $total_ratings / $total_count;
+            if ($average_rating > 5) {
+                $average_rating = 5;
+            }
+
+            $booking = Booking::where('id', $request->booking_id)->first();
+            $booking->rating=$request->rating;
+            $booking->save();
+            $vendor = User::find($request->vendor_id);
+            $vendor->ratings = $average_rating;
+            $vendor->total_ratings = $total_ratings;
+            $vendor->save();
+
+            $oData['booking'] = convertNumbersToStrings($booking->toArray());
+            $oData['vendor'] = convertNumbersToStrings($vendor->toArray());
+
+            return return_response('1', 200, 'Ratings Succeeded', [], $oData);
+        } catch (\Exception $exception) {
+            return return_response('0', 500, 'Something went wrong');
+        }
     }
     public function cancelBooking(Request $request)
       {

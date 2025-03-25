@@ -144,5 +144,9 @@ class User extends Authenticatable
     public function wallet(){
         return $this->hasOne(Wallet::class,'user_id','id');
     }
+
+    public function vendor_rating() {
+        return $this->hasMany(UserRating::class, 'vendor_id','id');
+    }
 }
 
