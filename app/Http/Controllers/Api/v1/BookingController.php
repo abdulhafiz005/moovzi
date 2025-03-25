@@ -2707,7 +2707,7 @@ class BookingController extends Controller
             $o_data['booking']['other_details']=$booking->booking_storage_services;
         }
         else if($booking->category_id == Category::ItemDelivery){
-            $o_data['booking']['other_details']=$booking->Booking_item_delivery;
+            $o_data['booking']['other_details']=$booking->booking_item_delivery;
         }
         $o_data['booking']['pictures']=convert_all_elements_to_string($pictures);
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
