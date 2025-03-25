@@ -202,8 +202,6 @@ class CMS extends Controller
             $contact['dial_code'] = $request->dial_code;
             $contact['mobile_number'] = $request->phone;
             $contact['message'] = $msg;
-            $contact['updated_at'] = gmdate('Y-m-d H:i:s');
-            $contact['created_at'] = gmdate('Y-m-d H:i:s');
             ContactUsModel::insert($contact);
 
             $mailbody =  view("mail.contact_us", compact('name', 'email', 'phone', 'msg'));

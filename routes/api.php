@@ -279,7 +279,7 @@ Route::namespace('Api\v1')->prefix("v1")->name("api.v1")->group(function () {
   Route::post('/get_page', 'CMS@get_page');
   Route::post('/get_faq', 'CMS@get_faq');
   
-
+  Route::post('/submit_contact_us', 'CMS@submit_contact_us');
 
 });
 Route::namespace('Api\v1')->prefix("v1/auth")->name("api.v1.auth")->group(function () {
@@ -450,7 +450,7 @@ Route::namespace('App\Http\Controllers\Api\v2')->prefix("v2")->name("api.v2.")->
   Route::post('/cities', 'CMS@cities')->name('cities');
   Route::post('/areas', 'CMS@areas')->name('areas');
   Route::post('/cuisines', 'CMS@cuisines')->name('cuisines');
-  Route::post('/submit_contact_us', 'CMS@submit_contact_us');
+  
 
 
   Route::post('/get_tag_users', 'PostController@get_tag_users')->name('get_tag_users');
