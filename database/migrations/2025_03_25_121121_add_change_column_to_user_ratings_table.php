@@ -14,7 +14,7 @@ return new class extends Migration
     public function up()
     {
         Schema::table('user_ratings', function (Blueprint $table) {
-            $table->decimal('rating', 8, 2)->change();
+            $table->integer('rating')->change();
             
         });
     }
