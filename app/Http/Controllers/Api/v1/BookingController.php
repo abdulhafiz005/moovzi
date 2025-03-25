@@ -2706,6 +2706,14 @@ class BookingController extends Controller
         else if($booking->category_id == Category::StorageServices){
             $o_data['booking']['other_details']=$booking->booking_storage_services;
         }
+        else if($booking->category_id == Category::VehicleRelocation){
+            $o_data['booking']['other_details']=$booking->booking_vehicle_service;
+        }
+
+        else if($booking->category_id == Category::VehicleRecovery){
+            $o_data['booking']['other_details']=$booking->booking_vehicle_recovery;
+        }
+        
         else if($booking->category_id == Category::ItemDelivery){
             $o_data['booking']['other_details']=$booking->booking_item_delivery;
         }
@@ -2768,6 +2776,17 @@ class BookingController extends Controller
                 }
                 else if($booking->category_id == Category::StorageServices){
                     $booking->other_details=$booking->booking_storage_services;
+                }
+                else if($booking->category_id == Category::VehicleRelocation){
+                    $booking->other_details=$booking->booking_vehicle_service;
+                }
+        
+                else if($booking->category_id == Category::VehicleRecovery){
+                    $booking->other_details=$booking->booking_vehicle_recovery;
+                }
+                
+                else if($booking->category_id == Category::ItemDelivery){
+                    $booking->other_details=$booking->booking_item_delivery;
                 }
                 $all_bookings[]=$booking;
             }

@@ -87,6 +87,8 @@ class Booking extends Model
         return $this->hasOne(BookingItemDelivery::class);
     }
 
+    
+
     public function category()
     {
         return $this->belongsTo(Category::class);
