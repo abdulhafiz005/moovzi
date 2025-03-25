@@ -41,7 +41,7 @@ class CompanyController extends Controller
             ], 200);
         }
         
-        $company = User::find($request->company_id);
+        $company = User::with('vendor_rating')->with('vendor_rating.user')->find($request->company_id);
         $o_data['company']=convert_all_elements_to_string($company);
 
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200);
