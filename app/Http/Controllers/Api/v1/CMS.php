@@ -200,7 +200,7 @@ class CMS extends Controller
             $contact['name'] = $name;
             $contact['email'] = $email;
             $contact['dial_code'] = $request->dial_code;
-            $contact['mobile_number'] = $request->phone;
+            $contact['phone'] = $request->phone;
             $contact['message'] = $msg;
             ContactUsModel::insert($contact);
 

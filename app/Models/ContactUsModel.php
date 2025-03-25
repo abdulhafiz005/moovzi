@@ -16,7 +16,7 @@ class ContactUsModel extends Model
         'name',
         'email',
         'dial_code',
-        'mobile_number',
+        'phone',
         'message',
         'date',
     ];
