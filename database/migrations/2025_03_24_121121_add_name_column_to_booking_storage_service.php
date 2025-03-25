@@ -13,7 +13,7 @@ return new class extends Migration
      */
     public function up()
     {
-        Schema::table('booking_storage_service', function (Blueprint $table) {
+        Schema::table('booking_storage_services', function (Blueprint $table) {
             $table->string('storage_time_in')->nullable();
             $table->string('storage_time')->nullable();
         });
@@ -26,7 +26,7 @@ return new class extends Migration
      */
     public function down()
     {
-        Schema::table('booking_storage_service', function (Blueprint $table) {
+        Schema::table('booking_storage_services', function (Blueprint $table) {
             $table->dropColumn('storage_time_in');
 
         });
