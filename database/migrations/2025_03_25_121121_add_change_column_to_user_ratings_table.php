@@ -3,6 +3,7 @@
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
+use Illuminate\Support\Facades\DB;
 
 return new class extends Migration
 {
@@ -14,7 +15,7 @@ return new class extends Migration
     public function up()
     {
         Schema::table('user_ratings', function (Blueprint $table) {
-            $table->integer('rating')->change();
+            DB::statement('ALTER TABLE user_ratings ALTER COLUMN rating TYPE NUMERIC(8,2) USING (rating::NUMERIC(8,2))');
             
         });
     }
