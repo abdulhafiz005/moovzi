@@ -1451,6 +1451,8 @@ class BookingController extends Controller
             'items_to_be_collected' => 'required',
             'include_insurance' => 'required',
             'extra_details' => 'required',
+            'storage_time_in'=>'required',
+            'storage_time'=>'required'
         ];        
         $messages = [
             'access_token.required' => trans('validation.access_token_required'),
@@ -1496,6 +1498,8 @@ class BookingController extends Controller
         $relocation->include_insurance=$request->include_insurance;
         $relocation->extra_details=$request->extra_details;
         $relocation->building_no=$request->building_no;
+        $relocation->storage_time_in=$request->storage_time_in;
+        $relocation->storage_time=$request->storage_time;
         $relocation->save(); 
 
         $o_data['booking'] = convert_all_elements_to_string($booking);
