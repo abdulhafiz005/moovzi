@@ -2446,6 +2446,7 @@ class BookingController extends Controller
              'building_to_no' => 'required',
              'receiver_name' => 'required',
              'receiver_phone' => 'required',
+             'receiver_dial_code' => 'required',
          ];        
          $messages = [
              'access_token.required' => trans('validation.access_token_required'),
@@ -2485,6 +2486,7 @@ class BookingController extends Controller
          $relocation->building_to_no=$request->building_to_no;
          $relocation->receiver_name=$request->receiver_name;
          $relocation->receiver_phone=$request->receiver_phone;
+         $relocation->receiver_dial_code=$request->receiver_dial_code;
          $relocation->save(); 
  
          $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
