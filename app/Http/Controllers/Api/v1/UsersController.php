@@ -436,6 +436,65 @@ class UsersController extends Controller
         }
         return response()->json(['status' => $status, 'message' => $message, 'errors' => $errors, 'oData' => $o_data]);
     }
+
+    public function change_mobile(Request $request)
+    {
+        $rules = [
+            'access_token' => 'required',
+            'otp' => 'required',
+        ];
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+            'otp.required' => trans('validation.otp_required'),
+
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $status = 0;
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $request->is_web ? $validator->messages()->first() :$message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+        $user = User::where(['user_access_token' => $request->access_token])->first();
+        if (!$user) {
+            
+            return response()->json([
+                'status' => "0",
+                'message' => 'User Session Expired',
+                'oData' => [],
+                'errors' => (object) [],
+            ],401);
+        }
+        
+        if ($user && $user->user_phone_otp == $request->otp) {
+            $user->dial_code        = $user->temp_dial_code;
+            $user->phone           = $user->temp_mobile;
+            $user->email           = $user->temp_email;
+            $user->user_phone_otp           = (string)get_otp();
+            $user->user_email_otp   = (string)get_otp();
+              
+            $user->phone_verified      = 1;
+            $user->email_verified= 1;
+            $user->save();
+            
+            return response()->json([
+                'status' => "1",
+                'error' => (object) array(),
+                'message' =>'Information has been updated',
+
+            ], 200);
+        } 
+        return response()->json([
+            'status' => "0",
+            'error' => (object) array(),
+            'message' => trans('validation.unable_to_verify_otp_please_try_again'),
+        ], 201);
+    }
     public function update_user_profile(REQUEST $request)
     {
         $status = (string) 0;
@@ -493,12 +552,9 @@ class UsersController extends Controller
             $user->last_name    = $request->last_name;
             
             $user->name    = $user->first_name.' '.$user->last_name;
+
+           
             
-            
-             $user->email      = $request->email;
-             $user->dial_code         = $request->dial_code;
-             $user->phone         = $request->phone;
-            // $user->country_id         = $request->country_id;
             $user->save();
 
             $data = User::where(['users.id' => $user_id])->get();
@@ -512,6 +568,31 @@ class UsersController extends Controller
             $o_data = convert_all_elements_to_string($o_data);
             $status = (string) 1;
             $message = "Profile updated Successfully";
+
+            if($user->phone !=$request->phone || $user->email!=$request->email){
+
+                $user->temp_dial_code           = $request->dial_code;
+                $user->temp_mobile              = $request->phone;
+                $user->temp_email           = $request->email;
+                $user->user_phone_otp           = (string)get_otp();
+                $user->user_email_otp   = (string)get_otp();
+              
+                $user->phone_verified      = 0;
+                $user->email_verified= 0;
+                $user->save();
+    
+                $name = $user->first_name . ' ' . $user->last_name;
+    
+                // if (config('global.server_mode') == 'local') {
+                //     \Artisan::call("send:send_verification_email --uri=" . urlencode("Verify your OTP") . " --uri2=" . urlencode($user->email) . " --uri3=" . $user->user_phone_otp . " --uri4=" . urlencode($name));
+                // } else {
+                //     exec("php " . base_path() . "/artisan send:send_verification_email --uri=" . urlencode("Verify your OTP") . " --uri2=" . urlencode($user->email) . " --uri3=" . $user->user_phone_otp . " --uri4=" . urlencode($name) . " > /dev/null 2>&1 & ");
+                // }
+                $mobile = $user->temp_dial_code . ltrim($user->temp_mobile,0);
+                $messagen = "Thank you for using CleanLine. Your OTP is ".$user->user_phone_otp." and valid for 10 minutes.";
+                send_normal_SMS($messagen, $mobile);
+                $status = (string) 2;
+                }
 
             //enable exec on server
             // if (config('global.server_mode') == 'local') {

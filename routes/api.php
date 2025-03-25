@@ -281,6 +281,7 @@ Route::namespace('Api\v1')->prefix("v1")->name("api.v1")->group(function () {
   Route::get('/countries', 'CMS@countrylist')->name('countries');
   
   Route::post('/submit_contact_us', 'CMS@submit_contact_us');
+  Route::post('change_email_mobile', 'UsersController@change_mobile')->name('change_mobile');
 
 });
 Route::namespace('Api\v1')->prefix("v1/auth")->name("api.v1.auth")->group(function () {
