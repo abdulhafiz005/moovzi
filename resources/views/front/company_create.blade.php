@@ -222,9 +222,13 @@
 
 
                             <div class="col-12 text-center">
-                                <button type="submit" style="width:230px;" class="thm-btn" >
-                                    Submit
-                                </button>
+                                <div class="d-flex flex-column gap-3 justify-content-center align-items-center">
+                                    <button type="submit" style="width:230px;" class="thm-btn" >
+                                        Submit
+                                    </button>
+                                    
+                                    <a class="btn btn-outline-primary text-center custom-btn-size" style="width:230px;" href="{{route('vendor.login')}}">Got to Login</a>
+                                </div>
                             </div>
 
                         </div>

@@ -8,3 +8,5 @@
 [03-Mar-2025 16:19:17 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/webbanners/create.blade.php on line 27
 [05-Mar-2025 05:54:06 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/webbanners/create.blade.php on line 26
 [05-Mar-2025 05:54:06 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/webbanners/create.blade.php on line 27
+[21-Mar-2025 21:55:10 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/webbanners/create.blade.php on line 26
+[21-Mar-2025 21:55:10 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/webbanners/create.blade.php on line 27

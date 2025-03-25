@@ -15,7 +15,8 @@ class AuthController extends Controller
         if (Auth::check() && (Auth::user()->role_id == '4')) {
             return redirect()->route('vendor.dashboard');
         }
-        return view('vendor.login');
+        $page_title='Vendor Login';
+        return view('vendor.login',compact('page_title'));
     }
     public function check_login(Request $request)
     {

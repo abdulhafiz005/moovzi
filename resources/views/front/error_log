@@ -46,3 +46,15 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/front/layout.blade.php on line 82
+[17-Mar-2025 00:00:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Models\AboutusPageSetting" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/front/home.blade.php:105
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/front/home.blade.php on line 105
+[18-Mar-2025 13:49:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Models\ContactusSetting" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/front/layout.blade.php:82
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/front/layout.blade.php on line 82
+[19-Mar-2025 01:43:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Models\ContactusSetting" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/front/layout.blade.php:82
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/front/layout.blade.php on line 82

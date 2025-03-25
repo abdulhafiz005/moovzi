@@ -277,7 +277,7 @@ input {
     padding: 3px 20px;
     height: 56px;
     color: #ababab;
-    border-color: #d1d2e1;
+    border-color: #f8f8f8 !important;
     background-color: #f8f8f8;
     font-size: 15px;
     font-weight: 600;
@@ -285,21 +285,58 @@ input {
 }
 
 textarea {
-    width: 100%;
-    outline: none;
-    border: 1px solid #d1d2e1;
-    border-radius: 5px;
-    padding: 3px 20px;
-    /* height: 56px; */
-    color: #ababab;
-    border-color: #d1d2e1;
-    background-color: #f8f8f8;
-    font-size: 15px;
-    font-weight: 600;
-    /* margin-bottom: 20px; */
+width: 100%;
+            outline: none;
+            border: 1px solid #d1d2e1;
+            border-radius: 5px !important;
+            padding: 3px 20px;
+            height: 56px;
+            color: #000 !important;
+            border-color: #f8f8f8 !important;
+            background-color: #f8f8f8;
+            font-size: 15px;
+            font-weight: 600;
+            /* margin-bottom: 20px; */
 }
 
 
+
+
+.custom-btn-size {
+    position: relative;
+    display: inline-block;
+    vertical-align: middle;
+    /* -webkit-appearance: none; */
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 16px 50px 12px;
+    border-radius: 8px;
+    transition: all 0.3s linear;
+    overflow: hidden;
+    letter-spacing: 0.1em;
+    z-index: 1;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btn-outline-primary {
+    --bs-btn-color: var(--secondary-color);
+    --bs-btn-border-color: var(--secondary-color);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--secondary-color);
+    --bs-btn-hover-border-color: var(--secondary-color);
+    --bs-btn-focus-shadow-rgb: 13,110,253;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg:var(--secondary-color);
+    --bs-btn-active-border-color: var(--secondary-color);
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: var(--secondary-color);
+    --bs-btn-disabled-bg: transparent;
+    --bs-btn-disabled-border-color: var(--secondary-color);
+    --bs-gradient: none;
+}
 
 
 input[type=number]::-webkit-inner-spin-button, 
@@ -372,9 +409,9 @@ textarea:focus:-ms-input-placeholder {
     color: var(--primary-color);
   }
 textarea:focus, input:focus {
-    color: var(--primary-color);
-    border-color: var(--primary-color);
-    background-color: var(--white-color);
+    color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    background-color: var(--white-color) !important;
   }
 
 

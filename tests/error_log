@@ -50,3 +50,11 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/tests/TestCase.php on line 7
+[20-Mar-2025 16:38:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/TestCase.php on line 7
+[23-Mar-2025 15:57:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/TestCase.php on line 7

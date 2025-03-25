@@ -18,3 +18,15 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/app/Exceptions/Handler.php on line 8
+[19-Mar-2025 18:56:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/moovzy1/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Exceptions/Handler.php on line 8
+[24-Mar-2025 05:56:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/moovzy1/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Exceptions/Handler.php on line 8
+[24-Mar-2025 09:01:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/moovzy1/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Exceptions/Handler.php on line 8

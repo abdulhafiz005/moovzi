@@ -278,7 +278,8 @@
                     <div class="contact col-lg-3 col-md-6">
                         <i class="fas fa-clock"></i>
                         <p>Opening Hours :</p>
-                        <h4>{!!$office_timings!!}</h4></div>
+                        <h4>{!!$office_timings!!}</h4>
+                    </div>
                 </div>
             </div>
         </div>

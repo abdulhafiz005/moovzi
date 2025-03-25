@@ -484,6 +484,9 @@
   padding-left: 50px;
 }
 
+.contact-widget .contact h4 p{
+    padding-left: 0 !important;
+}
 
 .footer-sidebars {
   padding-top: 80px;
