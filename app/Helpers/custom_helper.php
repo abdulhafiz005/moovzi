@@ -301,6 +301,8 @@ function send_email($to, $subject, $mailbody)
         //         'allow_self_signed' => true
         //     )
         // );
+        return $mail;
+       exit;
         if (!$mail->send()) {
             // dd($e->getMessage());
             return 0;
