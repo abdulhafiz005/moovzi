@@ -10,7 +10,7 @@ use App\Models\Page;
 use App\Models\Area;
 use App\Models\HelpModel;
 use App\Models\ContactUsModel;
-use App\Models\ContactUsSetting;
+use App\Models\ContactusSetting;
 use Illuminate\Http\Request;
 use Validator;
 
@@ -205,9 +205,9 @@ class CMS extends Controller
             ContactUsModel::insert($contact);
 
             $mailbody =  view("mail.contact_us", compact('name', 'email', 'phone', 'msg'));
-            $to = ContactUsSetting::first();
+            $to = ContactusSetting::where('meta_key', 'email')->first();
 
-            if (send_email($to->email, 'New Contact Form Received', $mailbody)) {
+            if (send_email($to->meta_value, 'New Contact Form Received', $mailbody)) {
                 $status = (string) 1;
                 $message = "Successfully submited";
                 $errors = '';
