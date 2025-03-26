@@ -363,7 +363,7 @@ class AuthController extends Controller
     {
         $rules = [
             'first_name' => 'required',
-            'email' => 'required|email',
+            'email' => 'required|email|unique:users,email,NULL,id,deleted_at,NULL',
             'dial_code' => 'required',
             'phone' => 'required',
             'device_type' => 'required',
@@ -379,8 +379,9 @@ class AuthController extends Controller
             $request->conf_password='password';
         }
         $messages = [
-            'email.required' => trans('validation.email_required'),
+            'email.required' => 'Email Required',
             'email.email' => trans('validation.valid_email'),
+            'email.unique' => "Email Already Taken",
             'first_name.required' => trans('validation.name_required'),
             'password.required' => trans('validation.password_required'),
             'fcm_token.required' => trans('validation.fcm_token_required'),
@@ -390,7 +391,7 @@ class AuthController extends Controller
             'conf_password.required' => "Confirm password is required",
         ];
         $validator = Validator::make($request->all(), $rules, $messages);
-
+        
         if ($validator->fails()) {
             $status = 0;
         
