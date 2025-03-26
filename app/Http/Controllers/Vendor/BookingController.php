@@ -336,6 +336,7 @@ class BookingController extends Controller
         
         $id = decrypt($id);
         $booking = Booking::find($id);
+       
         $view = '';
         $compact = [];
         $compact['page_heading'] = "List";
@@ -1223,7 +1224,7 @@ class BookingController extends Controller
 
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuLink7">';
                 $html .= '<a class="dropdown-item"
-                        href="' . route('bookings.view', ['id' => encrypt($data['id'])]) . '"><i
+                        href="' . route('vendor.bookings.view', ['id' => encrypt($data['id'])]) . '"><i
                             class="bx bx-show"></i> View</a>';
                 $html .= '<a class="dropdown-item"
                             href="' . route('vendor.booking.sendquote', ['id' => encrypt($data['id']), 'type'=>'Companies']) . '"><i
