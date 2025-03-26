@@ -396,6 +396,20 @@ class BookingController extends Controller
                 $view = 'admin.bookings.storage_services';
                 $compact['booking'] = $booking;
             }
+            else if($booking->category_id == Category::VehicleRelocation){
+                $view = 'admin.bookings.vehicle_shipping';
+                $compact['booking'] = $booking;
+            }
+    
+            else if($booking->category_id == Category::VehicleRecovery){
+                $view = 'admin.bookings.office_relocation';
+                $compact['booking'] = $booking;
+            }
+            
+            else if($booking->category_id == Category::ItemDelivery){
+                $view = 'admin.bookings.office_relocation';
+                $compact['booking'] = $booking;
+            }
             else{
                 abort(404);
             }
