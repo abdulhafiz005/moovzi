@@ -35,7 +35,6 @@
                                 </th> -->
                                 <th class="pt-0" data-colname="company_name"> Company</th>
                                 <th class="pt-0" data-colname="qouted_amount"> Quoted Amount</th>
-                                <th class="pt-0" data-colname="hours"> Total Hours</th>
                                 <th class="pt-0" data-colname="qoute_status"> Quote Status</th>
                             </tr>
                           </thead>
