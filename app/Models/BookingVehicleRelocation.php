@@ -12,4 +12,14 @@ class BookingVehicleRelocation extends Model
     public function booking(){
         return $this->BelongsTo(Booking::class);
     }
+    public function vehicleType()
+    {
+        return $this->belongsTo(VehicleType::class, 'vehicle_type');
+    }
+
+    // Define the relationship with VehicleModel
+    public function vehicleModel()
+    {
+        return $this->belongsTo(VehicleModel::class, 'vehicle_model');
+    }
 }

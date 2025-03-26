@@ -328,14 +328,14 @@
                                 <div class="col-md-6">
                                     <label class="form-label">Vehicle Model.</label>
                                     <div class="form-control-plaintext" >
-                                        {{ $booking->booking_vehicle_service->vehicle_model ?? '' }}
+                                        {{ $booking->booking_vehicle_service->vehicleModel->model ?? '' }}
                                     </div>      
                                 </div>
 
                                 <div class="col-md-6">
                                     <label class="form-label">Vehicle Type.</label>
                                     <div class="form-control-plaintext" >
-                                        {{ $booking->booking_vehicle_service->vehicle_type ?? ''}}
+                                        {{ $booking->booking_vehicle_service->vehicleType->model ?? ''}}
                                     </div>      
                                 </div>
                                 
