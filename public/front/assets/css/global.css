@@ -169,7 +169,7 @@ li{
 
 
 
-.thm-btn {
+.thm-btn, .main-btn {
     position: relative;
     display: inline-block;
     vertical-align: middle;
@@ -189,7 +189,7 @@ li{
     z-index: 1;
 }
 
-.thm-btn:after {
+.thm-btn:after, .main-btn:after {
     position: absolute;
     content: "";
     top: 0;
@@ -208,7 +208,7 @@ li{
     z-index: -1;
 }
 
-.thm-btn:hover:after {
+.thm-btn:hover:after, .main-btn:hover:after {
     opacity: 1;
     transform: scaleY(1.0);
 }
@@ -276,8 +276,8 @@ input {
     border-radius: 5px;
     padding: 3px 20px;
     height: 56px;
-    color: #ababab;
-    border-color: #f8f8f8 !important;
+    color: var(--primary-color) !important;
+    border-color: #d1d2e1 !important;
     background-color: #f8f8f8;
     font-size: 15px;
     font-weight: 600;
@@ -290,8 +290,8 @@ width: 100%;
             border: 1px solid #d1d2e1;
             border-radius: 5px !important;
             padding: 3px 20px;
-            height: 56px;
-            color: #000 !important;
+            min-height: 56px;
+            color: var(--primary-color) !important;
             border-color: #f8f8f8 !important;
             background-color: #f8f8f8;
             font-size: 15px;
@@ -852,4 +852,26 @@ textarea:focus, input:focus {
     -webkit-transition-delay: 0s;
 		         -o-transition-delay: 0s;
 		            transition-delay: 0s;
+  }
+  
+  div.error{
+      color: red;
+      font-size: 12px;
+  }
+  
+  
+  .select2-error{
+      position: relative;
+          display: flex;
+    flex-direction: column-reverse;
+  }
+  
+  /*.select2-error div.error{*/
+  /*        position: absolute;*/
+  /*  bottom: -25px;*/
+  /*  left: 15px;*/
+  /*}*/
+  
+  .select2-container{
+      width: 100%;
   }

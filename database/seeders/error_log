@@ -162,3 +162,7 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/DatabaseSeeder.php on line 8
+[26-Mar-2025 08:47:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/moovzy1/database/seeders/RoleSeeder.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/RoleSeeder.php on line 10

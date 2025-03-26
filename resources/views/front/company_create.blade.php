@@ -44,25 +44,25 @@
 @stop
 @section('content')
  <!--Page Header Start-->
-    <section class="page-header clearfix" style="background-image: url({{ asset('') }}front/assets/images/header.jpg);">
-        <div class="container">
-            <div class="row">
-                <div class="col-xl-12">
-                    <div class="page-header__wrapper clearfix">
-                        <div class="page-header__title">
-                            <h2>Create an Account</h2>
-                        </div>
-                        <div class="page-header__menu">
-                            <ul class="page-header__menu-list list-unstyled clearfix">
-                                <li><a href="{{ route('home') }}">Home</a></li>
-                                <li class="active">Create an Account</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <!--<section class="page-header clearfix" style="background-image: url({{ asset('') }}front/assets/images/header.jpg);">-->
+    <!--    <div class="container">-->
+    <!--        <div class="row">-->
+    <!--            <div class="col-xl-12">-->
+    <!--                <div class="page-header__wrapper clearfix">-->
+    <!--                    <div class="page-header__title">-->
+    <!--                        <h2>Create an Account</h2>-->
+    <!--                    </div>-->
+    <!--                    <div class="page-header__menu">-->
+    <!--                        <ul class="page-header__menu-list list-unstyled clearfix">-->
+    <!--                            <li><a href="{{ route('home') }}">Home</a></li>-->
+    <!--                            <li class="active">Create an Account</li>-->
+    <!--                        </ul>-->
+    <!--                    </div>-->
+    <!--                </div>-->
+    <!--            </div>-->
+    <!--        </div>-->
+    <!--    </div>-->
+    <!--</section>-->
     
     <section class="contact-page pt-60 pb-60">
         <div class="container">
@@ -77,14 +77,18 @@
                          <form id="admin_form" method="post" action="{{route('company.fornt.submit')}}" enctype="multipart/form-data">
                     
                         <div class="row">
-                            <div class="col-lg-6 mb-4">
-                                  <label class="form-label" >Categories</label>
-                            <select class=" select2 w-100" name = "categories[]" data-jqv-required="true" multiple >
+                            <div class="col-lg-6 mb-4 ">
+                                <label class="form-label" >Categories</label>
+                                <div class="select2-error">
+                                    <select class=" select2 w-100" name = "categories[]" data-jqv-required="true" multiple >
                                 <option value = "">Select Categories</option>
                                 @foreach(get_categories() as $category)
                                     <option value = "{{$category->id}}" {{in_array($category->id,$categories)?'selected':''}}>{{$category->name}}</option>
                                 @endforeach
                             </select>
+                                </div>
+                                  
+                            
                                 </div>
 
                         <input type = "hidden" name = "account_type" value = "1" id = "account_type">
@@ -148,7 +152,7 @@
                              <div class="col-lg-6 mb-4">
                                         <label class="form-label">Phone</label>
                                  <div class="row">
-                                     <div class="col-lg-4 col-5 pe-0">
+                                     <div class="col-lg-4 col-5 pe-0 select2-error">
                                         <select class=" select2 w-100" name = "dial_code" data-jqv-required="true">
                                             <option value = "">Dial Code</option>
                                             @foreach(dial_codes() as $key => $country)

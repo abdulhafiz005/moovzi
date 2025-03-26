@@ -66,7 +66,7 @@
             padding: 3px 20px;
             height: 56px;
             color: #000 !important;
-            border-color: #f8f8f8 !important;
+            border-color: #d1d2e1 !important;
             background-color: #f8f8f8;
             font-size: 15px;
             font-weight: 600;

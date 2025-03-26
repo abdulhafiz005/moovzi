@@ -577,7 +577,7 @@ var App = (function ($) {
             onConfirm: function () { }
         }, options);
 
-        var $modal = $('<div class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog" role="document"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">' + options['title'] + '</h5><button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button></div><div class="modal-body">' + options['body'] + '</div><div class="modal-footer"><button type="button" class="main-btn danger-btn btn-hover" data-dismiss="modal">Cancel</button><button type="button" class="main-btn secondary-btn btn-hover">' + options['buttonText'] + '</button></div></div></div></div>');
+        var $modal = $('<div class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog" role="document"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">' + options['title'] + '</h5><button type="button" class="btn-close" data-dismiss="modal" aria-label="Close"></button></div><div class="modal-body">' + options['body'] + '</div><div class="modal-footer"><button type="button" style="padding: 8px 14px;" class="main-btn danger-btn btn-hover" data-dismiss="modal">Cancel</button><button type="button" class="main-btn secondary-btn btn-hover">' + options['buttonText'] + '</button></div></div></div></div>');
         $modal.modal('show');
 
         $modal.off('click', '.button-86');
@@ -596,7 +596,7 @@ var App = (function ($) {
             buttonText: 'Ok',
         };
 
-        var $modal = $('<div class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog" role="document"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">' + options['title'] + '</h5><button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button></div><div class="modal-body">' + options['body'] + '</div><div class="modal-footer"><button type="button" class="main-btn secondary-btn btn-hover">' + options['buttonText'] + '</button></div></div></div></div>');
+        var $modal = $('<div class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog" role="document"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">' + options['title'] + '</h5><button type="button" class="btn-close" data-dismiss="modal" aria-label="Close"></button></div><div class="modal-body">' + options['body'] + '</div><div class="modal-footer"><button type="button" style="padding: 8px 14px;" class="main-btn secondary-btn btn-hover">' + options['buttonText'] + '</button></div></div></div></div>');
         $modal.modal('show');
 
         $modal.off('click', '.secondary-btn');
