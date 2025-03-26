@@ -402,7 +402,7 @@ class BookingController extends Controller
             }
     
             else if($booking->category_id == Category::VehicleRecovery){
-                $view = 'admin.bookings.office_relocation';
+                $view = 'admin.bookings.vehicle_recovery';
                 $compact['booking'] = $booking;
             }
             
