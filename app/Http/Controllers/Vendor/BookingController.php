@@ -571,8 +571,8 @@ class BookingController extends Controller
             $status = '';
             $status_color = '';
             if($data['is_paid'] == 'no'){
-                $status = 'UNPAID';
-                $status_color = 'danger';
+                $status = 'PAID';
+                $status_color = 'info';
             }
             else if($data['is_paid'] == 'yes'){
                 $status = 'PAID';
@@ -1295,8 +1295,8 @@ class BookingController extends Controller
             $status = '';
             $status_color = '';
             if($data['is_paid'] == 'no'){
-                $status = 'UNPAID';
-                $status_color = 'danger';
+                $status = 'PAID';
+                $status_color = 'info';
             }
             else if($data['is_paid'] == 'yes'){
                 $status = 'PAID';
