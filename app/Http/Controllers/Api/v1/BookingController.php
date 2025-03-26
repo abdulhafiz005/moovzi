@@ -2766,9 +2766,9 @@ class BookingController extends Controller
         ->whereNotIn('id', UserRating::pluck('booking_id'))->where('sender_id',$user->id)
         ->first();
         if(!empty($booking)){
-        $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
-        $booking_qoute=BookingQoute::where('booking_id',$request->booking_id)
-        ->get();
+        $pictures = BookingPicture::where('booking_id',$booking->id)->get();
+        $booking_qoute=BookingQoute::where('booking_id',$booking->id)
+        ->where('company_id',$booking->company_id)->first();
         $o_data['booking'] = convert_all_elements_to_string($booking);
         $o_data['booking']['other_details'] = (object) []; 
         $o_data['booking']['category']=$booking->category;
