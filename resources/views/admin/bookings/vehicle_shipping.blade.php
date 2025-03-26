@@ -219,84 +219,151 @@
             </div>
             <div class="card-body py-0">
                  
-                <div class = "row mt-2">
-                    <div class = "col-md-12">
-                        <div class="title_lines">Vehicle Shipping Request Details</div>
-                    </div>
+                <div class="row mt-2">
+                        <div class = "col-md-6 moving-from">
+                            <div class = "row">
+                                <div class = "col-md-12">
+                                    <h4 class="left"><span>Relocation Details Moving From</span></h4>
+                                </div>
 
-                    <div class="col-md-6">
-                        <label class="form-label">Pickup Date</label>
-                        <div class="form-control-plaintext" >
-                            {{ isset($booking->booking_vehicle_service->pickup_date) ? date( 'd M,Y',strtotime($booking->booking_vehicle_service->pickup_date) ): '' }}
-                        </div>      
-                    </div>
+                                <div class="col-md-12">
+                                    <label class="form-label">Moving Out Date</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ isset($booking->booking_vehicle_service->move_out_date) ? date( 'd M,Y',strtotime($booking->booking_vehicle_service->move_out_date) ): '' }}
+                                    </div>      
+                                </div>
 
-                    <div class="col-md-6">
-                        <label class="form-label">Period</label>
-                        <div class="form-control-plaintext" >
-                            {{ isset($booking->booking_vehicle_service->start_date) && isset($booking->booking_vehicle_service->end_date) ? date( 'd M,Y',strtotime($booking->booking_vehicle_service->start_date) ). " --To-- ".date( 'd M,Y',strtotime($booking->booking_vehicle_service->end_date) ) : '' }}
-                        </div>      
-                    </div>
+                                <div class="col-md-12">
+                                    <label class="form-label">Country</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->country_from ?? '' }}
+                                    </div>      
+                                </div>
 
+                                <div class="col-md-12">
+                                    <label class="form-label">City</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->city_from ?? '' }}
+                                    </div>      
+                                </div>
 
-                    <div class="col-md-6">
-                        <label class="form-label">Country</label>
-                        <div class="form-control-plaintext" >
-                            {{ $booking->booking_vehicle_service->country ?? '' }}
-                        </div>      
-                    </div>
+                                <div class="col-md-12">
+                                    <label class="form-label">Area</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->area_from ?? ''}}
+                                    </div>      
+                                </div>
 
-                    <div class="col-md-6">
-                        <label class="form-label">City</label>
-                        <div class="form-control-plaintext" >
-                            {{ $booking->booking_vehicle_service->city ?? '' }}
-                        </div>      
-                    </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Building Name</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->building_from_name ?? '' }}
+                                    </div>      
+                                </div>
 
-                    <div class="col-md-6">
-                        <label class="form-label">Area</label>
-                        <div class="form-control-plaintext" >
-                            {{ $booking->booking_vehicle_service->area ?? ''}}
-                        </div>      
-                    </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Building No.</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->building_from_no ?? '' }}
+                                    </div>      
+                                </div>
 
-                    <div class="col-md-6">
-                        <label class="form-label">Building Name</label>
-                        <div class="form-control-plaintext" >
-                            {{ $booking->booking_vehicle_service->building_name ?? '' }}
-                        </div>      
-                    </div>
+                                <div class="col-md-12">
+                                    <label class="form-label">Require Handyman services to dismentle items at current address?</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->handyman_services_to_dismantle ?? '' }}
+                                    </div>      
+                                </div>
 
-                    <div class="col-md-6">
-                        <label class="form-label">Building No.</label>
-                        <div class="form-control-plaintext" >
-                            {{ $booking->booking_vehicle_service->building_no ?? '' }}
-                        </div>      
-                    </div>
+                                <div class="col-md-12">
+                                    <label class="form-label">Extra details that provide help the verified partners for detailed quote at current address?</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->extra_details_from ?? '' }}
+                                    </div>      
+                                </div>
 
-                    <div class="col-md-6">
-                        <label class="form-label">Require Items to be collected and moved to storage?</label>
-                        <div class="form-control-plaintext" >
-                            {{ $booking->booking_vehicle_service->items_to_be_collected ?? '' }}
-                        </div>      
-                    </div>
+                                <div class="col-md-12">
+                                    <label class="form-label">Details of Items to be excluded from the move?</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->details_of_items_to_be_excluded ?? '' }}
+                                    </div>      
+                                </div>
 
-                    <div class="col-md-6">
-                        <label class="form-label">Extra details that provide help the verified partners for detailed quote at current address?</label>
-                        <div class="form-control-plaintext" >
-                            {{ $booking->booking_vehicle_service->extra_details ?? '' }}
-                        </div>      
-                    </div>
+                                <div class="col-md-12">
+                                    <label class="form-label">Included Insurance?</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->include_insurance ?? '' }}
+                                    </div>      
+                                </div>
 
-                    <div class="col-md-6">
-                        <label class="form-label">Included Insurance?</label>
-                        <div class="form-control-plaintext" >
-                            {{ $booking->booking_vehicle_service->include_insurance ?? '' }}
-                        </div>      
-                    </div>
+                            </div>
+                        </div>
 
+                        <div class = "col-md-6 moving-to">
+                            <div class = "row">
+                                <div class = "col-md-12">
+                                    <h4 class="right"><span>Relocation Details Moving To</span></h4>
+                                </div>
+
+                                <div class="col-md-12">
+                                    <label class="form-label">Moving In Date</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ isset($booking->booking_vehicle_service->collection_date) ? date( 'd M,Y',strtotime($booking->booking_vehicle_service->move_in_date) ): '' }}
+                                    </div>      
+                                </div>
+
+                                <div class="col-md-12">
+                                    <label class="form-label">Country</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->country_to ?? '' }}
+                                    </div>      
+                                </div>
+
+                                <div class="col-md-12">
+                                    <label class="form-label">City</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->city_to ?? '' }}
+                                    </div>      
+                                </div>
+
+                                <div class="col-md-12">
+                                    <label class="form-label">Area</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->area_to ?? '' }}
+                                    </div>      
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label class="form-label">Building Name</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->building_to_name ?? '' }}
+                                    </div>      
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label class="form-label">Building No.</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->building_to_no ?? ''}}
+                                    </div>      
+                                </div>
+                                
+                                <div class="col-md-12">
+                                    <label class="form-label">Require Handyman services to assemble items at new address? &nbsp;&nbsp;&nbsp;&nbsp;</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->handyman_services_to_assemble ?? '' }}
+                                    </div>      
+                                </div>
+
+                                <div class="col-md-12">
+                                    <label class="form-label">Extra details that provide help the verified partners for detailed quote at new address?</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->extra_details_to ?? '' }}
+                                    </div>      
+                                </div>
+                                
+                            </div>
+                        </div>
                 </div>
-
                 <div class = "row mt-2">
                     <div class = "col-md-12 mt-2 mb-2">
                         <div class="title_lines">Uploaded Pictures</div>
@@ -325,7 +392,7 @@
                                 @endif
                             </tr>     
                             @endforeach
-                        </table>        
+                        </table>         
                     </div>
                     <div class = "col-md-4">
                     <h5> Company Details </h5>
@@ -344,7 +411,7 @@
 
                     <div class = "col-md-4">
                     <h5> Billing Details </h5>
-                         <table class = "table table-striped">
+                        <table class = "table table-striped">
                             <tr>
                                 <th>Quoted Amount: </th>
                                 <th>AED {{ number_format($booking->qouted_amount,2)}} </th>
@@ -360,15 +427,7 @@
 
                 <div class = "row">
                     <div class="col-md-12">
-                    <div class="form-group" value = "{{$booking->booking_vehicle_service->address ?? ''}}">
-
-                        <x-elements.map-location  
-                        addressFieldName="address"
-                        :lat="$booking->booking_vehicle_service->latitude ?? ''"
-                        :lng="$booking->booking_vehicle_service->longitude ?? ''"
-                        :address="$booking->booking_vehicle_service->address ?? ''"
-                        />
-                        </div>
+                        <div id="map"></div>
                     </div>    
                 </div>
             </div>
@@ -412,4 +471,32 @@
         })
     </script>
 
+    <script>
+        function initMap() {
+            var directionsService = new google.maps.DirectionsService;
+            var directionsDisplay = new google.maps.DirectionsRenderer;
+            var map = new google.maps.Map(document.getElementById('map'), {
+                zoom: 7,
+                center: {lat: 41.85, lng: -87.65}
+            });
+            directionsDisplay.setMap(map);
+            calculateAndDisplayRoute(directionsService, directionsDisplay);
+        }
+
+        function calculateAndDisplayRoute(directionsService, directionsDisplay) {
+            directionsService.route({
+                origin: new google.maps.LatLng("{{ $booking->booking_vehicle_service->latitude_from ?? '' }}", "{{ $booking->booking_vehicle_service->longitude_from ?? ''}}"),
+                destination: new google.maps.LatLng("{{ $booking->booking_vehicle_service->latitude_to ?? '' }}", "{{ $booking->booking_vehicle_service->longitude_to ?? '' }}"),
+                travelMode: 'DRIVING'
+            }, function(response, status) {
+                if (status === 'OK') {
+                    directionsDisplay.setDirections(response);
+                } else {
+                    App.alert('Directions request failed due to Network Connection' );
+                }
+            });
+        }
+      
+    </script>
+        <script async defer src="https://maps.googleapis.com/maps/api/js?key={{ env('GOOGLE_MAPS_API_KEY') }}&callback=initMap"></script>
 @stop
