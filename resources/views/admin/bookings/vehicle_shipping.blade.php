@@ -229,7 +229,7 @@
                                 <div class="col-md-12">
                                     <label class="form-label">Moving Out Date</label>
                                     <div class="form-control-plaintext" >
-                                        {{ isset($booking->booking_vehicle_service->move_out_date) ? date( 'd M,Y',strtotime($booking->booking_vehicle_service->move_out_date) ): '' }}
+                                        {{ isset($booking->booking_vehicle_service->pickup_date) ? date( 'd M,Y',strtotime($booking->booking_vehicle_service->pickup_date) ): '' }}
                                     </div>      
                                 </div>
 
@@ -268,33 +268,11 @@
                                     </div>      
                                 </div>
 
-                                <div class="col-md-12">
-                                    <label class="form-label">Require Handyman services to dismentle items at current address?</label>
-                                    <div class="form-control-plaintext" >
-                                        {{ $booking->booking_vehicle_service->handyman_services_to_dismantle ?? '' }}
-                                    </div>      
-                                </div>
+                                
 
-                                <div class="col-md-12">
-                                    <label class="form-label">Extra details that provide help the verified partners for detailed quote at current address?</label>
-                                    <div class="form-control-plaintext" >
-                                        {{ $booking->booking_vehicle_service->extra_details_from ?? '' }}
-                                    </div>      
-                                </div>
+                               
 
-                                <div class="col-md-12">
-                                    <label class="form-label">Details of Items to be excluded from the move?</label>
-                                    <div class="form-control-plaintext" >
-                                        {{ $booking->booking_vehicle_service->details_of_items_to_be_excluded ?? '' }}
-                                    </div>      
-                                </div>
-
-                                <div class="col-md-12">
-                                    <label class="form-label">Included Insurance?</label>
-                                    <div class="form-control-plaintext" >
-                                        {{ $booking->booking_vehicle_service->include_insurance ?? '' }}
-                                    </div>      
-                                </div>
+                               
 
                             </div>
                         </div>
@@ -308,7 +286,7 @@
                                 <div class="col-md-12">
                                     <label class="form-label">Moving In Date</label>
                                     <div class="form-control-plaintext" >
-                                        {{ isset($booking->booking_vehicle_service->collection_date) ? date( 'd M,Y',strtotime($booking->booking_vehicle_service->move_in_date) ): '' }}
+                                        {{ isset($booking->booking_vehicle_service->collection_date) ? date( 'd M,Y',strtotime($booking->booking_vehicle_service->collection_date) ): '' }}
                                     </div>      
                                 </div>
 
@@ -346,18 +324,27 @@
                                         {{ $booking->booking_vehicle_service->building_to_no ?? ''}}
                                     </div>      
                                 </div>
-                                
-                                <div class="col-md-12">
-                                    <label class="form-label">Require Handyman services to assemble items at new address? &nbsp;&nbsp;&nbsp;&nbsp;</label>
+
+                                <div class="col-md-6">
+                                    <label class="form-label">Vehicle Model.</label>
                                     <div class="form-control-plaintext" >
-                                        {{ $booking->booking_vehicle_service->handyman_services_to_assemble ?? '' }}
+                                        {{ $booking->booking_vehicle_service->vehicle_model ?? '' }}
                                     </div>      
                                 </div>
+
+                                <div class="col-md-6">
+                                    <label class="form-label">Vehicle Type.</label>
+                                    <div class="form-control-plaintext" >
+                                        {{ $booking->booking_vehicle_service->vehicle_type ?? ''}}
+                                    </div>      
+                                </div>
+                                
+                               
 
                                 <div class="col-md-12">
                                     <label class="form-label">Extra details that provide help the verified partners for detailed quote at new address?</label>
                                     <div class="form-control-plaintext" >
-                                        {{ $booking->booking_vehicle_service->extra_details_to ?? '' }}
+                                        {{ $booking->booking_vehicle_service->extra_details ?? '' }}
                                     </div>      
                                 </div>
                                 
