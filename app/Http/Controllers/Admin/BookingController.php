@@ -31,10 +31,15 @@ use App\Mail\CustomerRequestMail;
 use App\Mail\DriverRequestMail;
 use App\Mail\DriverQoutedRequest;
 use App\Mail\CustomerRequestUpdateMail;
+use Kreait\Firebase\Contract\Database;
 use Mail;
 
 class BookingController extends Controller
 {
+    public function __construct(Database $database)
+    {
+        $this->database = $database;
+    }
     public function index(REQUEST $request)
     {
         $page_heading = "In Progress Requests";
@@ -1444,6 +1449,56 @@ class BookingController extends Controller
                     }
         
                 }
+
+                $user_id=$booking->user_id;
+
+                $order_no='Booking Approved';
+                $title = $order_no;
+                $status = '1';
+                
+                $description = "Your booking has been approved";
+                $notification_id = time();
+                $ntype = 'booking_approved';
+                $order_id=$booking->id;
+                $user=User::find($user_id);
+                if (!empty($user->firebase_user_key)) {
+
+                    $notification_data["Notifications/" . $user->firebase_user_key . "/" . $notification_id] = [
+                        "title" => $title,
+                        "description" => $description,
+                        "notificationType" => $ntype,
+                        "createdAt" => gmdate("d-m-Y H:i:s", $notification_id),
+                        "orderId" => (string)$order_id,
+                        "status" => (string)$status,
+                        "url" => "",
+                        "imageURL" => '',
+                        "read" => "0",
+                        "seen" => "0",
+                    ];
+                    $this->database->getReference()->update($notification_data);
+                }
+    
+                    
+                    if (!empty($user->user_device_token)) {
+               
+                $res = send_single_notification(
+                    $user->user_device_token,
+                    [
+                        "title" => $title,
+                        "body" => $description,
+                        "icon" => 'myicon',
+                        "sound" => 'default',
+                        "click_action" => "EcomNotification"
+                    ],
+                    [
+                        "type" => $ntype,
+                        "notificationID" => $notification_id,
+                        "orderId" => (string)$order_id,
+                        "status" => (string) $status,
+                        "imageURL" => "",
+                    ]
+                );
+                    }
 
                 session()->flash('success','Customer Request Approved Successfully');
             }

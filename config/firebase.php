@@ -10,6 +10,12 @@ return [
      */
     'default' => env('FIREBASE_PROJECT', 'app'),
 
+    'FIREBASE_CREDENTIALS'  => env('FIREBASE_CREDENTIALS',''),
+    'FIREBASE_DATABASE_URL' => env('FIREBASE_DATABASE_URL',''),
+    'FIREBASE_PROJECT_ID'   => env('FIREBASE_PROJECT_ID',''),
+    'FIREBASE_URL'          => env('FIREBASE_URL',''),
+    'FIREBASE_AUTH_KEY'     => env('FIREBASE_AUTH_KEY',''),
+
     /*
      * ------------------------------------------------------------------------
      * Firebase project configurations
@@ -48,6 +54,13 @@ return [
              */
             'credentials' => [
                 'file' => env('FIREBASE_CREDENTIALS', env('GOOGLE_APPLICATION_CREDENTIALS')),
+
+                /*
+                 * If you want to prevent the auto discovery of credentials, set the
+                 * following parameter to false. If you disable it, you must
+                 * provide a credentials file.
+                 */
+                'auto_discovery' => true,
             ],
 
             /*
@@ -81,8 +94,8 @@ return [
                 'url' => env('FIREBASE_DATABASE_URL'),
 
                 /*
-                 * As a best practice, a service should have access to only the resources it needs.
-                 * To get more fine-grained control over the resources a Firebase app instance can access,
+                 * As a best practice, a service should have access to only the resources it needs. 
+                 * To get more fine-grained control over the resources a Firebase app instance can access, 
                  * use a unique identifier in your Security Rules to represent your service.
                  *
                  * https://firebase.google.com/docs/database/admin/start#authenticate-with-limited-privileges
@@ -146,7 +159,7 @@ return [
              * Log channels are defined in config/logging.php
              *
              * Successful HTTP messages are logged with the log level 'info'.
-             * Failed HTTP messages are logged with the log level 'notice'.
+             * Failed HTTP messages are logged with the the log level 'notice'.
              *
              * Note: Using the same channel for simple and debug logs will result in
              * two entries per request and response.
@@ -174,12 +187,19 @@ return [
                 /*
                  * Set the maximum amount of seconds (float) that can pass before
                  * a request is considered timed out
-                 *
-                 * The default time out can be reviewed at
-                 * https://github.com/kreait/firebase-php/blob/6.x/src/Firebase/Http/HttpClientOptions.php
+                 * (default: indefinitely)
                  */
                 'timeout' => env('FIREBASE_HTTP_CLIENT_TIMEOUT'),
             ],
+
+            /*
+             * ------------------------------------------------------------------------
+             * Debug (deprecated)
+             * ------------------------------------------------------------------------
+             *
+             * Enable debugging of HTTP requests made directly from the SDK.
+             */
+            'debug' => env('FIREBASE_ENABLE_DEBUG', false),
         ],
     ],
 ];
