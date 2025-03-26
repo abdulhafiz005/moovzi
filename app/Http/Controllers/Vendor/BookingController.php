@@ -1166,7 +1166,7 @@ class BookingController extends Controller
             DB::raw('bookings.admin_response::text as admin_response'),
         ])->addSelect(['total_companies' => CompanyCategory::selectRaw('count(*) as total_categories')
             ->whereColumn('categories.id', 'company_categories.category_id')])
-            ->where('admin_response',$status)
+            ->where('admin_response','approved')
             ->orderBy('bookings.id','DESC');
         
         $user = Auth::user();
