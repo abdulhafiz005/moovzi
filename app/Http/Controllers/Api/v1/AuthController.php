@@ -727,6 +727,7 @@ class AuthController extends Controller
                  $user->phone_verified= 1;
                  $user->active= 1;
                  $user->is_social= $is_social;
+                 $user->status="active";
             
 
             $user->save();
