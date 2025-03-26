@@ -2728,6 +2728,86 @@ class BookingController extends Controller
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
     }
 
+    public function bookingRatingCheck(Request $request){
+        $status = "1";
+        $message = "Booking deleted";
+        $o_data = [];
+        $errors = [];
+        $rules = [
+            'access_token' => 'required',
+            
+        ];        
+        $messages = [
+            'access_token.required' => trans('validation.access_token_required'),
+        ];
+        $validator = Validator::make($request->all(), $rules, $messages);
+
+        if ($validator->fails()) {
+            $message = trans('validation.validation_error_occured');
+            $errors = $validator->messages();
+            return response()->json([
+                'status' => "0",
+                'message' => $message,
+                'error' => (object) $errors,
+            ], 200);
+        }
+        $user = User::where(['user_access_token' => $request->access_token])->first();
+        if (!$user) {
+            
+            return response()->json([
+                'status' => "0",
+                'message' => 'User Session Expired',
+                'oData' => [],
+                'errors' => (object) [],
+            ]);
+        }
+
+        $booking = Booking::where('status', 'customer_accepted')->with('company')
+        ->whereNotIn('id', UserRating::pluck('booking_id'))->where('sender_id',$user->id)
+        ->first();
+        if(!empty($booking)){
+        $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
+        $o_data['booking'] = convert_all_elements_to_string($booking);
+        $o_data['booking']['other_details'] = (object) []; 
+        $o_data['booking']['category']=$booking->category;
+            if ($booking->category_id == Category::DomesticHomeRelocation) {
+                $o_data['booking']['other_details'] = $booking->booking_home_relocation;
+            }
+
+        else if($booking->category_id == Category::InternationalHomeRelocation){
+            $o_data['booking']['other_details']=$booking->booking_home_relocation;
+        }
+        else if($booking->category_id == Category::OfficeRelocation){
+            $o_data['booking']['other_details']=$booking->booking_office_relocation;
+        }
+        else if($booking->category_id == Category::StorageServices){
+            $o_data['booking']['other_details']=$booking->booking_storage_services;
+        }
+        else if($booking->category_id == Category::VehicleRelocation){
+            $o_data['booking']['other_details']=$booking->booking_vehicle_service;
+        }
+
+        else if($booking->category_id == Category::VehicleRecovery){
+            $o_data['booking']['other_details']=$booking->booking_vehicle_recovery;
+        }
+        
+        else if($booking->category_id == Category::ItemDelivery){
+            $o_data['booking']['other_details']=$booking->booking_item_delivery;
+        }
+    
+        $o_data['booking']['pictures']=convert_all_elements_to_string($pictures);
+    }
+    else{
+        return response()->json([
+            'status' => "0",
+            'message' => 'No booking found',
+            'oData' => [],
+            'errors' => (object) [],
+        ]);
+    }
+        return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
+    }
+
     public function bookingList(Request $request){
         $status = "1";
         $message = "Booking list";
@@ -2802,6 +2882,9 @@ class BookingController extends Controller
 
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
     }
+
+
+    
 
     public function getOffers(Request $request){
 
@@ -3085,6 +3168,8 @@ class BookingController extends Controller
             ]);
        
     }
+
+    
     public function cancelBooking(Request $request)
       {
          $status = "1";
