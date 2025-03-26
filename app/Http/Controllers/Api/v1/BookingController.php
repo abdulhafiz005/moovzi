@@ -2767,9 +2767,13 @@ class BookingController extends Controller
         ->first();
         if(!empty($booking)){
         $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
+        $booking_qoute=BookingQoute::where('booking_id',$request->booking_id)
+        ->where('company_id',$booking->company_id)->first();
         $o_data['booking'] = convert_all_elements_to_string($booking);
         $o_data['booking']['other_details'] = (object) []; 
         $o_data['booking']['category']=$booking->category;
+        $o_data['booking']['company']=$booking->company;
+        $o_data['booking']['booking_qoute']= $booking_qoute;
             if ($booking->category_id == Category::DomesticHomeRelocation) {
                 $o_data['booking']['other_details'] = $booking->booking_home_relocation;
             }
