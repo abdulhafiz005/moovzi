@@ -1,4 +1,4 @@
-@extends("avendor.template.layout")
+@extends("vendor.template.layout")
 @section('header')
     <style>
 
