@@ -229,7 +229,7 @@
                                 <div class="col-md-12">
                                     <label class="form-label">Moving Out Date</label>
                                     <div class="form-control-plaintext" >
-                                        {{ isset($booking->booking_vehicle_recovery->move_out_date) ? date( 'd M,Y',strtotime($booking->booking_vehicle_recovery->move_out_date) ): '' }}
+                                        {{ isset($booking->booking_vehicle_recovery->pickup_date) ? date( 'd M,Y',strtotime($booking->booking_vehicle_recovery->pickup_date) ): '' }}
                                     </div>      
                                 </div>
 
@@ -293,7 +293,7 @@
                                 <div class="col-md-12">
                                     <label class="form-label">Moving In Date</label>
                                     <div class="form-control-plaintext" >
-                                        {{ isset($booking->booking_vehicle_recovery->move_in_date) ? date( 'd M,Y',strtotime($booking->booking_vehicle_recovery->move_in_date) ): '' }}
+                                        {{ isset($booking->booking_vehicle_recovery->collection_date) ? date( 'd M,Y',strtotime($booking->booking_vehicle_recovery->collection_date) ): '' }}
                                     </div>      
                                 </div>
 
