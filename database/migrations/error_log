@@ -2914,3 +2914,23 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_184120_add_foreign_key_contraint_driver_details.php on line 7
+[25-Mar-2025 08:53:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_18_192604_change_column_data_types.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_18_192604_change_column_data_types.php on line 7
+[25-Mar-2025 11:22:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_27_101720_add_buildin_column_booking_home_relocation.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_27_101720_add_buildin_column_booking_home_relocation.php on line 7
+[25-Mar-2025 13:17:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172132_create_driver_details_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172132_create_driver_details_table.php on line 7
+[26-Mar-2025 03:31:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_24_200623_add_column_slug_deligates_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_24_200623_add_column_slug_deligates_table.php on line 7
+[26-Mar-2025 06:44:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_090946_modify_driver_id_bookings_nullable.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_090946_modify_driver_id_bookings_nullable.php on line 7

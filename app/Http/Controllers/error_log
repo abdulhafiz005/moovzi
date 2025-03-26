@@ -46,3 +46,11 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/MapController.php on line 8
+[25-Mar-2025 18:21:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/MapController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/MapController.php on line 8
+[25-Mar-2025 23:58:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Controller.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Controller.php on line 10

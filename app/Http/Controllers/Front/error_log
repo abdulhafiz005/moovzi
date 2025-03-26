@@ -18,3 +18,7 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Front/HomeController.php on line 19
+[26-Mar-2025 04:08:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Front/HomeController.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Front/HomeController.php on line 19

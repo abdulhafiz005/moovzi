@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 use App\Models\User;
 use App\Models\CategoryLanguages;
+use App\Models\UserRating;
 use Validator;
 use Illuminate\Support\Facades\Auth;
 use Yajra\DataTables\Facades\DataTables;
@@ -17,7 +18,8 @@ class CompanyController extends Controller
     //
     
     public function getCompanyDetail(Request $request){
-
+        
+        
         $status = "1";
         $message = "Company Detail";
         $o_data = [];
@@ -41,8 +43,8 @@ class CompanyController extends Controller
             ], 200);
         }
         
-        $company = User::with('vendor_rating')->with('vendor_rating.user')->find($request->company_id);
-        $o_data['company']=convert_all_elements_to_string($company);
+        $company = User::with('vendor_rating')->with('vendor_rating.user')->with('company')->find($request->company_id);
+        $o_data['company']=$company;
 
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200);
             

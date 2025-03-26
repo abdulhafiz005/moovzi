@@ -1450,7 +1450,7 @@ class BookingController extends Controller
         
                 }
 
-                $user_id=$booking->user_id;
+                $user_id=$booking->sender_id;
 
                 $order_no='Booking Approved';
                 $title = $order_no;
@@ -1461,6 +1461,7 @@ class BookingController extends Controller
                 $ntype = 'booking_approved';
                 $order_id=$booking->id;
                 $user=User::find($user_id);
+               
                 if (!empty($user->firebase_user_key)) {
 
                     $notification_data["Notifications/" . $user->firebase_user_key . "/" . $notification_id] = [

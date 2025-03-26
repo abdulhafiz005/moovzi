@@ -31,10 +31,15 @@ use App\Mail\CustomerRequestMail;
 use App\Mail\DriverRequestMail;
 use App\Mail\DriverQoutedRequest;
 use App\Mail\CustomerRequestUpdateMail;
+use Kreait\Firebase\Contract\Database;
 use Mail;
 
 class BookingController extends Controller
 {
+    public function __construct(Database $database)
+    {
+        $this->database = $database;
+    }
     public function index(REQUEST $request)
     {
         $page_heading = "In Progress Requests";
@@ -1494,6 +1499,59 @@ class BookingController extends Controller
                 $status = "1";
                 $message = "Quote Sent Successfully";
                 $errors     = [];
+                
+                 $user_id=$booking->sender_id;
+
+                $order_no='Offer Received';
+                $title = $order_no;
+                $status = '1';
+                
+                $description = "Offer has been received on your booking";
+                $notification_id = time();
+                $ntype = 'offer_received';
+                $order_id=$booking->id;
+                $user=User::find($user_id);
+               
+                if (!empty($user->firebase_user_key)) {
+
+                    $notification_data["Notifications/" . $user->firebase_user_key . "/" . $notification_id] = [
+                        "title" => $title,
+                        "description" => $description,
+                        "notificationType" => $ntype,
+                        "createdAt" => gmdate("d-m-Y H:i:s", $notification_id),
+                        "orderId" => (string)$order_id,
+                        "status" => (string)$status,
+                        "qoute_id"=>$booking_qoute->id,
+                        "url" => "",
+                        "imageURL" => '',
+                        "read" => "0",
+                        "seen" => "0",
+                    ];
+                    $this->database->getReference()->update($notification_data);
+                }
+    
+                    
+                    if (!empty($user->user_device_token)) {
+               
+                $res = send_single_notification(
+                    $user->user_device_token,
+                    [
+                        "title" => $title,
+                        "body" => $description,
+                        "icon" => 'myicon',
+                        "sound" => 'default',
+                        "click_action" => "EcomNotification"
+                    ],
+                    [
+                        "type" => $ntype,
+                        "notificationID" => $notification_id,
+                        "orderId" => (string)$order_id,
+                        "qoute_id"=>$booking_qoute->id,
+                        "status" => (string) $status,
+                        "imageURL" => "",
+                    ]
+                );
+                    }
                 return json_encode(['status' => $status, 'errors' => $errors, 'message' => $message, 'oData' => $o_data]);
             } else {
             session()->flash('error','Quotation Could Not Send');

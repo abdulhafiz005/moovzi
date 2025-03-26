@@ -2995,7 +2995,7 @@ class BookingController extends Controller
 
     public function addRating(Request $request)
     {
-        try {
+        
 
             $status = "1";
             $message = "Booking Canceled";
@@ -3069,12 +3069,13 @@ class BookingController extends Controller
             $booking->rating=$request->rating;
             $booking->save();
             $vendor = User::find($request->vendor_id);
+           
             $vendor->ratings = $average_rating;
             $vendor->total_ratings = $total_ratings;
             $vendor->save();
 
-            $oData['booking'] = convertNumbersToStrings($booking->toArray());
-            $oData['vendor'] = convertNumbersToStrings($vendor->toArray());
+            $oData['booking'] = convert_all_elements_to_string($booking->toArray());
+            $oData['vendor'] = convert_all_elements_to_string($vendor->toArray());
 
             return response()->json([
                 'status' => "1",
@@ -3082,14 +3083,7 @@ class BookingController extends Controller
                 'oData' => [],
                 'errors' => (object) [],
             ]);
-        } catch (\Exception $exception) {
-            return response()->json([
-                'status' => "0",
-                'message' => 'Internal Server Error',
-                'oData' => [],
-                'errors' => (object) [],
-            ],500);
-        }
+       
     }
     public function cancelBooking(Request $request)
       {
