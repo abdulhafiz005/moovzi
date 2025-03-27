@@ -1441,28 +1441,6 @@ class BookingController extends Controller
                 
                 $companies = CompanyCategory::where('category_id',$booking->category_id)->pluck('company_id');
 
-                if(!empty($booking) && count($companies) > 0){
-                    
-                    $companies = Company::whereIn('id',$companies->toArray())->pluck('user_id');
-                    
-
-                    foreach($companies as $company_id){
-                        
-                        $booking_qoute = new BookingQoute();
-                        $booking_qoute->booking_id = $booking->id;
-                        $booking_qoute->company_id = $company_id;
-                        $booking_qoute->price = 0.00;
-                        $booking_qoute->hours = 0;
-                        $booking_qoute->status = 'pending';
-                        $booking_qoute->save(); 
-                        $data['company'] = User::find($booking_qoute->company_id);
-                        $data['booking'] = $booking;
-                        if(env('MAILS_ENABLE')){
-                            Mail::to($data['company']->email)->send(new DriverRequestMail($data));
-                        }
-                    }
-        
-                }
 
                 $user_id=$booking->sender_id;
 
