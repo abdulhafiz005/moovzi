@@ -902,24 +902,29 @@ class CustomerController extends Controller
             'bookings.admin_response as admin_response',
         ])->addSelect(['total_companies' => CompanyCategory::selectRaw('count(*) as total_categories')
             ->whereColumn('categories.id', 'company_categories.category_id')])->where('admin_response', $status)->where('bookings.sender_id', $id)->orderBy('bookings.id', 'DESC'); //
-        $dt = new Datatables(new LaravelAdapter);
-
-        $dt->query($sqlBuilder);
-
-
-        $dt->edit('created_at', function ($data) {
+            return DataTables::of($sqlBuilder)
+            ->editColumn('created_at', function ($data) {
             return (new Carbon($data['created_at']))->format('d/m/y H:i A');
-        });
-
-        $dt->edit('category_name', function ($data) {
+        })
+        ->filterColumn('category_name',  function ($query, $keyword) {
+            // Apply search to the cust_name column in the database
+            $query->orWhere('categories.name', 'ilike', "%{$keyword}%");
+        })
+        ->filterColumn('customer_name', function ($query, $keyword) {
+            // Apply search to the cust_name column in the database
+            $query->orWhere('customers.name', 'ilike', "%{$keyword}%");
+        })
+        ->filterColumn('booking_status', function ($query, $keyword) {
+            // Apply search to the cust_name column in the database
+            $query->orWhere('bookings.status', 'ilike', "%{$keyword}%");
+        })
+        ->editColumn('category_name', function ($data) {
             $html = '';
             $html .= '<b>' . $data['category_name'] . '</b>';
             $html .= '<br><small> Total Companies (' . $data['total_companies'] . ') </small>';
             return $html;
-        });
-
-
-        $dt->add('action', function ($data) {
+        })
+        ->addColumn('action', function ($data) {
             $html = '<div class="dropdown custom-dropdown">
                 <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink7"
                     data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
@@ -950,8 +955,7 @@ class CustomerController extends Controller
             $html .= '</div>
             </div>';
             return $html;
-        });
-
-        return $dt->generate();
+        }) ->rawColumns(['booking_status','is_paid', 'action','qouted_amount','category_name'])
+        ->make(true);
     }
 }
