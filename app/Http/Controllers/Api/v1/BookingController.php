@@ -2977,7 +2977,7 @@ class BookingController extends Controller
         }
 
 
-        $offers = BookingQoute::with('companycompany')
+        $offers = BookingQoute::with('company.company')
         ->where('id', $request->offer_id)
         ->first();
     
