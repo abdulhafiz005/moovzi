@@ -2,24 +2,42 @@
 
 namespace App\Models;
 
-use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 
 class BookingVehicleRelocation extends Model
 {
     use HasFactory;
 
-    public function booking(){
-        return $this->BelongsTo(Booking::class);
+    /**
+     * The relationships that should always be loaded.
+     *
+     * @var array
+     */
+    protected $with = ['vehicleType', 'vehicleModel'];
+
+    /**
+     * Get the booking that owns the relocation.
+     */
+    public function booking()
+    {
+        return $this->belongsTo(Booking::class);
     }
+
+    /**
+     * Get the vehicle type associated with the relocation.
+     */
     public function vehicleType()
     {
         return $this->belongsTo(VehicleType::class, 'vehicle_type');
     }
 
-    // Define the relationship with VehicleModel
+    /**
+     * Get the vehicle model associated with the relocation.
+     */
     public function vehicleModel()
     {
         return $this->belongsTo(VehicleModel::class, 'vehicle_model');
     }
 }
+
