@@ -507,8 +507,8 @@
                     } else {
                         App.alert(res['message']||'Record saved successfully', 'Success!','success');
                         setTimeout(function() {
-                        location.reload();
-                    }, 3000);
+            location.reload(true); // true parameter forces a hard refresh
+        }, 3000);
                        
 
                     }

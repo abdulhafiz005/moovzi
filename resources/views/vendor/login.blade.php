@@ -116,6 +116,15 @@
                             <span class="section-title__tagline">Already have an account?</span>
                             <h2 class="section-title__title"> Login Here</h2>
                         </div>
+                        @if ($errors->any())
+    <div class="alert alert-danger">
+        <ul>
+            @foreach ($errors->all() as $error)
+                <li>{{ $error }}</li>
+            @endforeach
+        </ul>
+    </div>
+@endif
                 <form method="POST" id="login-form" action="{{ route('vendor.check_login') }}">
                     @csrf
                     <input type="hidden" name="vendor" value="1" />
