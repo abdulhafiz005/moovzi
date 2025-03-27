@@ -98,7 +98,7 @@ class BookingController extends Controller
             $html = '';
             $html .= $data['company_name'] ?? 'Not Approved Yet';
             $html .= '<br />';
-            $html .= '('.(number_format($data['qouted_amount'],3) ?? number_format(0)).')';
+            $html .= '('.(number_format($data['qouted_amount'],2) ?? number_format(0)).')';
             return $html;
         });
 
@@ -563,7 +563,7 @@ class BookingController extends Controller
             $html = '';
             $html .= $data['company_name'] ?? 'Not Approved Yet';
             $html .= '<br />';
-            $html .= '('.(number_format($data['qouted_amount'],3) ?? number_format(0)).')';
+            $html .= '('.(number_format($data['qouted_amount'],2) ?? number_format(0)).')';
             return $html;
         })
 
@@ -775,9 +775,7 @@ class BookingController extends Controller
         ->orderBy('booking_qoutes.id','DESC');
 
         return DataTables::of($sqlBuilder)
-        ->editColumn('qouted_amount', function ($data) {
-            return $data['qouted_amount'] ?? 0.00;
-        })
+       
         ->filterColumn('qoute_status',  function ($query, $keyword) {
             // Apply search to the cust_name column in the database
             $query->orWhere('booking_qoutes.status', 'ilike', "%{$keyword}%");
@@ -919,7 +917,7 @@ class BookingController extends Controller
                 $status     = "1";
                 $message    = "The commission amount has been added to the booking";
 
-                $html .= (number_format($request->commission_amount,3) ?? number_format(0));
+                $html .= (number_format($request->commission_amount,2) ?? number_format(0));
                 $html .= '<i data-id = "'.$request->booking_id.'" class = "edit-commission fa fa-pencil float-right"></i>';
             }
             else{
@@ -1302,7 +1300,7 @@ class BookingController extends Controller
             $html = '';
             $html .= $data['company_name'] ?? 'Not Approved Yet';
             $html .= '<br />';
-            $html .= '('.(number_format($data['qouted_amount'],3) ?? number_format(0)).')';
+            $html .= '('.(number_format($data['qouted_amount'],2) ?? number_format(0)).')';
             return $html;
         })->editColumn('is_paid', function ($data) {
             $status = '';
