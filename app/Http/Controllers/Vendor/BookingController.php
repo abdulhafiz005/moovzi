@@ -1229,13 +1229,13 @@ class BookingController extends Controller
                 $html .= '<a class="dropdown-item"
                         href="' . route('vendor.bookings.view', ['id' => encrypt($data['id'])]) . '"><i
                             class="bx bx-show"></i> View</a>';
-                if(empty($booking_qoute)){            
+                if(empty($booking_qoute)){ 
+                if($data['booking_status'] != 'customer_accepted'){         
                 $html .= '<a class="dropdown-item"
                             href="' . route('vendor.booking.sendquote', ['id' => encrypt($data['id']), 'type'=>'Companies']) . '"><i
                         class="bx bxs-dollar"></i> Send Quote</a>';
-                $html .= '<a class="dropdown-item"
-                            href="' . route('vendor.booking.qoutes', ['id' => encrypt($data['id']), 'type'=>'Companies']) . '"><i
-                        class="bx bxs-truck"></i> Company Quotes</a>';
+                    }
+               
                 }
                 else{
                       $html .= '<a class="dropdown-item"
