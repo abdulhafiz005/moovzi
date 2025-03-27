@@ -14,8 +14,14 @@ return new class extends Migration
     public function up()
     {
         Schema::table('booking_qoutes', function (Blueprint $table) {
+            // Drop the foreign key constraint if it exists
+            $table->dropForeign(['company_id']);
+
             // Re-add the foreign key constraint
-            $table->foreign('company_id')->references('id')->on('users')->onDelete('cascade');
+            $table->foreign('company_id')
+                  ->references('id')
+                  ->on('users')
+                  ->onDelete('cascade');
         });
     }
 
