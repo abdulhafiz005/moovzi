@@ -724,7 +724,7 @@ class AuthController extends Controller
                  $user->password= $TempUser->password;
                  $user->user_phone_otp= '';
                  $user->user_email_otp= '';
-                 $user->role_id= $TempUser->role;
+                 $user->role_id= ($TempUser->role)?$TempUser->role:2;
                  $user->trade_license= $TempUser->trade_license;
                  $user->phone_verified= 1;
                  $user->active= 1;

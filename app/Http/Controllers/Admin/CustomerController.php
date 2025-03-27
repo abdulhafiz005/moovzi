@@ -225,12 +225,14 @@ class CustomerController extends Controller
             DB::raw('status::text as status'),
             DB::raw('status::text as status_text'),
             DB::raw('users.created_at::text as created_at'),
-            DB::raw('users.id::text as id')
+            DB::raw('users.id::text as id'),
+            DB::raw('users.role_id::text as role_id')
         ])->whereNotIn('users.id', function ($query) {
             $query->select('user_id')
                 ->from('blacklists')
                 ->whereColumn('users.id', '=', 'blacklists.user_id');
         })->where('phone_verified', 1)
+        ->whereIn('role_id', [2, 3])
             ->addSelect(['total_new_requests' => Booking::selectRaw('count(*) as total_new_requests')
                 ->whereColumn('users.id', 'bookings.sender_id')
                 ->where('bookings.admin_response', 'pending')])
@@ -262,6 +264,18 @@ class CustomerController extends Controller
             ->filterColumn('status_text', function ($query, $keyword) {
                 // Apply search to the cust_name column in the database
                 $query->orWhere('users.status', 'ilike', "%{$keyword}%");
+            })
+            
+            
+            ->editColumn('role_id', function ($data) {
+                $statusTextHtml = '';
+                if ($data["role_id"] == '3') {
+                    $statusTextHtml = 'Business';
+                } else {
+                    $statusTextHtml = 'Individual';
+                }
+                return $statusTextHtml;
+                
             })
         ->editColumn('status_text', function ($data) {
             $statusTextHtml = '';

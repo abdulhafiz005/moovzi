@@ -62,6 +62,8 @@
                 <th class="pt-0" data-colname="mobile_no">Mobile No</th>
                 <th class="pt-0" data-colname="status">Status</th>
                 <th class="pt-0" data-colname="status_text">Status</th>
+                <th class="pt-0" data-colname="role_id">Role</th>
+                
                 <th class="pt-0" data-colname="created_at">Created on</th>
                 <th class="pt-0" data-colname="action">Action</th>
               </tr>
