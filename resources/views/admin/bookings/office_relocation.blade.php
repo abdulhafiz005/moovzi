@@ -377,7 +377,7 @@
                 </div>
 
 
-                <div class = "row mt-5">
+                {{-- <div class = "row mt-5">
                     <div class = "col-md-4">
                         <h5> Request History </h5>
                         <table class = "table table-striped">
@@ -423,7 +423,7 @@
                            
                         </table>
                     </div>
-                </div>
+                </div> --}}
 
                 <div class = "row">
                     <div class="col-md-12">
