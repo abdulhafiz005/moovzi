@@ -9,7 +9,7 @@
 @section("content")
 <div class="card mb-5">
     @if(check_permission('country','Create'))
-    <div class="card-header"><a href="{{url('admin/vehilce/model/create')}}" class="btn-custom btn mr-2 mt-2 mb-2"><i class="fa-solid fa-plus"></i> Create Model</a></div>
+    <div class="card-header"><a href="{{url('admin/vehilce/model/create')}}" class="main-btn primary-btn p-3 m-1 btn-hover btn-sm float-right"><i class="fa-solid fa-plus"></i> Create Model</a></div>
     @endif
     <div class="card-body">
         <div class="table-responsive">

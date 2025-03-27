@@ -178,7 +178,7 @@ img.img-thumbnail.rounded-circle {
     transition: 0.2s all ease-in-out;
 }
 .dataTable tbody tr:hover {
-    background-color: #FFEFCB !important;
+    background-color: #e9efff !important;
 }
 .custom-dropdown .dropdown-menu {
     min-width: 8rem;
@@ -200,10 +200,11 @@ img.img-thumbnail.rounded-circle {
     border-radius: 50%;
     cursor: pointer;
     font-size: 9px;
+    display: none;
 }
 .custom-dropdown a.dropdown-toggle i, .custom-dropdown-icon a.dropdown-toggle i {
     font-size: 17px;
-    color: #AC772B;
+    color: #fff;
 }
 /* .table-responsive > .dataTables_wrapper .row:nth-child(2) > .col-sm-12:first-child { margin-top: 3.5rem; } */
 .style-2 .flaticon-close-fill {
@@ -246,7 +247,7 @@ img.img-thumbnail.rounded-circle {
 }
 
 .dataTable > thead > tr > th{
-    color: #ECC05E !important;
+    color: #000 !important;
 }
 
 table.dataTable thead .sorting:before, table.dataTable thead .sorting:after{

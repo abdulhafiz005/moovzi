@@ -166,3 +166,11 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/RoleSeeder.php on line 10
+[26-Mar-2025 15:07:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/moovzy1/database/seeders/CountrySeeder.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/CountrySeeder.php on line 10
+[26-Mar-2025 19:04:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/moovzy1/database/seeders/UserSeeder.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/UserSeeder.php on line 10

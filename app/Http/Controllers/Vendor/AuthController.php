@@ -36,6 +36,7 @@ class AuthController extends Controller
                 if($request->timezone){
                     $request->session()->put('user_timezone',$request->timezone);
                 }
+                return redirect()->intended('/vendor');
                 return response()->json(['success' => true, 'message' => "Logged in successfully."]);
             } else {
                 return response()->json(['success' => false, 'message' => "Invalid Credentials!"]);

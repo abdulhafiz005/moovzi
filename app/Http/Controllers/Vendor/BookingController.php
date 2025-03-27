@@ -534,7 +534,7 @@ class BookingController extends Controller
         
         $user = Auth::user();
         if ($user && $user->company) {
-                $sqlBuilder->where('bookings.company_id', $user->company->id);
+                $sqlBuilder->where('bookings.company_id', $user->id);
         }
     
         return DataTables::of($sqlBuilder)
@@ -771,7 +771,7 @@ class BookingController extends Controller
             'booking_qoutes.created_at as created_at',
             'booking_qoutes.is_admin_approved as is_admin_approved',
         ])->where('booking_qoutes.booking_id',$id)
-        ->where('companies.id',Auth::user()->company->id)
+        ->where('companies.id',Auth::user()->id)
         ->orderBy('booking_qoutes.id','DESC');
 
         return DataTables::of($sqlBuilder)
@@ -1216,6 +1216,9 @@ class BookingController extends Controller
 
 
         ->addColumn('action', function ($data) {
+            $user = Auth::user();
+            $booking_qoute = BookingQoute::where('booking_id',$data['id'])->where('company_id', $user->id)->first();
+               
             $html = '<div class="dropdown custom-dropdown">
                 <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink7"
                     data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
@@ -1226,12 +1229,19 @@ class BookingController extends Controller
                 $html .= '<a class="dropdown-item"
                         href="' . route('vendor.bookings.view', ['id' => encrypt($data['id'])]) . '"><i
                             class="bx bx-show"></i> View</a>';
+                if(empty($booking_qoute)){            
                 $html .= '<a class="dropdown-item"
                             href="' . route('vendor.booking.sendquote', ['id' => encrypt($data['id']), 'type'=>'Companies']) . '"><i
                         class="bx bxs-dollar"></i> Send Quote</a>';
                 $html .= '<a class="dropdown-item"
                             href="' . route('vendor.booking.qoutes', ['id' => encrypt($data['id']), 'type'=>'Companies']) . '"><i
                         class="bx bxs-truck"></i> Company Quotes</a>';
+                }
+                else{
+                      $html .= '<a class="dropdown-item"
+                            href="#"><i
+                        class="bx bxs-dollar"></i>Quote Amount ('.$booking_qoute->price.')</a>';
+                }
             $html .= '</div>
             </div>';
             return $html;
@@ -1499,7 +1509,7 @@ class BookingController extends Controller
                 $user = User::find(Auth::user()->id);
                 $booking_qoute = new BookingQoute();
                 $booking_qoute->booking_id = $booking->id;
-                $booking_qoute->company_id = $user->company->id;
+                $booking_qoute->company_id = $user->id;
                 $booking_qoute->price = $request->get('quote_amount');
                 $booking_qoute->hours = 0;
                 $booking_qoute->status = 'pending';

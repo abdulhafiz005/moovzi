@@ -49,7 +49,7 @@
                         </div>
                         <div class="col-md-6 mb-2">
                             <div class="form-group">
-                                <button type="submit" class="btn btn-primary">Submit</button>
+                                <button type="submit" class="main-btn primary-btn btn-hover">Submit</button>
                             </div>
                         </div>
                     </div>

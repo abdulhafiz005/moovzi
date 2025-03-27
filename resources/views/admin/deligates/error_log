@@ -10,3 +10,5 @@
 [05-Mar-2025 05:54:22 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/deligates/create.blade.php on line 27
 [09-Mar-2025 06:17:28 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/deligates/create.blade.php on line 26
 [09-Mar-2025 06:17:28 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/deligates/create.blade.php on line 27
+[26-Mar-2025 11:17:59 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/deligates/create.blade.php on line 26
+[26-Mar-2025 11:17:59 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/deligates/create.blade.php on line 27
