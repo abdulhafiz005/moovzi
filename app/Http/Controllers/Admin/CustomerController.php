@@ -736,135 +736,61 @@ class CustomerController extends Controller
             ])->where('admin_response', 'approved')->where('bookings.status', 'delivered')->where('bookings.sender_id', $id)->orderBy('bookings.id', 'DESC'); //
         }
 
-        $dt = new Datatables(new LaravelAdapter);
+        return DataTables::of($sqlBuilder)
+        ->editColumn('created_at', function ($data) {
+        return (new Carbon($data['created_at']))->format('d/m/y H:i A');
+    })
+    ->filterColumn('category_name',  function ($query, $keyword) {
+        // Apply search to the cust_name column in the database
+        $query->orWhere('categories.name', 'ilike', "%{$keyword}%");
+    })
+    ->filterColumn('customer_name', function ($query, $keyword) {
+        // Apply search to the cust_name column in the database
+        $query->orWhere('customers.name', 'ilike', "%{$keyword}%");
+    })
+    ->filterColumn('booking_status', function ($query, $keyword) {
+        // Apply search to the cust_name column in the database
+        $query->orWhere('bookings.status', 'ilike', "%{$keyword}%");
+    })
+    ->editColumn('category_name', function ($data) {
+        $html = '';
+        $html .= '<b>' . $data['category_name'] . '</b>';
+        $html .= '<br><small> Total Companies (' . $data['total_companies'] . ') </small>';
+        return $html;
+    })
+    ->addColumn('action', function ($data) {
+        $html = '<div class="dropdown custom-dropdown">
+            <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink7"
+                data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+                <i class="flaticon-dot-three"></i>
+            </a>
 
-        $dt->query($sqlBuilder);
+            <div class="dropdown-menu" aria-labelledby="dropdownMenuLink7">';
+        if (get_user_permission('bookings', 'v')) {
+            $html .= '<a class="dropdown-item"
+                    href="' . route('bookings.view', ['id' => encrypt($data['id'])]) . '"><i
+                        class="bx bx-show"></i> View</a>';
+        }
 
-        $dt->edit('booking_number', function ($data) {
-            $html = '';
-            $html .= $data['booking_number'];
-            return $html;
-        });
+        if ($data['admin_response'] == 'pending' && $data['total_companies'] > 0) {
 
-        $dt->edit('created_at', function ($data) {
-            return (new Carbon($data['created_at']))->format('d/m/y H:i A');
-        });
-
-        $dt->edit('qouted_amount', function ($data) {
-            $html = '';
-            $html .= $data['company_name'] ?? 'Not Approved Yet';
-            $html .= '<br />';
-            $html .= '(' . (number_format($data['qouted_amount'], 3) ?? number_format(0)) . ')';
-            return $html;
-        });
-
-        $dt->edit('is_paid', function ($data) {
-            $status = '';
-            $status_color = '';
-            if ($data['is_paid'] == 'no') {
-                $status = 'UNPAID';
-                $status_color = 'danger';
-            } else if ($data['is_paid'] == 'yes') {
-                $status = 'PAID';
-                $status_color = 'info';
-            }
-
-            $statuses = ['unpaid', 'paid'];
-
-            $html = '';
-
-            $html = '<span class="badge badge-' . $status_color . '">' . $status . '</span>';
-
-            return $html;
-        });
-
-        $dt->edit('booking_status', function ($data) {
-            $status = '';
-            $status_color = '';
-            if ($data['booking_status'] == 'customer_requested') {
-                $status = 'Customer Requested';
-                $status_color = 'secondary';
-            } else if ($data['booking_status'] == 'company_qouted') {
-                $status = 'Company Qouted';
-                $status_color = 'warning';
-            } else if ($data['booking_status'] == 'customer_accepted') {
-                $status = 'Customer Qoute Accepted';
-                $status_color = 'success';
-            } else if ($data['booking_status'] == 'journey_started') {
-                $status = 'JOURNEY STARTED';
-                $status_color = 'info';
-            } else if ($data['booking_status'] == 'item_collected') {
-                $status = 'ITEM COLLECTED';
-                $status_color = 'info';
-            } else if ($data['booking_status'] == 'on_the_way') {
-                $status = 'On THE WAY';
-                $status_color = 'info';
-            } else if ($data['booking_status'] == 'delivered') {
-                $status = 'DELIVERED';
-                $status_color = 'primary';
-            }
-            $statuses = ['customer_requested', 'company_qouted', 'customer_accepted', 'item_collected', 'on_the_way', 'delivered'];
-
-            $html = '';
             if (get_user_permission('bookings', 'u')) {
-
-                $html = '<span class="badge badge-' . $status_color . '">' . $status . '</span>';
-
-                // $html .= '<div class="dropdown" >';
-                // $html .=            '<button class="btn btn-'.$status_color.' dropdown-toggle" type="button" data-toggle="dropdown">
-                //                 '. $status.'
-                //             <span class="caret"></span></button>';
-
-                // $html .=   '<ul class="dropdown-menu">';
-                // foreach($statuses as $st){
-                //     if(strtoupper(str_replace('_',' ',$st)) == $status){
-                //         continue;
-                //     }
-
-                //     $route = route('booking_status',['id' => $data['id'],'status' => $st]);
-                //     $html .= '<li><a class="dropdown-item" href="'.$route.'">'.strtoupper(str_replace('_',' ',$st)) .'</a></li>';
-                // }
-
-                // $html .=    '</ul>';
-                // $html .=    '</div>';
-            } else {
-                $html = '<span class="badge badge-' . $status_color . '">' . $status . '</span>';
-            }
-            return $html;
-        });
-
-
-        $dt->add('action', function ($data) {
-            $html = '<div class="dropdown custom-dropdown">
-                <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink7"
-                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
-                    <i class="flaticon-dot-three"></i>
-                </a>
-
-                <div class="dropdown-menu" aria-labelledby="dropdownMenuLink7">';
-            if (get_user_permission('bookings', 'v')) {
                 $html .= '<a class="dropdown-item"
-                        href="' . route('bookings.view', ['id' => encrypt($data['id'])]) . '"><i
-                            class="bx bx-show"></i> View</a>';
+                    href="' . route('booking.approve', ['id' => encrypt($data['id'])]) . '"><i
+                class="fa fa-check"></i> Approve</a>';
             }
+
             if (get_user_permission('bookings', 'u')) {
-                //    $html .= '<a class="dropdown-item"
-                //            href="' . route('bookings.edit', ['id' => encrypt($data['id'])]) . '"><i
-                //                class="flaticon-pencil-1"></i> Edit</a>';
-
                 $html .= '<a class="dropdown-item"
-                   href="' . route('booking.qoutes', ['id' => encrypt($data['id']), 'type'=>'Customers']) . '"><i
-               class="bx bxs-truck"></i> Company Quotes</a>';
-
-                //    $html .= '<a class="dropdown-item add-charges" href = "javascript::void(0)" data-id = "'.$data['id'].'"  
-                //        ><i class="fa-solid fa-sack-dollar"></i></i> Add Charges</a>';
+                    href="' . route('booking.reject', ['id' => encrypt($data['id'])]) . '"><i
+                class="fa fa-times"></i> Reject</a>';
             }
-            $html .= '</div>
-            </div>';
-            return $html;
-        });
-
-        return $dt->generate();
+        }
+        $html .= '</div>
+        </div>';
+        return $html;
+    }) ->rawColumns(['booking_status','is_paid', 'action','qouted_amount','category_name'])
+    ->make(true);
     }
 
     public function pending_bookings($id)
