@@ -367,7 +367,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $booking =Booking::find($request->booking_id);
@@ -416,7 +416,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
 
         $booking = new Booking();
@@ -487,7 +487,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $booking = Booking::find($request->booking_id);
@@ -554,7 +554,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
 
@@ -606,7 +606,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
 
@@ -684,7 +684,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $relocation=BookingHomeRelocation::where('booking_id',$request->booking_id)->first();
@@ -748,7 +748,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
 
         $booking = new Booking();
@@ -820,7 +820,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $booking = Booking::find($request->booking_id);
@@ -892,7 +892,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
 
@@ -971,7 +971,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $relocation=BookingHomeRelocation::where('booking_id',$request->booking_id)->first();
@@ -1035,7 +1035,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $booking =Booking::find($request->booking_id);
@@ -1085,7 +1085,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
 
         $booking = new Booking();
@@ -1155,7 +1155,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $booking = Booking::find($request->booking_id);
@@ -1225,7 +1225,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
 
@@ -1299,7 +1299,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $relocation=BookingOfficeRelocation::where('booking_id',$request->booking_id)->first();
@@ -1357,7 +1357,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $booking =Booking::find($request->booking_id);
@@ -1407,7 +1407,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
 
         $booking = new Booking();
@@ -1477,7 +1477,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $booking = Booking::find($request->booking_id);
@@ -1549,7 +1549,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
 
@@ -1612,7 +1612,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $booking =Booking::find($request->booking_id);
@@ -1662,7 +1662,7 @@ class BookingController extends Controller
                  'message' => 'User Session Expired',
                  'oData' => [],
                  'errors' => (object) [],
-             ]);
+             ],401);
          }
  
          $booking = new Booking();
@@ -1737,7 +1737,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $booking = Booking::find($request->booking_id);
@@ -1814,7 +1814,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
 
@@ -1877,7 +1877,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $booking =Booking::find($request->booking_id);
@@ -1927,7 +1927,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
 
         $booking = new Booking();
@@ -1996,7 +1996,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $booking = Booking::find($request->booking_id);
@@ -2065,7 +2065,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
 
@@ -2142,7 +2142,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $relocation=BookingVehicleRecovery::where('booking_id',$request->booking_id)->first();
@@ -2204,7 +2204,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         
         $booking =Booking::find($request->booking_id);
@@ -2254,7 +2254,7 @@ class BookingController extends Controller
                  'message' => 'User Session Expired',
                  'oData' => [],
                  'errors' => (object) [],
-             ]);
+             ],401);
          }
  
          $booking = new Booking();
@@ -2323,7 +2323,7 @@ class BookingController extends Controller
                  'message' => 'User Session Expired',
                  'oData' => [],
                  'errors' => (object) [],
-             ]);
+             ],401);
          }
          
          $booking = Booking::find($request->booking_id);
@@ -2392,7 +2392,7 @@ class BookingController extends Controller
                  'message' => 'User Session Expired',
                  'oData' => [],
                  'errors' => (object) [],
-             ]);
+             ],401);
          }
          
  
@@ -2471,7 +2471,7 @@ class BookingController extends Controller
                  'message' => 'User Session Expired',
                  'oData' => [],
                  'errors' => (object) [],
-             ]);
+             ],401);
          }
          
          $relocation=BookingItemDelivery::where('booking_id',$request->booking_id)->first();
@@ -2535,7 +2535,7 @@ class BookingController extends Controller
                  'message' => 'User Session Expired',
                  'oData' => [],
                  'errors' => (object) [],
-             ]);
+             ],401);
          }
          
          $booking =Booking::find($request->booking_id);
@@ -2691,15 +2691,18 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
 
         $booking =Booking::withCount('booking_qoutes')->with('category')->find($request->booking_id);
         
         $pictures = BookingPicture::where('booking_id',$request->booking_id)->get();
+        $booking_qoute=BookingQoute::where('booking_id',$booking->id)
+        ->where('company_id',$booking->company_id)->first();
         $o_data['booking'] = convert_all_elements_to_string($booking);
         $o_data['booking']['other_details'] = (object) []; 
         $o_data['booking']['category']=$booking->category;
+        $o_data['booking']['booking_qoute']=$booking_qoute?$booking_qoute:(object) [];
             if ($booking->category_id == Category::DomesticHomeRelocation) {
                 $o_data['booking']['other_details'] = $booking->booking_home_relocation;
             }
@@ -2759,7 +2762,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
 
         $booking = Booking::where('status', 'customer_accepted')->with('company')
@@ -2843,7 +2846,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
         $all_bookings=[];
 
@@ -2923,7 +2926,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
 
 
@@ -2970,7 +2973,7 @@ class BookingController extends Controller
                 'message' => 'User Session Expired',
                 'oData' => [],
                 'errors' => (object) [],
-            ]);
+            ],401);
         }
 
 
@@ -3018,7 +3021,7 @@ class BookingController extends Controller
                  'message' => 'User Session Expired',
                  'oData' => [],
                  'errors' => (object) [],
-             ]);
+             ],401);
          }
 
          $offer = BookingQoute::find($request->offer_id);
@@ -3068,7 +3071,7 @@ class BookingController extends Controller
                  'message' => 'User Session Expired',
                  'oData' => [],
                  'errors' => (object) [],
-             ]);
+             ],401);
          }
 
          $offer = BookingQoute::find($request->offer_id);
