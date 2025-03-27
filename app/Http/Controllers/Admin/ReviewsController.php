@@ -7,6 +7,7 @@ use Illuminate\Http\Request;
 use App\Models\Company;
 use App\Models\User;
 use App\Models\booking_reviews;
+use App\Models\UserRating;
 use Validator;
 use Illuminate\Support\Facades\Auth;
 use Yajra\DataTables\Facades\DataTables;
@@ -140,16 +141,15 @@ class ReviewsController extends Controller
 
         // $sqlBuilder =  DB::table('variations')
 
-        $sqlBuilder  = booking_reviews::join('bookings','bookings.id','=','booking_reviews.booking_id')
-            ->join('users as customers','booking_reviews.customer_id','=','customers.id')
-            ->leftJoin('users','booking_reviews.updated_by','=','users.id')->select([
+        $sqlBuilder  = UserRating::join('bookings','bookings.id','=','user_ratings.booking_id')
+            ->join('users as customers','user_ratings.vendor_id','=','customers.id')
+            ->leftJoin('users','user_ratings.user_id','=','users.id')->select([
             DB::raw('booking_number::text as booking_id'),
             DB::raw('customers.name::text as customer_name'),
-            DB::raw('booking_reviews.comment::text as comment'),
-            DB::raw('booking_reviews.rate::text as rate'),
-            DB::raw('booking_reviews.status::text as status'),
-            DB::raw('booking_reviews.created_at::text as created_at'),
-            DB::raw('booking_reviews.id::text as id'),
+            DB::raw('user_ratings.review::text as comment'),
+            DB::raw('user_ratings.rating::text as rate'),
+            DB::raw('user_ratings.created_at::text as created_at'),
+            DB::raw('user_ratings.id::text as id'),
             DB::raw('users.name::text as updated_by'),
 
         ]);
@@ -200,18 +200,7 @@ class ReviewsController extends Controller
                 </a>
 
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuLink7">';
-                    if(get_user_permission('reviews','u')){
-                    $html.='<a class="dropdown-item"
-                        href="'.route('reviews.edit',['id'=>encrypt($data['id'])]).'"><i
-                            class="flaticon-pencil-1"></i> Edit</a>';
-                    }
-                    
-                    if(get_user_permission('reviews','d')){
-                        $html.='<a class="dropdown-item" data-role="unlink"
-                            data-message="Do you want to remove this review?"
-                            href="'.route('reviews.delete',['id'=>encrypt($data['id'])]).'"><i
-                                class="flaticon-delete-1"></i> Delete</a>';
-                        }                             
+                                                
                     
 
             $html.='</div>

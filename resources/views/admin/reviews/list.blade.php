@@ -27,13 +27,13 @@
               <tr>
                 <th class="pt-0" data-colname="id">#</th>
                 <th class="pt-0" data-colname="booking_id">Request Number</th>
-                <th class="pt-0" data-colname="customer_name">Customer</th>
+                <th class="pt-0" data-colname="customer_name">Company Name</th>
                 <th class="pt-0" data-colname="comment">Comment</th>
                 <th class="pt-0" data-colname="rate">Rate</th>
-                <th class="pt-0" data-colname="status">Status</th>
-                <!-- <th class="pt-0" data-colname="updated_by">Updated By</th> -->
+                {{-- <th class="pt-0" data-colname="status">Status</th> --}}
+                 <th class="pt-0" data-colname="updated_by">Customer Name</th>
                 <th class="pt-0" data-colname="created_at">Created on</th>
-                <th class="pt-0" data-colname="action">Action</th>
+               
               </tr>
             </thead>
             <tbody>
