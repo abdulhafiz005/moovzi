@@ -43,9 +43,9 @@
       <a href="{{route('customers.create.data')}}" class="main-btn primary-btn p-3 m-1 btn-hover btn-sm float-right"><i class='bx bx-plus'></i> Import CSV</a>
       @endif
       --}}
-      @if(get_user_permission('customers','v'))
+      {{-- @if(get_user_permission('customers','v'))
       <a href="{{route('customer.detail.view')}}" class="main-btn primary-btn p-3 m-1 btn-hover btn-sm float-right"><i class='bx bx-plus'></i> Create</a>
-      @endif
+      @endif --}}
 
 
 
