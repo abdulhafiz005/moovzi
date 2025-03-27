@@ -86,19 +86,7 @@
                                 <div class = "row">
                                     <div class = "col-md-12">
                                             <hr />
-                                    </div>
-                                    
-
-
-                                   
-
-                                      
-                        
-
-
-
-
-                            
+                                    </div>    
                             <div class="col-12 mt-3">
                                 <button type="submit" class="main-btn primary-btn btn-hover" disabled>
                                     Submit
