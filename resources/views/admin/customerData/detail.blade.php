@@ -102,8 +102,17 @@
                                 <div class="mb-3">
                                 <input type="hidden" name="id" value="{{$id}}">
 
-                                    <label class="form-label" for="bs-validation-name">Customer Name </label>
-                                    <div class="form-control-plaintext">{{$name}}</div>
+                                    <label class="form-label" for="bs-validation-name">First Name </label>
+                                    <div class="form-control-plaintext">{{$first_name}}</div>
+                                </div>
+                            </div>
+                            <div class="col-xs-12 col-sm-6">
+
+                                <div class="mb-3">
+                                
+
+                                    <label class="form-label" for="bs-validation-name">Last Name </label>
+                                    <div class="form-control-plaintext">{{$first_name}}</div>
                                 </div>
                             </div>
                             <div class="col-xs-12 col-sm-6">
@@ -133,36 +142,13 @@
                                             <hr />
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label">Country</label>
-                                        <div class="form-control-plaintext">{{$user->country}}</div>    
+                                        <label class="form-label">Role</label>
+                                        <div class="form-control-plaintext">{{$user->role_id==3?'Business':'Individual'}}</div>    
                                     </div>
 
-                                    <div class="col-md-6">
-                                        <label class="form-label">City</label>
-                                        <div class="form-control-plaintext">{{$user->city ?? ''}}</div>
-                                    </div>
+                                   
 
-                                    <div class="col-md-6">
-                                        <label class="form-label">Zip Code</label>
-                                        <div class="form-control-plaintext">{{ $user->zip_code ?? ''}}</div>
-                                    </div>
-
-                                    <div class="col-md-6">
-                                        <label class="form-label">Address (Optional)</label>
-                                        <div class="form-control-plaintext">{{ $user->address_2 ?? ''}}</div>
-                                    </div>
-
-                                    <div class="col-md-12">
-                                    <div class="form-group" value = "{{$user->address ?? ''}}">
-
-                                        <x-elements.map-location  
-                                        addressFieldName="address"
-                                        :lat="$user->lattitude ?? ''"
-                                        :lng="$user->longitude ?? ''"
-                                        :address="$user->address ?? '' "
-                                        
-                                        />
-                                    </div>
+                        
                                 </div>    
                         
 
