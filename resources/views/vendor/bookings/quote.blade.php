@@ -107,7 +107,10 @@
 
             App.button_loading(true);
 
+            var $button = $('#changeButton');
 
+            // Disable the button
+            $button.prop('disabled', true);
             form_in_progress = 1;
             $.ajax({
                 type: "POST",
@@ -120,6 +123,7 @@
                 timeout: 600000,
                 dataType:'html',
                 success: function (res) {
+                    $button.prop('disabled', false);
                     res = JSON.parse(res);
                     console.log(res['status']);
                     form_in_progress = 0;
@@ -158,6 +162,7 @@
 
                 },
                 error: function (e) {
+                    $button.prop('disabled', false);
                     form_in_progress = 0;
                     App.button_loading(false);
                     console.log(e);
