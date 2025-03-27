@@ -54,7 +54,7 @@ class ReviewsController extends Controller
         // $sqlBuilder =  DB::table('variations')
 
         $sqlBuilder  = booking_reviews::join('bookings','bookings.id','=','booking_reviews.booking_id')
-            ->join('users as customers','booking_reviews.customer_id','=','customers.id')
+            ->join('users as customers','booking_reviews.user_id','=','customers.id')
             ->leftJoin('users','booking_reviews.updated_by','=','users.id')->select([
             DB::raw('booking_number::text as booking_id'),
             DB::raw('customers.name::text as customer_name'),
