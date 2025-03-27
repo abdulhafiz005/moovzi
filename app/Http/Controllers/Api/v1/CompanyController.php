@@ -28,7 +28,7 @@ class CompanyController extends Controller
     
     public function getCompanyDetail(Request $request){
         
-         BookingStatusTracking::truncate();
+        // BookingStatusTracking::truncate();
         // Booking::truncate();
         // BookingPicture::truncate();
         // BookingHomeRelocation::truncate();
