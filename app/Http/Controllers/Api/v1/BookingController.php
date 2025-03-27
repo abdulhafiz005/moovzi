@@ -3161,7 +3161,7 @@ class BookingController extends Controller
             $vendor = User::find($request->vendor_id);
            
             $vendor->ratings = $average_rating;
-            $vendor->total_ratings = 3;//$total_count;
+            $vendor->total_ratings = $total_count;
             $vendor->save();
 
             $oData['booking'] = convert_all_elements_to_string($booking->toArray());
