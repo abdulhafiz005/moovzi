@@ -794,6 +794,9 @@ class BookingController extends Controller
         ->editColumn('comission_amount', function ($data) {
             return $data['comission_amount'] ?? 0.00;
         })
+        ->editColumn('qouted_amount', function ($data) {
+            return number_format($data['qouted_amount'] ?? 0.00, 2, '.', '');
+        })
         ->editColumn('qoute_status', function ($data) {
             $status = '';
             if($data['qoute_status'] == 'pending'){
