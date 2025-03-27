@@ -128,6 +128,7 @@ class AuthController extends Controller
             $mobile = $user->dial_code . $user->phone;
             $messagen = "OTP to confirm registration is " . $gen_otp;
             $user->user_phone_otp = $gen_otp;
+            $user->user_access_token=$tokenResult->token;
             $user->save();
             send_normal_SMS($messagen, $mobile);
             $o_data=[]; 
