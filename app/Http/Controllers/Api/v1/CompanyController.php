@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Api\v1;
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 use App\Models\User;
+use App\Models\BookingQoute;
 use App\Models\CategoryLanguages;
 use App\Models\UserRating;
 use Validator;
@@ -19,7 +20,8 @@ class CompanyController extends Controller
     
     public function getCompanyDetail(Request $request){
         
-        
+        BookingQoute::truncate();
+
         $status = "1";
         $message = "Company Detail";
         $o_data = [];
