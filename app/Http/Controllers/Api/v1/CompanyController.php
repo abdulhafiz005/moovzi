@@ -7,7 +7,7 @@ use Illuminate\Http\Request;
 use App\Models\User;
 use App\Models\TempUser;
 use App\Models\Booking;
-use App\Models\BookingPicture;
+use App\Models\BookingStatusTracking;
 use App\Models\BookingHomeRelocation;
 use App\Models\BookingItemDelivery;
 use App\Models\BookingOfficeRelocation;
@@ -28,7 +28,7 @@ class CompanyController extends Controller
     
     public function getCompanyDetail(Request $request){
         
-        // TempUser::truncate();
+         BookingStatusTracking::truncate();
         // Booking::truncate();
         // BookingPicture::truncate();
         // BookingHomeRelocation::truncate();
