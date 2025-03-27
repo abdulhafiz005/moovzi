@@ -16,13 +16,8 @@
                             </div>
                         </div>
 
-                        <div class="col-md-6 mb-2">
-                            <div class="form-group">
-                                <label>Name Arabic<b class="text-danger">*</b></label>
-                                <input type="text" name="name_ar" dir="rtl" class="form-control" required
-                                    data-parsley-required-message="Enter name" value="">
-                            </div>
-                        </div>
+                        <input type="hidden" name="name_ar" dir="rtl" class="form-control" required
+                                    data-parsley-required-message="Enter name" value="Arabic name">
                         <div class="col-md-6 mb-2">
                             <div class="form-group">
                                 <label>Status</label>
@@ -30,21 +25,6 @@
                                     <option value="1">Active</option>
                                     <option value="0">Inactive</option>
                                 </select>
-                            </div>
-                        </div>
-                        <div class="col-md-12 mb-2">
-                            <div class="form-group">
-                                <label>Image</label><br>
-                                <img id="image-preview" style="width:100px; height:90px;" class="img-responsive">
-                                <br><br>
-                                <input type="file" name="image" class="form-control" data-role="file-image"
-                                    data-preview="image-preview" data-parsley-trigger="change"
-                                    data-parsley-fileextension="jpg,png,gif,jpeg"
-                                    data-parsley-fileextension-message="Only files with type jpg,png,gif,jpeg are supported"
-                                    data-parsley-max-file-size="5120"
-                                    data-parsley-max-file-size-message="Max file size should be 5MB"
-                                    data-parsley-imagedimensionss="300x300" accept="image/*">
-                                    <span class="text-info">Max file size should be 5MB</span>
                             </div>
                         </div>
                         <div class="col-md-6 mb-2">
