@@ -90,7 +90,7 @@ class BookingController extends Controller
         if(!method_exists($this, $methodName)){
             $message = "Invalid Action Requested";
             $status = "0";
-            return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 422);
+            return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200);
         }
         
 
@@ -1580,7 +1580,7 @@ class BookingController extends Controller
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
     }
 
-    public function createStorageBookingStep4(Request $request)
+    public function createStorageBookingStep5(Request $request)
      {
         $status = "1";
         $message = "Booking Created";
