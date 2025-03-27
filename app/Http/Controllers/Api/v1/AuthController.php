@@ -123,6 +123,7 @@ class AuthController extends Controller
                 // if (!$user->email_verified) {
                 //     return response()->json(['status' => "0", 'error' => (object) array(), 'message' => trans('validation.email_not_verified'), 'user' => $user, 'is_email_verifed' => 0], 200);
                 // }
+                $tokenResult = $user->createToken('Personal Access Token')->accessToken;
                 $gen_otp = get_otp();
             $mobile = $user->dial_code . $user->phone;
             $messagen = "OTP to confirm registration is " . $gen_otp;
