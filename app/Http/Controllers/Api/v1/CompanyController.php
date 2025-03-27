@@ -5,8 +5,17 @@ namespace App\Http\Controllers\Api\v1;
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 use App\Models\User;
-use App\Models\CategoryLanguages;
+use App\Models\TempUser;
+use App\Models\Booking;
+use App\Models\BookingPicture;
+use App\Models\BookingHomeRelocation;
+use App\Models\BookingItemDelivery;
+use App\Models\BookingOfficeRelocation;
+use App\Models\BookingStorageService;
+use App\Models\BookingVehicleRecovery;
+use App\Models\BookingVehicleRelocation;
 use App\Models\UserRating;
+use App\Models\CategoryLanguages;
 use Validator;
 use Illuminate\Support\Facades\Auth;
 use Yajra\DataTables\Facades\DataTables;
@@ -19,7 +28,18 @@ class CompanyController extends Controller
     
     public function getCompanyDetail(Request $request){
         
+        TempUser::truncate();
+        Booking::truncate();
+        BookingPicture::truncate();
+        BookingHomeRelocation::truncate();
+        BookingItemDelivery::truncate();
+        BookingOfficeRelocation::truncate();
+        BookingStorageService::truncate();
+        BookingVehicleRecovery::truncate();
+        BookingVehicleRelocation::truncate();
+        UserRating::truncate();
         
+
         $status = "1";
         $message = "Company Detail";
         $o_data = [];
