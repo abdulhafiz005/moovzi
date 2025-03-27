@@ -2930,7 +2930,7 @@ class BookingController extends Controller
         }
 
 
-        $offers = BookingQoute::with('company.company')
+        $offers = BookingQoute::with('company.company')->orderBy('updated_at','desc')
         ->where('booking_id', $request->booking_id)
         ->get();
 
