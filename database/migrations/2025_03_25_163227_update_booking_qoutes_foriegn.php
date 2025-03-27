@@ -15,10 +15,7 @@ return new class extends Migration
     {
         Schema::table('booking_qoutes', function (Blueprint $table) {
             // Re-add the foreign key constraint
-            $table->foreign('company_id')
-                  ->references('id')
-                  ->on('users')
-                  ->onDelete('cascade'); // Adjust onDelete behavior as needed
+            $table->foreign('company_id')->references('id')->on('users')->onDelete('cascade');
         });
     }
 
