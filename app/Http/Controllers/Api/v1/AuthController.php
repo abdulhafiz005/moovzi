@@ -302,7 +302,7 @@ class AuthController extends Controller
                 'first_name' => $user->first_name,
                 'last_name' => $user->last_name,
                 'email' => $user->email,
-                'is_social' => $user->is_social,
+                'is_social' => '1',
                 'image' => $img,
                 'dial_code' => $user->dial_code ? $user->dial_code : '',
                 'phone' => isset($user->phone) ? $user->phone : '',
@@ -460,7 +460,7 @@ class AuthController extends Controller
             'user_device_type' => $request->device_type,
             'user_device_token' => $request->fcm_token,
             'device_cart_id' => $request->device_cart_id,
-            'password' => bcrypt($request->password),
+            'password' =>($request->is_social==1)?'password': bcrypt($request->password),
             'user_phone_otp' => (string)$otps,
             'user_email_otp' => (string)$otps,
             'role' => $request->role_id, // 2 for customer and 3 business
@@ -709,7 +709,7 @@ class AuthController extends Controller
             $user = User::where('email', $TempUser->email)->where('phone', $TempUser->phone)->first();
             $user = $user ? $user : new User();
             
-                $is_social=$TempUser->password?0:1;
+                $is_social=$TempUser->password=='password'?1:0;
             
                 $user->first_name= $TempUser->first_name;
                  $user->last_name= $TempUser->last_name;
