@@ -1519,6 +1519,57 @@ class BookingController extends Controller
             $booking->admin_response = 'rejected';
             $booking->save();
             if($booking){
+
+                $user_id=$booking->sender_id;
+
+                $order_no='Booking Rejected';
+                $title = $order_no;
+                $status = '1';
+                
+                $description = "Your booking has been rejected";
+                $notification_id = time();
+                $ntype = 'booking_rejected';
+                $order_id=$booking->id;
+                $user=User::find($user_id);
+               
+                if (!empty($user->firebase_user_key)) {
+
+                    $notification_data["Notifications/" . $user->firebase_user_key . "/" . $notification_id] = [
+                        "title" => $title,
+                        "description" => $description,
+                        "notificationType" => $ntype,
+                        "createdAt" => gmdate("d-m-Y H:i:s", $notification_id),
+                        "orderId" => (string)$order_id,
+                        "status" => (string)$status,
+                        "url" => "",
+                        "imageURL" => '',
+                        "read" => "0",
+                        "seen" => "0",
+                    ];
+                    $this->database->getReference()->update($notification_data);
+                }
+    
+                    
+                    if (!empty($user->user_device_token)) {
+               
+                $res = send_single_notification(
+                    $user->user_device_token,
+                    [
+                        "title" => $title,
+                        "body" => $description,
+                        "icon" => 'myicon',
+                        "sound" => 'default',
+                        "click_action" => "EcomNotification"
+                    ],
+                    [
+                        "type" => $ntype,
+                        "notificationID" => $notification_id,
+                        "orderId" => (string)$order_id,
+                        "status" => (string) $status,
+                        "imageURL" => "",
+                    ]
+                );
+                    }
                 session()->flash('success','Customer Request Rejected Successfully');
             }
             else{
