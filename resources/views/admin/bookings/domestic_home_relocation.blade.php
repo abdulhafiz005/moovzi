@@ -124,11 +124,11 @@
         
             $p_status = '';
             $p_status_color = '';
-            if($booking->is_paid == 'no'){
+            if($data['booking_status'] != 'customer_accepted'){
                 $p_status = 'UNPAID';
                 $p_status_color = 'danger';
             }
-            else if($booking->is_paid == 'yes'){
+            else if($data['booking_status'] == 'customer_accepted'){
                 $p_status = 'PAID';
                 $p_status_color = 'info';
             }
