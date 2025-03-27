@@ -1269,11 +1269,11 @@ class BookingController extends Controller
             DB::raw('bookings.comission_amount::text as comission_amount'),
             DB::raw('bookings.is_paid::text as is_paid'),
             DB::raw('bookings.created_at::text as created_at'),
-        ])->where('admin_response','approved')->where('bookings.status','delivered');
+        ])->where('admin_response','approved')->where('bookings.status','customer_accepted');
         
         $user = Auth::user();
         if ($user && $user->company) {
-                $sqlBuilder->where('bookings.company_id', $user->company->id);
+                $sqlBuilder->where('bookings.company_id', $user->id);
         }
         $sqlBuilder->orderBy('bookings.id','DESC');
         
