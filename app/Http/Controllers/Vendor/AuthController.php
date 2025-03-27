@@ -31,7 +31,8 @@ class AuthController extends Controller
            
             if (Auth::check() && (Auth::user()->role_id == '4')) {
                 if(Auth::user()->status !== 'active'){
-                    return response()->json(['success' => true, 'message' => "Your account is not active. Please contact admin."]);
+                    return Redirect::back()->withErrors(['message' => 'Your account is not active. Please contact admin.']);
+                 //   return response()->json(['success' => true, 'message' => "Your account is not active. Please contact admin."]);
                    }
                 $request->session()->put('user_id',Auth::user()->id);
                 if($request->timezone){
