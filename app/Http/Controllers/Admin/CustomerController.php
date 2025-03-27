@@ -643,6 +643,8 @@ class CustomerController extends Controller
             $email = $user->email;
             $dial_code = $user->dial_code;
             $password = $user->password;
+            $first_name = $user->first_name;
+            $last_name = $user->last_name;
         }
         $site_modules = config('crud.site_modules');
         $operations   = config('crud.operations');
@@ -668,7 +670,7 @@ class CustomerController extends Controller
             ->where('bookings.admin_response', 'approved')->where('bookings.status', '=', 'delivered')
             ->count();
 
-        return view('admin.customerData.detail', compact('mode', 'status', 'page_heading', 'id', 'user', 'name', 'email', 'phone', 'password', 'dial_code', 'route_back', 'total_new_requests', 'total_rejected_requests', 'total_inprogress_requests', 'total_delivered_requests'));
+        return view('admin.customerData.detail', compact('first_name', 'last_name','mode', 'status', 'page_heading', 'id', 'user', 'name', 'email', 'phone', 'password', 'dial_code', 'route_back', 'total_new_requests', 'total_rejected_requests', 'total_inprogress_requests', 'total_delivered_requests'));
     }
 
     public function exportCsv()
