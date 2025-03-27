@@ -1845,7 +1845,7 @@ class BookingController extends Controller
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
     }
 
-    public function createVehicleBookingStep4(Request $request)
+    public function createVehicleBookingStep5(Request $request)
      {
         $status = "1";
         $message = "Booking Created";
