@@ -87,42 +87,12 @@
                                     <div class = "col-md-12">
                                             <hr />
                                     </div>
-                                    <div class="col-md-6">
-                                        <label class="form-label">Country</label>
-                                        <select class="form-control-plaintext" name = "country" data-jqv-required="true">
-                                            @foreach(get_countries() as $key => $country)
-                                            <option value = "{{$country}}" {{ isset($user->country) && $user->country == $country ?'selected':'' }}>{{$country}}</option>
-                                            @endforeach
-                                        </select>    
-                                    </div>
+                                    
 
-                                    <div class="col-md-6">
-                                        <label class="form-label">City</label>
-                                        <input type = "text" name = "city" class="form-control" placeholder = "" value = "{{ $user->city ?? ''}}">
-                                    </div>
 
-                                    <div class="col-md-6">
-                                        <label class="form-label">Zip Code</label>
-                                        <input type = "number" name = "zip_code" class="form-control" placeholder = "" value = "{{ $user->zip_code ?? ''}}">
-                                    </div>
+                                   
 
-                                    <div class="col-md-6">
-                                        <label class="form-label">Address (Optional)</label>
-                                        <input type = "text" name = "address_2" class="form-control" placeholder = "5th Floor, 304 Apartment" value = "{{ $user->address_2 ?? ''}}">
-                                    </div>
-
-                                    <div class="col-md-12">
-                                    <div class="form-group" value = "{{$user->address ?? ''}}">
-
-                                        <x-elements.map-location  
-                                        addressFieldName="address"
-                                        :lat="$user->lattitude ?? ''"
-                                        :lng="$user->longitude ?? ''"
-                                        :address="$user->address ?? '' "
-                                        
-                                        />
-                                    </div>
-                                </div>    
+                                      
                         
 
 
