@@ -110,9 +110,10 @@ class VehicleModelController extends Controller
     public function edit($id)
     {
         $model = VehicleModel::whereId($id)->first();
+        $page_heading = "Edit Vehicle Models";
         $manufacturer = Manufacturer::get();
         $types = VehicleType::get();
-        return view('admin.vehicle_model.create',compact('model','manufacturer','types'));
+        return view('admin.vehicle_model.create',compact('page_heading','model','manufacturer','types'));
     }
 
     /**
