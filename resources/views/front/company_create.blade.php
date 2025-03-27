@@ -506,6 +506,9 @@
                         }
                     } else {
                         App.alert(res['message']||'Record saved successfully', 'Success!','success');
+                        setTimeout(function() {
+                        location.reload();
+                    }, 3000);
                        
 
                     }
