@@ -54,7 +54,7 @@ class ReviewsController extends Controller
         // $sqlBuilder =  DB::table('variations')
 
         $sqlBuilder  = booking_reviews::join('bookings','bookings.id','=','booking_reviews.booking_id')
-        ->join('users as customers', 'booking_reviews.user_id', '=', DB::raw('customers.id::character varying'))
+            ->join('users as customers','booking_reviews.customer_id','=','customers.id')
             ->leftJoin('users','booking_reviews.updated_by','=','users.id')->select([
             DB::raw('booking_number::text as booking_id'),
             DB::raw('customers.name::text as customer_name'),
@@ -142,8 +142,8 @@ class ReviewsController extends Controller
         // $sqlBuilder =  DB::table('variations')
 
         $sqlBuilder  = UserRating::join('bookings','bookings.id','=','user_ratings.booking_id')
-            ->join('users as customers','user_ratings.vendor_id','=','customers.id')
-            ->leftJoin('users','user_ratings.user_id','=','users.id')->select([
+        ->join('users as customers', DB::raw('user_ratings.vendor_id::bigint'), '=', 'customers.id')
+            ->leftJoin('users',DB::raw('user_ratings.user_id::bigint'),'=','users.id')->select([
             DB::raw('booking_number::text as booking_id'),
             DB::raw('customers.name::text as customer_name'),
             DB::raw('user_ratings.review::text as comment'),
