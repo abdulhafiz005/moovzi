@@ -21,7 +21,7 @@
                                                                 <td style="width: 75%;" align="center">
                                                                     <img src="logo.png" alt="" style="max-width: 190px; margin-bottom: 0px;" />
 
-                                                                    <h1 style="color: #fff; font-size: 25px; line-height: 26px; margin: 30px 0 0 0;">Auction created Successfully</h1>
+                                                                    <h1 style="color: #fff; font-size: 25px; line-height: 26px; margin: 30px 0 0 0;">Vendor Registration Completed Successfully!!</h1>
                                                                 </td>
                                                             </tr>
                                                         </tbody>
