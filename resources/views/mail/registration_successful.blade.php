@@ -51,7 +51,7 @@
                                                                                 >
                                                                                     <h4 style="font-weight: 600; font-size: 18px; color: #000;">Dear {{$user->first_name.' '}},</h4>
                                                                                     <p style="margin: 0 0 16px; font-size: 14px; line-height: 26px; color: #000; text-align: left;">
-                                                                                        Congratulation! Your <span style="color: #2e3280; font-weight: 600">( Moovzy partner account)</span>  is successfully created. <br>
+                                                                                        Congratulation! Your Moovzy partner account is successfully created. <br>
                                                                                         You can now login to the partner panel using your registered email address and password. <br>For any assistance contact Moovzy helpline 04252622 / 052323424 or send email at <span style="color: #2e3280; font-weight: 600">partners@moovzy.com</span>.
                                                                                     </p>
                                                                                 </div>
