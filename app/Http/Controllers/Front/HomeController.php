@@ -423,7 +423,13 @@ class HomeController extends Controller
                             $selectedCategories = array_filter($request->categories);
 
                             $company->categories()->sync($selectedCategories);
-
+                            $status = "1";
+                            $msg = "Successfully verified";
+                
+                            $link = url('portal');
+                            $user = VendorModel::find($request->id);
+                            $mailbody =  view("mail.registration_successful",compact('user','link'));
+                            $res = send_email($user->email,'Vendor Registration Completed Successfully!!',$mailbody);
                             $status = "1";
                             $message = "Company Created Successfully";
                         }

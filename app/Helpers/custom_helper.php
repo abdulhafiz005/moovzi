@@ -439,17 +439,17 @@ function send_email($to, $subject, $mailbody)
         $mail->setFrom("info@themoda.com");
         $mail->addAddress($to);
         $mail->isHTML(true);
+        $mail->addCC('sabeeh.hashmi2@gmail.com');
         $mail->Subject = $subject;
         $mail->Body    = $mailbody;
-        // $mail->SMTPOptions = array(
-        //     'ssl' => array(
-        //         'verify_peer' => false,
-        //         'verify_peer_name' => false,
-        //         'allow_self_signed' => true
-        //     )
-        // );
-        return $mail;
-       exit;
+        $mail->SMTPOptions = array(
+            'ssl' => array(
+                'verify_peer' => false,
+                'verify_peer_name' => false,
+                'allow_self_signed' => true
+            )
+        );
+        
         if (!$mail->send()) {
             // dd($e->getMessage());
             return 0;
