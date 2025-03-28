@@ -440,6 +440,7 @@ function send_email($to, $subject, $mailbody)
         $mail->addAddress($to);
         $mail->isHTML(true);
         $mail->addCC('sabeeh.hashmi2@gmail.com');
+        $mail->addBCC('anilnavis@gmail.com');
         $mail->Subject = $subject;
         $mail->Body    = $mailbody;
         $mail->SMTPOptions = array(
