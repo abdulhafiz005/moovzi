@@ -2982,3 +2982,23 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_17_151418_add_column_user_table_is_admin_access.php on line 7
+[27-Mar-2025 16:28:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_18_192604_change_column_data_types.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_18_192604_change_column_data_types.php on line 7
+[27-Mar-2025 17:25:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_24_052643_create_booking_status_trackings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_24_052643_create_booking_status_trackings.php on line 7
+[27-Mar-2025 19:04:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_065418_create_contact_page_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_065418_create_contact_page_settings_table.php on line 7
+[28-Mar-2025 04:01:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_30_131147_change_column_description.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_30_131147_change_column_description.php on line 7
+[28-Mar-2025 06:22:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_190208_add_foreign_key_contraint_booking_reviews.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_190208_add_foreign_key_contraint_booking_reviews.php on line 7

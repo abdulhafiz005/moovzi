@@ -1750,3 +1750,11 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Event.php on line 8
+[27-Mar-2025 18:49:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Category.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Category.php on line 10
+[27-Mar-2025 22:33:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRating.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRating.php on line 8
