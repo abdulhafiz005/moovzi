@@ -417,7 +417,7 @@
                             </tr>
                             <tr>
                                 @php
-                                $share=($booking->company->admin_share)?$booking->company->admin_share:5;
+                                $share=isset($booking->company->admin_share)?$booking->company->admin_share:5;
                                 @endphp
                                 
                                 <th>Commission ({{$share}}%): </th>
