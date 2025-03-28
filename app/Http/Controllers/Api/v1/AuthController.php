@@ -777,6 +777,10 @@ class AuthController extends Controller
             $tokenResult = $user->createToken('Personal Access Token')->accessToken;
             return $this->loginSuccess($tokenResult, $user);
 
+            $link = url('portal');
+            $mailbody =  view("mail.user_registration_successful",compact('user','link'));
+            $res = send_email($user->email,'Vendor Registration Completed Successfully!!',$mailbody);
+
             return response()->json([
                 'status' => "1",
                 'message' => trans('validation.phone_verified_successfully'),
