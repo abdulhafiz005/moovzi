@@ -3034,6 +3034,17 @@ class BookingController extends Controller
          $booking->status='customer_accepted';
          $booking->save();
 
+        $link = url('portal');
+        $mailbody =  view("mail.quote_accepted",compact('user','link'));
+        $res = send_email($user->email,'Quote accepted successfully!!',$mailbody);
+         
+        $company=User::find($booking->company_id);
+        $link = url('portal');
+        $mailbody =  view("mail.company_quote_accepted",compact('booking','company','user','link'));
+        $res = send_email($user->email,'Quote awarded successfully!!',$mailbody);
+
+        
+
          return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200); 
  
 

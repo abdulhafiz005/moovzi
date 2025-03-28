@@ -19,7 +19,7 @@
                                                         <tbody>
                                                             <tr>
                                                                 <td style="width: 75%;" align="center">
-                                                                    <img src="{{ asset('') }}front/assets/images/logo.png" alt="" style="max-width: 190px; margin-bottom: 0px;" />
+                                                                    <img src="{{ asset('') }}admin-assets/assets/img/logo.png" alt="" style="max-width: 190px; margin-bottom: 0px;" />
 
                                                                     <h1 style="color: #000; font-size: 25px; line-height: 26px; margin: 30px 0 0 0;">Vendor Registration Completed Successfully!!</h1>
                                                                 </td>

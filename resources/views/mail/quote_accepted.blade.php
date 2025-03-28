@@ -19,7 +19,7 @@
                                                         <tbody>
                                                             <tr>
                                                                 <td style="width: 75%;" align="center">
-                                                                    <img src="{{ asset('') }}front/assets/images/logo.png" alt="" style="max-width: 190px; margin-bottom: 0px;" />
+                                                                    <img src="{{ asset('') }}admin-assets/assets/img/logo.png" alt="" style="max-width: 190px; margin-bottom: 0px;" />
 
                                                                     <h1 style="color: #000; font-size: 25px; line-height: 26px; margin: 30px 0 0 0;">Quote accepted successfully!!</h1>
                                                                 </td>
@@ -49,9 +49,9 @@
                                                                                         margin-top: 30px;
                                                                                     "
                                                                                 >
-                                                                                    <h4 style="font-weight: 600; font-size: 18px; color: #000;">Dear {{$user->first_name.' '}},</h4>
+                                                                                    <h4 style="font-weight: 600; font-size: 18px; color: #000;">Dear {{$user->first_name.' '.$user->last_name}},</h4>
                                                                                     <p style="margin: 0 0 16px; font-size: 14px; line-height: 26px; color: #000; text-align: left;">
-                                                                                        Congratulation! Your <span style="color: #2e3280; font-weight: 600">( Moovzy partner account)</span>  is successfully created. <br>
+                                                                                        Congratulation! You have successfully accepted the best quote you received.
                                                                                         <br>Our partner company will contact you for further process.
                                                                                         <br> Kindly check Moovzy app make your feedback.  For any assistance contact Moovzy helpline 04252622 / 052323424 or send email at help@moovzy.com
                                                                                     </p>
