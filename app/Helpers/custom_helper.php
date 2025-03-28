@@ -731,6 +731,9 @@ function GetDrivingDistance($lat1, $lat2, $long1, $long2)
     
      function get_user_permission($model,$operation='r'){
         
+        if(!Auth::user()){
+            return false;
+        }
         $return = false;
         if(Auth::user()->role_id == '1'){
             $return = true;
