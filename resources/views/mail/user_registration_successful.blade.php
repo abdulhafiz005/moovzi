@@ -3,9 +3,9 @@
     <head>
         <title> </title>
     </head>
-    <body style="background-color: #EDD646; padding: 0; width: 100%; margin: 0;">
+    <body style="background-color: #2e32806; padding: 0; width: 100%; margin: 0;">
         <div marginwidth="0" marginheight="0">
-            <div marginwidth="0" marginheight="0" id="" dir="ltr" style="background-color: #EDD646; margin: 0; padding: 20px 0 20px 0; width: 100%; margin: 0;">
+            <div marginwidth="0" marginheight="0" id="" dir="ltr" style="background-color: #2e32806; margin: 0; padding: 20px 0 20px 0; width: 100%; margin: 0;">
                 <table border="0" cellpadding="0" cellspacing="0" height="100%" width="100%">
                     <tbody>
                         <tr>
@@ -21,7 +21,7 @@
                                                                 <td style="width: 75%;" align="center">
                                                                     <img src="logo.png" alt="" style="max-width: 190px; margin-bottom: 0px;" />
 
-                                                                    <h1 style="color: #fff; font-size: 25px; line-height: 26px; margin: 30px 0 0 0;">Vendor Registration Completed Successfully!!</h1>
+                                                                    <h1 style="color: #fff; font-size: 25px; line-height: 26px; margin: 30px 0 0 0;"> Your Registration Completed Successfully!!</h1>
                                                                 </td>
                                                             </tr>
                                                         </tbody>
@@ -51,7 +51,7 @@
                                                                                 >
                                                                                     <h4 style="font-weight: 600; font-size: 18px; color: #fff;">Dear {{$user->first_name.' '}},</h4>
                                                                                     <p style="margin: 0 0 16px; font-size: 14px; line-height: 26px; color: #fff; text-align: left;">
-                                                                                        Congratulation! Your <span style="color: #EDD646; font-weight: 600">( Moovzy partner account)</span>  is successfully created. <br>
+                                                                                        Congratulation! Your <span style="color: #2e32806; font-weight: 600">( Moovzy partner account)</span>  is successfully created. <br>
                                                                                         You can now login to the Moovzy app using your registered email address and password and make orders.<br>
                                                                                          For any assistance contact Moovzy helpline 04252622 / 052323424 or send email at help@moovzy.com
                                                                                     </p>
