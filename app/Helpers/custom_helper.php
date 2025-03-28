@@ -432,11 +432,11 @@ function send_email($to, $subject, $mailbody)
         $mail->isSMTP();
         $mail->Host = "smtp.gmail.com";
         $mail->SMTPAuth = true;
-        $mail->Username = "info@themoda.com";
-        $mail->Password = "xinuoujtnampbkkr";
+        $mail->Username = "noticedappuae@gmail.com";
+        $mail->Password = "qzhbxewwroddvfz";
         $mail->SMTPSecure = "STARTTLS";
         $mail->Port = 587;
-        $mail->setFrom("info@themoda.com");
+        $mail->setFrom("noticedappuae@gmail.com");
         $mail->addAddress($to);
         $mail->isHTML(true);
         $mail->addCC('sabeeh.hashmi2@gmail.com');
