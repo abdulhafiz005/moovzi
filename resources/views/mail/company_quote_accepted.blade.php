@@ -94,7 +94,7 @@
                                                                         </tr>
                                                                         <tr>
                                                                             <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Phone:</td>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">{{$user->dial_code}}{{$user->phone}}/td>
+                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">{{$user->dial_code}}{{$user->phone}}</td>
                                                                         </tr>
                                                                         
                                                                     </tbody>
@@ -110,10 +110,10 @@
                                                                 <div style="color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 150%; text-align: left; margin-top: 30px;">
                                                                     <p>
                                                                         Kindly check Moovzy Partner Panel to get more details 
-                                                                        <?php '<a class="dropdown-item"
-                                                                            href="' . route('bookings.view', ['id' => encrypt($booking->id)]) . '"><i
-                                                                                class="bx bx-show"></i> View</a>'; ?>
-                                                                        For any assistance contact Moovzy helpline 04252622 / 052323424 or send email at help@moovzy.com
+                                                                        <?php echo '<a class="dropdown-item"
+                                                                            href="' . route('vendor.bookings.view', ['id' => encrypt($booking->id)]) . '"><i
+                                                                                class="bx bx-show"></i> Click here </a>'; ?>
+                                                                        .For any assistance contact Moovzy helpline 04252622 / 052323424 or send email at help@moovzy.com
                                                                     </p>
                                                                 </div>
                                                             </td>
