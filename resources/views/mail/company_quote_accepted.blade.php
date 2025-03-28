@@ -109,7 +109,9 @@
                                                             <td valign="top" style="padding: 10px;">
                                                                 <div style="color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 150%; text-align: left; margin-top: 30px;">
                                                                     <p>
-                                                                        Kindly check Moovzy Partner Panel to get more details 
+                                                                        Kindly check  <?php echo '<a class="dropdown-item"
+                                                                        href="' . route('vendor.dashboard') . '"><i
+                                                                            class="bx bx-show"></i> Moovzy Partner Panel </a>'; ?>  to get more details 
                                                                         <?php echo '<a class="dropdown-item"
                                                                             href="' . route('vendor.bookings.view', ['id' => encrypt($booking->id)]) . '"><i
                                                                                 class="bx bx-show"></i> Click here </a>'; ?>
