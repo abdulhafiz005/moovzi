@@ -377,7 +377,7 @@
                                 @php
                                 $share=($booking->company->admin_share)?$booking->company->admin_share:5;
                                 @endphp
-                                @endphp
+                                
                                 <th>Commission ({{$share}}%): </th>
                                 <th>AED {{ get_commission_amount($booking->qouted_amount,$share)}} </th>
                             </tr>

@@ -364,53 +364,27 @@
                 </div>
 
 
-                {{-- <div class = "row mt-5">
-                    <div class = "col-md-4">
-                        <h5> Request History </h5>
-                        <table class = "table table-striped">
-                            @foreach($booking->booking_status_trackings as $tracking)
-                            <tr>
-                                @if($tracking->status_tracking == 'company_qouted')
-                                <th>COMPANY QUOTED: </th>
-                                <th>{{ $tracking->created_at }} </th>   
-                                @else
-                                <th>{{strtoupper(str_replace('_',' ',$tracking->status_tracking))}}: </th>
-                                <th>{{ $tracking->created_at }} </th>
-                                @endif
-                            </tr>     
-                            @endforeach
-                        </table>         
-                    </div>
-                    <div class = "col-md-4">
-                    <h5> Company Details </h5>
-                        @if($booking->company_id != null)
-                        <div class="card-body text-left">
-                                <img src="{{$booking->company->logo}}" alt="Logo"
-                                class="img-thumbnail img-fluid" style="width: 100px;">
-                                <h5 class="my-3">{{ $booking->company->user->name ?? ''}}</h5>
-                                <p class="text-muted mb-1"> {{ $booking->company->user->email ?? ''}} </p>
-                                <p class="text-muted mb-4">{{ '+'.$booking->company->user->dial_code." ".$booking->company->user->phone ?? ''}}</p>
-                        </div>    
-                        @else
-                        <p class="text-muted mb-1"> Not Approved Yet </p>             
-                        @endif
-                    </div>
+                <div class = "row mt-5">
 
                     <div class = "col-md-4">
                     <h5> Billing Details </h5>
-                        <table class = "table table-striped">
+                       <table class = "table table-striped">
                             <tr>
                                 <th>Quoted Amount: </th>
                                 <th>AED {{ number_format($booking->qouted_amount,2)}} </th>
                             </tr>
                             <tr>
-                                <th>Commission ({{$booking->comission_amount}}%): </th>
-                                <th>AED {{ get_commission_amount($booking->qouted_amount,$booking->comission_amount)}} </th>
+                                @php
+                                $share=iiset($booking->company->admin_share)?$booking->company->admin_share:5;
+                                @endphp
+                               
+                                <th>Commission ({{$share}}%): </th>
+                                <th>AED {{ get_commission_amount($booking->qouted_amount,$share)}} </th>
                             </tr>
                            
                         </table>
                     </div>
-                </div> --}}
+                </div>
 
                 <div class = "row">
                     <div class="col-md-12">
