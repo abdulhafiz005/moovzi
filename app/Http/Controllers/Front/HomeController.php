@@ -427,7 +427,6 @@ class HomeController extends Controller
                             $msg = "Successfully verified";
                 
                             $link = url('portal');
-                            $user = VendorModel::find($request->id);
                             $mailbody =  view("mail.registration_successful",compact('user','link'));
                             $res = send_email($user->email,'Vendor Registration Completed Successfully!!',$mailbody);
                             $status = "1";
