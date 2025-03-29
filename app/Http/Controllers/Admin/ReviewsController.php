@@ -32,7 +32,7 @@ class ReviewsController extends Controller
             abort(404);
         }
         $stars = '';
-        $rating = DB::table('booking_reviews')->where('company_id',$id)->avg('rate');
+        $rating = DB::table('user_ratings')->where('vendor_id',$id)->avg('rating');
 
         for ($i = 1; $i <= 5; $i++) {
             if ($i <= $rating) {
