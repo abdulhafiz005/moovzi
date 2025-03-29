@@ -201,6 +201,7 @@ class NotificationController extends Controller
                         $ntype = 'public_notification';
                         $order_id=$noti->id;
                         $user=User::find($user_id);
+                        $image=  asset("storage/notificaiton/{$noti->image}");
                     
                         if (!empty($user->firebase_user_key)) {
 
@@ -209,10 +210,10 @@ class NotificationController extends Controller
                                 "description" => $description,
                                 "notificationType" => $ntype,
                                 "createdAt" => gmdate("d-m-Y H:i:s", $notification_id),
-                                "orderId" => (string)$order_id,
+                                "orderId" => "",
                                 "status" => (string)$status,
                                 "url" => "",
-                                "imageURL" => $noti->image,
+                                "imageURL" => $image,
                                 "read" => "0",
                                 "seen" => "0",
                             ];
@@ -234,9 +235,9 @@ class NotificationController extends Controller
                             [
                                 "type" => $ntype,
                                 "notificationID" => $notification_id,
-                                "orderId" => (string)$order_id,
+                                "orderId" => "",
                                 "status" => (string) $status,
-                                "imageURL" => $noti->image,
+                                "imageURL" => $image,
                             ]
                         );
                             }
