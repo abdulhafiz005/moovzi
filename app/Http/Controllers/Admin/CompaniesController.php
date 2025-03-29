@@ -444,8 +444,8 @@ class CompaniesController extends Controller
 
                     if(get_user_permission('company','v')){
                         $html.='<a class="dropdown-item"
-                            href="'.route('company.bookings',['id'=>encrypt($data['id']), 'status' => 'delivered']).'"><i
-                                class="bx bxs-truck"></i> Delivered Requests ('.$data['total_delivered_requests'].')</a>';
+                            href="'.route('company.bookings',['id'=>encrypt($data['id']), 'status' => 'progress']).'"><i
+                                class="bx bxs-truck"></i> Delivered Requests  ('.$data['total_inprogress_requests'].')</a>';
                     }
 
                     
