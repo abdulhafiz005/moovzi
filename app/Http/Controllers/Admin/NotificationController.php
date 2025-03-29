@@ -32,15 +32,19 @@ class NotificationController extends Controller
         public function getNotiList(Request $request){
 
 
-            $sqlBuilder = NewNotification::select([
-                // 'customer_name',DB::raw('SELECT email FROM users Where id = new_notifications.user_id'),
-                DB::raw('title::text as title'),
-                DB::raw('description::text as customer_desc'),
-                DB::raw('new_notifications.status::text as status'),
-                DB::raw('new_notifications.status::text as status_text'),
-                DB::raw('new_notifications.created_at::text as created_at'),
-                DB::raw('new_notifications.id::text as id')
-            ])->orderBy('new_notifications.id','DESC');
+         
+
+        $sqlBuilder = NewNotification::select([
+                'new_notifications.title',
+                'new_notifications.description as customer_desc',
+                'new_notifications.status',
+                'new_notifications.created_at',
+                'new_notifications.id',
+                'users.name as user_name'
+            ])
+            ->Join('users', 'new_notifications.user_id', '=', 'users.id')
+            ->orderBy('new_notifications.id', 'DESC');
+
             return DataTables::of($sqlBuilder)
         ->editColumn('created_at',function($data){
                 return (new Carbon($data['created_at']))->format('d/m/y H:i A');

@@ -21,7 +21,7 @@
                                 <!-- <th class="pt-0" data-colname="customer_name">Customer Name</th> -->
                                 <th class="pt-0" data-colname="title">Title</th>
                                 <th class="pt-0" data-colname="customer_desc">Description</th>
-                                <th class="pt-0" data-colname="status">Status</th>
+                                <th class="pt-0" data-colname="user_name">User Name</th>
                                 <th class="pt-0" data-colname="status_text">Status</th>
                                 <th class="pt-0" data-colname="created_at">Created on</th>
                                 <th class="pt-0" data-colname="action">Action</th>
