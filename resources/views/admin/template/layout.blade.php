@@ -314,14 +314,16 @@ if (isset($urlParts['query'])) {
                     <span class="text"> Contact Queries </span>
                 </a>
             </li>
-            <li class="nav-item @if( in_array(\Route::currentRouteName(),["joinRequests"])) active @endif">
-                <a href="{{route('joinRequests')}}">
+            
+            <li class="nav-item @if( in_array(\Route::currentRouteName(),["business_enquiry"])) active @endif">
+                <a href="{{route('business_enquiry')}}">
                             <span class="icon">
                                 <i class="bx bxs-bell"></i>
                             </span>
-                    <span class="text"> Join Requests </span>
+                    <span class="text"> Business Enquiry </span>
                 </a>
             </li>
+            
 {{--
             @if(get_user_permission('reports','r'))
             <li class="nav-item nav-item-has-children @if($isAdministration) active @endif">

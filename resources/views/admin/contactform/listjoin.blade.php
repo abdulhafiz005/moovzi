@@ -17,8 +17,7 @@
                           <tr>
                               <th>#</th>
                               <th>Name</th>
-                              <th>Email</th>
-                              <th>Business Name</th>
+                              <th>Company Name</th>
                               <th>Phone</th>
                               <th>Description</th>
                               <th>Created Date</th>
@@ -30,10 +29,9 @@
                           <tr>
                               <td>{{ $key + 1 }}</td>
                               <td>{{ $row->name }}</td>
-                              <td>{{ $row->email }}</td>
-                              <td>{{ $row->business_name }}</td>
-                              <td>{{ $row->dial_code }}{{ $row->phone }}</td>
-                              <td tyle="word-wrap: break-word; word-break: break-word; white-space: normal; max-width: 300px; overflow-wrap: break-word;">{{ $row->enquiry }}</td>
+                              <td>{{ $row->company_name }}</td>
+                              <td>{{ $row->contact_number }}</td>
+                              <td tyle="word-wrap: break-word; word-break: break-word; white-space: normal; max-width: 300px; overflow-wrap: break-word;">{{ $row->company_description }}</td>
                               <td>{{ $row->created_at->format('d M Y') }}</td>
                               
 

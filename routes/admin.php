@@ -186,6 +186,8 @@ Route::get('contact_us_page_details', 'Admin\PageController@contactussetting_pag
 Route::post("contact_us_page_setting_store", "Admin\PageController@contactus_page_setting_store")->name('contact_us_page_setting_store');
 Route::get("contactusqueries", "Admin\PageController@contactusqeries")->name('contactusqueries');
 Route::get("joinRequests", "Admin\PageController@joinRequests")->name('joinRequests');
+Route::get("business_enquiry", "Admin\PageController@BusinessEnquiry")->name('business_enquiry');
+
 
 
 

@@ -270,12 +270,24 @@ class PageController extends Controller
         return view('admin.contactform.list',compact('mode','page_heading','datamain'));
 
     }
-    public function joinRequests(){
+    public function BusinessEnquiry(){
         $page_heading = 'Business Enquiry';
         $mode="Business Enquiry";
         $datamain = [];
 
             $datamain = BusinessEnquiry::orderBy('created_at', 'desc')->get();
+            
+            
+
+        return view('admin.contactform.businessenquiry',compact('mode','page_heading','datamain'));
+
+    }
+    public function joinRequests(){
+        $page_heading = 'Join Requests';
+        $mode="Join Requests";
+        $datamain = [];
+
+            $datamain = JoinRequest::orderBy('created_at', 'desc')->get();
             
             
 
