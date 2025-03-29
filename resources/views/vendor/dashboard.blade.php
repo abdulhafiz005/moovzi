@@ -24,10 +24,10 @@
                     <i class='bx bx-user' ></i>
                 </div>
                 <div class="content">
-                    <h6 class="mb-10">Total Customers</h6>
-                    <h3 class="text-bold mb-10">{{$customerData}}</h3>
+                    <h6 class="mb-10">Total Bookings</h6>
+                    <h3 class="text-bold mb-10">{{$bookings}}</h3>
                 </div>
-                <a href="{{route('customers.list.all')}}" class="link-icon-card"></a>
+                <a href="{{route('vendor.bookings.list.new')}}" class="link-icon-card"></a>
             </div>            
             <!-- End Icon Cart -->
         </div>
@@ -37,10 +37,10 @@
                     <i class='bx bx-user-plus' ></i>
                 </div>
                 <div class="content">
-                    <h6 class="mb-10">Total Companies</h6>
-                    <h3 class="text-bold mb-10">{{$driverData}}</h3>
+                    <h6 class="mb-10">In Progress</h6>
+                    <h3 class="text-bold mb-10">{{$Inprogress}}</h3>
                 </div>
-                <a href="{{ route('company.list') }}" class="link-icon-card"></a>
+                <a href="{{ route('vendor.bookings.list') }}" class="link-icon-card"></a>
             </div>
             
             <!-- End Icon Cart -->
@@ -51,10 +51,10 @@
                     <i class='bx bx-store' ></i>
                 </div>
                 <div class="content">
-                    <h6 class="mb-10">Total Requests</h6>
-                    <h3 class="text-bold mb-10">{{$bookingData}}</h3>
+                    <h6 class="mb-10">Delivered Request</h6>
+                    <h3 class="text-bold mb-10">{{$Completed}}</h3>
                 </div>
-                <a href="{{route('bookings.list.total')}}" class="link-icon-card"></a>
+                <a href="{{route('vendor.bookings.list.delivered')}}" class="link-icon-card"></a>
             </div>            
             <!-- End Icon Cart -->
         </div>
@@ -70,85 +70,10 @@
                     <h6 class="mb-10">Pending Requests</h6>
                     <h3 class="text-bold mb-10">{{$roles}}</h3>
                 </div>
-                <a href="{{route('bookings.list.new')}}" class="link-icon-card"></a>
+                <a href="{{route('vendor.bookings.list.new')}}" class="link-icon-card"></a>
             </div>            
             <!-- End Icon Cart -->
         </div>
- 
- 
-
-        <!-- <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
-            <a href="#!">
-                <div class="widget-content-area  data-widgets">
-                    <div class="widget  t-1-widget">
-
-                        <div class="media">
-                            <div class="icon">
-                                <i class="bx bx-user-circle"></i>
-                            </div>
-                            <div class="media-body text-right">
-                                <p class="widget-text mb-0">Users</p>
-                                <p class="widget-numeric-value">12</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </a>
-        </div>
-        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
-            <a href="#!">
-                <div class="widget-content-area  data-widgets">
-                    <div class="widget  t-2-widget">
-
-                        <div class="media">
-                            <div class="icon">
-                                <i class="bx bx-drink"></i>
-                            </div>
-                            <div class="media-body text-right">
-                                <p class="widget-text mb-0">Vendors</p>
-                                <p class="widget-numeric-value">11</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </a>
-        </div>
-        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
-            <a href="#!">
-                <div class="widget-content-area  data-widgets">
-                    <div class="widget  t-3-widget">
-
-                        <div class="media">
-                            <div class="icon">
-                                <i class="bx bx-location-plus"></i>
-                            </div>
-                            <div class="media-body text-right">
-                                <p class="widget-text mb-0">Stores</p>
-                                <p class="widget-numeric-value">9</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </a>
-        </div>
-        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
-            <a href="#!">
-                <div class="widget-content-area  data-widgets">
-                    <div class="widget  t-4-widget">
-
-                        <div class="media">
-                            <div class="icon">
-                                <i class="bx bxs-megaphone"></i>
-                            </div>
-                            <div class="media-body text-right">
-                                <p class="widget-text mb-0">Orders</p>
-                                <p class="widget-numeric-value">8</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </a>
-        </div> -->
     </div>
 
     <div class="row">
