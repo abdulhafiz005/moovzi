@@ -18,6 +18,10 @@ use App\Models\NewNotification;
 class NotificationController extends Controller
 {
     //
+    public function __construct(Database $database)
+    {
+        $this->database = $database;
+    }
         public function index(){
             $page_heading = "Notifications";
             $mode="List";
