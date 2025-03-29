@@ -65,19 +65,20 @@ class ReviewsController extends Controller
             DB::raw('users.name::text as updated_by'),
 
         ])->where('user_ratings.vendor_id',$id);
-        $dt = new Datatables(new LaravelAdapter);
-
-        $dt->query($sqlBuilder);
-
-        $dt->edit('created_at',function($data){
+        return DataTables::of($sqlBuilder)
+        ->editColumn('created_at',function($data){
             return (new Carbon($data['created_at']))->format('d/m/y H:i A');
-        });
+        })
 
-        $dt->edit('comment',function($data){
+       ->editColumn('comment',function($data){
             return substr($data['comment'],0,35).'...!';
-        });
+        })
+         ->filterColumn('customer_name', function ($query, $keyword) {
+                // Apply search to the cust_name column in the database
+                $query->orWhere('customers.name', 'ilike', "%{$keyword}%");
+            })
 
-        $dt->edit('status',function($data){
+        ->editColumn('status',function($data){
             $html = '';
             if($data["status"]=='pending'){
                 $html = '<span class="badge badge-secondary"> Pending </span>';
@@ -89,9 +90,8 @@ class ReviewsController extends Controller
                 $html = '<span class="badge badge-danger"> Disapproved </span>';
             }
           return $html;
-        });
-
-        $dt->edit('rate',function($data){
+        })
+        ->editColumn('rate',function($data){
             $stars = '';
             $rating = $data["rate"];
 
@@ -103,10 +103,8 @@ class ReviewsController extends Controller
                 }
             }
             return $stars;
-        });
-
-
-        $dt->add('action', function($data) {
+        })
+        ->addColumn('action', function($data) {
             $html = '<div class="dropdown custom-dropdown">
                 <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink7"
                     data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
@@ -120,9 +118,10 @@ class ReviewsController extends Controller
             $html.='</div>
             </div>';
             return $html;
-        });
+        })
 
-        return $dt->generate();
+        ->rawColumns(['rate', 'action','status'])
+        ->make(true);
     }
 
     public function getReviewList(Request $request){
