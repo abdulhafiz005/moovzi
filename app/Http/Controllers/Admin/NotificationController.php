@@ -170,8 +170,10 @@ class NotificationController extends Controller
                 $errors = $validator->messages();
             }
             else {
+    
+        foreach($request->options as $user_id){
                         $noti = new NewNotification();
-                        $noti->user_id = '0';
+                        $noti->user_id = $user_id;
                         $noti->title = $request->title;
                         $noti->status = $request->status;
                         $noti->description = $request->desc;
@@ -183,9 +185,7 @@ class NotificationController extends Controller
                         }
                         
                         $noti->save();
-                        $users=User::where('phone_verified', 1)
-                        ->whereIn('role_id', [2, 3])->get();
-                    foreach($users as $user){
+
                         $order_no=$request->title;
                         $title = $request->title;
                         $status = '1';
@@ -193,9 +193,9 @@ class NotificationController extends Controller
                         $description = $request->desc;
                         $notification_id = time();
                         $ntype = 'public_notification';
-                        $order_id=$noti->id;
-                
-               
+                        $order_id=$booking->id;
+                        $user=User::find($user_id);
+                    
                         if (!empty($user->firebase_user_key)) {
 
                             $notification_data["Notifications/" . $user->firebase_user_key . "/" . $notification_id] = [
@@ -234,8 +234,8 @@ class NotificationController extends Controller
                             ]
                         );
                             }
-                        }
-                    
+                        
+                    };
 
                 $status = "1";
                 $message = "Notification Sent Successfully";
@@ -270,7 +270,8 @@ class NotificationController extends Controller
         }else{
 
             $output  = "";
-            $datas = User::where('role_id' , $request->option)->get();
+            $datas = User::where('phone_verified', 1)
+            ->whereIn('role_id', [2, 3])->get();
     
             foreach($datas as $data){
                 $output .= 
