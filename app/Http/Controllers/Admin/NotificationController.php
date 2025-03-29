@@ -194,7 +194,7 @@ class NotificationController extends Controller
                         $description = $request->desc;
                         $notification_id = time();
                         $ntype = 'public_notification';
-                        $order_id=$booking->id;
+                        $order_id=$noti->id;
                         $user=User::find($user_id);
                     
                         if (!empty($user->firebase_user_key)) {
