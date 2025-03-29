@@ -13,6 +13,7 @@ use Carbon\Carbon;
 use Illuminate\Support\Facades\Storage;
 use App\Models\User;
 use App\Models\NewNotification;
+use Kreait\Firebase\Contract\Database;
 
 
 class NotificationController extends Controller
