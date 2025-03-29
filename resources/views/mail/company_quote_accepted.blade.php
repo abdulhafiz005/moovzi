@@ -37,85 +37,23 @@
                                                             <td valign="top" style="padding: 10px;">
                                                                 <div style="color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 150%; text-align: left; margin-top: 30px;">
                                                                     <h4 style="font-weight: 600; font-size: 18px; color: #000; margin-bottom:0; padding-bottom:0;">Hi <span class="color_big_heading">{{$company->first_name.' '.$company->last_name}},</span></h4>
-                                                                    <p>Congratulation! Your quote accepted by {{$user->first_name.' '.$user->last_name}}</p>
+                                                                    <p>Greats news, The customer has accepted your offer of {{ $booking->qouted_amount}}. For order number {{$booking->booking_number}}  </p>
                                                                 </div>
                                                             </td>
                                                         </tr>
                                                     </tbody>
                                                 </table>
-                                                <table border="0" cellpadding="20" cellspacing="0" width="100%" >
-                                                    <tbody>
-                                                        <tr>
-                                                            <td colspan="12" style=" padding-top: 0; padding-bottom: 0; "><h4 style="margin-left: 10px;font-weight: 600; font-size: 18px; color: #000; margin: 0; padding: 0; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Booking Details</h4></td>
-                                                        </tr>
-                                                        <tr>
-                                                            <td style="font-size: 14px; padding-bottom: 20px">
-                                                                <table style="font-size: 14px; width: 100%;">
-                                                                    <tbody>
-                                                                        <tr>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Booking ID</td>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">{{$booking->booking_number}}</td>
-                                                                        </tr>
-                                                                        <tr>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Quote Amount:</td>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">{{ $booking->qouted_amount}}</td>
-                                                                        </tr>
-                                                                        
-
-                                                                       
-
-                                                                        
-                                                                       
-
-                                                                       
-                                                                        
-                                                                    </tbody>
-                                                                </table>
-                                                            </td>
-                                                        </tr>
-                                                    </tbody>
-                                                </table>
-                                                <table border="0" cellpadding="20" cellspacing="0" width="100%" >
-                                                    <tbody>
-                                                        <tr>
-                                                            <td colspan="12" style=" padding-top: 0; padding-bottom: 0; "><h4 style="margin-left: 10px;font-weight: 600; font-size: 18px; color: #000; margin: 0; padding: 0; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Customer Details</h4></td>
-                                                        </tr>
-                                                        <tr>
-                                                            <td style="font-size: 14px; padding-bottom: 20px">
-                                                                <table style="font-size: 14px; width: 100%;">
-                                                                    <tbody>
-                                                                        <tr>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Name</td>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">{{$user->first_name.' '.$user->last_name}}</td>
-                                                                        </tr>
-                                                                        <tr>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Email:</td>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">{{$user->email}}</td>
-                                                                        </tr>
-                                                                        <tr>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Phone:</td>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">{{$user->dial_code}}{{$user->phone}}</td>
-                                                                        </tr>
-                                                                        
-                                                                    </tbody>
-                                                                </table>
-                                                            </td>
-                                                        </tr>
-                                                    </tbody>
-                                                </table>
+                                               
+                                               
                                                 <table border="0" cellpadding="20" cellspacing="0" width="100%" style="font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">
                                                     <tbody>
                                                         <tr>
                                                             <td valign="top" style="padding: 10px;">
                                                                 <div style="color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 150%; text-align: left; margin-top: 30px;">
                                                                     <p>
-                                                                        Kindly check  <?php echo '<a class="dropdown-item"
-                                                                        href="' . route('vendor.login') . '"><i
-                                                                            class="bx bx-show"></i> Moovzy Partner Panel </a>'; ?>  to get more details 
                                                                         <?php echo '<a class="dropdown-item"
                                                                             href="' . route('vendor.bookings.view', ['id' => encrypt($booking->id)]) . '"><i
-                                                                                class="bx bx-show"></i> Click here </a>'; ?>
-                                                                        .For any assistance contact Moovzy helpline 04252622 / 052323424 or send email at help@moovzy.com
+                                                                                class="bx bx-show"></i> Click here </a>'; ?> to proceed with acknowledging the acceptance and to process the referral fee. Once processed, you will receive the customer contact details to arrange the move. 
                                                                     </p>
                                                                 </div>
                                                             </td>
