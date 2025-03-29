@@ -28,7 +28,6 @@ class DashboardController extends Controller
             ->select(
                 DB::raw('DATE_TRUNC(\'month\', created_at) as month'),
                 DB::raw('COUNT(*) as count'),
-                'category_id'
             )
             ->groupBy(DB::raw('DATE_TRUNC(\'month\', created_at)'))
             ->get();
