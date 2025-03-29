@@ -23,10 +23,16 @@ class DashboardController extends Controller
         $user = Auth::user();
         
         $companyCategories = $user->company->categories->pluck('id')->toArray();
-        $bookings = DB::table('bookings')->whereIn('bookings.category_id', $companyCategories)
-                    ->select(DB::raw('created_at as month'), DB::raw('COUNT(*) as count'))
-                    ->groupBy('month')
-                    ->count();
+        $bookings = DB::table('bookings')
+            ->whereIn('bookings.category_id', $companyCategories)
+            ->select(
+                DB::raw('DATE_TRUNC(\'month\', created_at) as month'),
+                DB::raw('COUNT(*) as count'),
+                'category_id'
+            )
+            ->groupBy(DB::raw('DATE_TRUNC(\'month\', created_at)'))
+            ->get();
+
         
         $customerss = DB::table('users')->where('role_id' , 3)->orderBy('id','DESC')->take(7)->get();
 
