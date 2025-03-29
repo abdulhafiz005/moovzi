@@ -71,8 +71,6 @@
                                         </div>
                                         <div class="modal-body">
                                                     <select name="" id="selectOption">
-                                                        <option value="0">All</option>
-                                                        <option value="4">Companies</option>
                                                         <option value="3">Customers</option>
                                                     </select>
                                                     <label for="search" class="mt-2"  >Search</label>

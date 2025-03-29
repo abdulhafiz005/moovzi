@@ -249,7 +249,8 @@ class NotificationController extends Controller
         if($option == 0){
 
             $output  = "";
-            $datas = User::whereIn('role_id',['3','4'])->get();
+            $datas = User::where('phone_verified', 1)
+            ->whereIn('role_id', [2, 3])->get();
     
             foreach($datas as $data){
 
