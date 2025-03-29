@@ -25,7 +25,7 @@
                 </div>
                 <div class="content">
                     <h6 class="mb-10">Total Bookings</h6>
-                    <h3 class="text-bold mb-10">{{$bookings}}</h3>
+                    <h3 class="text-bold mb-10">{{$bookings->count()}}</h3>
                 </div>
                 <a href="{{route('vendor.bookings.list.new')}}" class="link-icon-card"></a>
             </div>            
