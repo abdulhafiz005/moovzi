@@ -332,7 +332,7 @@ class BookingController extends Controller
     }
 
 
-    public function view($id){
+    public function view(Request $request,$id){
         
         $id = decrypt($id);
         $booking = Booking::find($id);
@@ -391,6 +391,13 @@ class BookingController extends Controller
 
 
 
+        }
+        if($request->acknowledge==1){
+        $user =  User::find($booking->sender_id);
+        $company=User::find($booking->company_id);
+        $link = url('portal');
+        $mailbody =  view("mail.company_quote_confirmed",compact('booking','company','user','link'));
+        $res = send_email($user->email,'Quote awarded successfully!!',$mailbody);
         }
        
        // dd($view);

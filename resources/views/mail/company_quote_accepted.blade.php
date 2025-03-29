@@ -52,7 +52,7 @@
                                                                 <div style="color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 150%; text-align: left; margin-top: 30px;">
                                                                     <p>
                                                                         <?php echo '<a class="dropdown-item"
-                                                                            href="' . route('vendor.bookings.view', ['id' => encrypt($booking->id)]) . '"><i
+                                                                            href="' . route('vendor.bookings.view', ['id' => encrypt($booking->id)]) . '?acknowledge=1"><i
                                                                                 class="bx bx-show"></i> Click here </a>'; ?> to proceed with acknowledging the acceptance and to process the referral fee. Once processed, you will receive the customer contact details to arrange the move. 
                                                                     </p>
                                                                 </div>
