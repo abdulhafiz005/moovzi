@@ -115,7 +115,8 @@ class NotificationController extends Controller
             $operations   = config('crud.operations');
 
             
-            $users = User::where('role_id','!=',1)->get();
+            $datas = User::where('phone_verified', 1)
+            ->whereIn('role_id', [2, 3])->get();
             $route_back = route('notification.list');
 
             return view('admin.notificaiton.create',compact('mode', 'page_heading','operations','site_modules','users','route_back'));
