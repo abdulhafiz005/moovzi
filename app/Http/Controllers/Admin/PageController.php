@@ -9,6 +9,7 @@ use App\Models\AboutusPageSetting;
 use App\Models\JoinUsModel;
 use App\Models\ContactusSetting;
 use App\Models\JoinRequest;
+use App\Models\BusinessEnquiry;
 use App\Models\ContactUsRequest;
 use Carbon\Carbon;
 use Exception;
@@ -270,11 +271,11 @@ class PageController extends Controller
 
     }
     public function joinRequests(){
-        $page_heading = 'Join Requests';
-        $mode="Join Requests";
+        $page_heading = 'Business Enquiry';
+        $mode="Business Enquiry";
         $datamain = [];
 
-            $datamain = JoinRequest::orderBy('created_at', 'desc')->get();
+            $datamain = BusinessEnquiry::orderBy('created_at', 'desc')->get();
             
             
 
