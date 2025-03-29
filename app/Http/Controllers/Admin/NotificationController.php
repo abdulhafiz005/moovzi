@@ -170,10 +170,8 @@ class NotificationController extends Controller
                 $errors = $validator->messages();
             }
             else {
-    
-                    foreach($request->options as $user_id){
                         $noti = new NewNotification();
-                        $noti->user_id = $user_id;
+                        $noti->user_id = '0';
                         $noti->title = $request->title;
                         $noti->status = $request->status;
                         $noti->description = $request->desc;
@@ -185,7 +183,59 @@ class NotificationController extends Controller
                         }
                         
                         $noti->save();
-                    };
+                        $users=User::where('phone_verified', 1)
+                        ->whereIn('role_id', [2, 3])->get();
+                    foreach($users as $user){
+                        $order_no=$request->title;
+                        $title = $request->title;
+                        $status = '1';
+                        
+                        $description = $request->desc;
+                        $notification_id = time();
+                        $ntype = 'public_notification';
+                        $order_id=$noti->id;
+                
+               
+                        if (!empty($user->firebase_user_key)) {
+
+                            $notification_data["Notifications/" . $user->firebase_user_key . "/" . $notification_id] = [
+                                "title" => $title,
+                                "description" => $description,
+                                "notificationType" => $ntype,
+                                "createdAt" => gmdate("d-m-Y H:i:s", $notification_id),
+                                "orderId" => (string)$order_id,
+                                "status" => (string)$status,
+                                "url" => "",
+                                "imageURL" => $noti->image,
+                                "read" => "0",
+                                "seen" => "0",
+                            ];
+                            $this->database->getReference()->update($notification_data);
+                        }
+            
+                            
+                            if (!empty($user->user_device_token)) {
+                    
+                        $res = send_single_notification(
+                            $user->user_device_token,
+                            [
+                                "title" => $title,
+                                "body" => $description,
+                                "icon" => 'myicon',
+                                "sound" => 'default',
+                                "click_action" => "EcomNotification"
+                            ],
+                            [
+                                "type" => $ntype,
+                                "notificationID" => $notification_id,
+                                "orderId" => (string)$order_id,
+                                "status" => (string) $status,
+                                "imageURL" => $noti->image,
+                            ]
+                        );
+                            }
+                        }
+                    
 
                 $status = "1";
                 $message = "Notification Sent Successfully";
