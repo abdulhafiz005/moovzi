@@ -365,7 +365,7 @@ class HomeController extends Controller
                             'about_us' => 'required',
                             'card_number' => ['required', new CardNumber],
                             'expiration_month' => ['required', new CardExpirationMonth($request->expiration_year)],
-                            'expiration_year' => ['required', new CardExpirationYear($requestexpiration_month)],
+                            'expiration_year' => ['required', new CardExpirationYear($request->expiration_month)],
                             'cvc' => ['required', new CardCvc($request->card_number)],
                         ];
                     }
