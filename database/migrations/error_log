@@ -3638,3 +3638,15 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_28_113158_create_table_office_relocation.php on line 7
+[02-Apr-2025 11:10:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_05_171740_create_table_countries.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_05_171740_create_table_countries.php on line 7
+[02-Apr-2025 13:31:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172329_create_companies_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172329_create_companies_table.php on line 7
+[02-Apr-2025 14:12:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_26_111613_create_booking_pictures.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_26_111613_create_booking_pictures.php on line 7

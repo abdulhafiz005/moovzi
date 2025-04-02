@@ -340,10 +340,8 @@ class HomeController extends Controller
                             'latitude' => 'required',
                             'longitude' => 'required',
                             'about_us' => 'required',
-                            'card_number' => ['required', new CardNumber],
-                            'expiration_month' => ['required', new CardExpirationMonth($request->get('expiration_year'))],
-                            'expiration_year' => ['required', new CardExpirationYear($request->get('expiration_month'))],
-                            'cvc' => ['required', new CardCvc($request->get('card_number'))],
+                            'stripeToken'=>'required',
+                            
                         ];
 
                     }else{
@@ -363,10 +361,7 @@ class HomeController extends Controller
                             'latitude' => 'required',
                             'longitude' => 'required',
                             'about_us' => 'required',
-                            'card_number' => ['required', new CardNumber],
-                            'expiration_month' => ['required', new CardExpirationMonth($request->expiration_year)],
-                            'expiration_year' => ['required', new CardExpirationYear($request->expiration_month)],
-                            'cvc' => ['required', new CardCvc($request->card_number)],
+                            'stripeToken'=>'required',
                         ];
                     }
 
@@ -395,37 +390,14 @@ class HomeController extends Controller
                         $user->longitude = $request->longitude;
                         $user->save();
 
-                        $paymentMethod = \Stripe\PaymentMethod::create([
-                            'type' => 'card',
-                            'card' => [
-                                'number' => $request->card_number,
-                                'exp_month' => $request->card_number,
-                                'exp_year' => $request->expiration_year,
-                                'cvc' =>$request-> cvc,
-                            ],
-                            'billing_details' => [
-                                'name' => $request->first_name." ".$request->last_name,
-                                'email' => $user->email,
-                                // Include other billing details if required
-                            ],
-                        ]);
+                        // Create a Customer:
                         $customer = \Stripe\Customer::create([
                             'email' => $user->email,
-                            'name' => $request->first_name." ".$request->last_name,
-                            'payment_method' => $paymentMethod->id,
-                            // Add other relevant customer information
+                            'source' => $request->stripeToken,
                         ]);
                         
+                        // Save the customer ID and other details to your database
                         $customerId = $customer->id;
-
-                        \Stripe\Customer::update(
-                            $customerId,
-                            [
-                                'invoice_settings' => [
-                                    'default_payment_method' => $paymentMethod->id,
-                                ],
-                            ]
-                        );
                         
                         
 

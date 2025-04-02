@@ -362,3 +362,11 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/routes/console.php on line 17
+[02-Apr-2025 14:35:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/dxbitprojects/public_html/moovzy1/routes/web.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/routes/web.php on line 17
+[02-Apr-2025 16:50:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/dxbitprojects/public_html/moovzy1/routes/api.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/routes/api.php on line 18

@@ -165,27 +165,12 @@
                                      </div>
                                  </div>
                             </div>
-                            <div class="col-lg-6 mb-4">
-                                <label class="form-label">Card Number</label>
-                                <input type = "number"  name = "card_number" value = "" id = "card_number" data-jqv-required="true">
+                            <div class="col-lg-12 mb-4">
+                                <div id="card-element"></div>
+                            <div id="card-errors" role="alert"></div>
                                 
                             </div>
 
-                            <div class="col-lg-3 mb-4">
-                                <label class="form-label">Expiration Month</label>
-                                <input type = "number"  name = "expiration_month" value = "" id = "expiration_month" data-jqv-required="true">
-                                
-                            </div>
-                            <div class="col-lg-3 mb-4">
-                                <label class="form-label">Expiration Year</label>
-                                <input type = "number"  name = "expiration_year" value = "" id = "expiration_year" data-jqv-required="true">
-                                
-                            </div>
-                            <div class="col-lg-12 mb-4">
-                                <label class="form-label">Cvc</label>
-                                <input type = "number"  name = "cvc" value = "" id = "cvc" data-jqv-required="true">
-                                
-                            </div>
                             <!-- <div class="col-lg-6 mb-4">-->
                             <!--    <label class="form-label">Number</label>-->
                             <!--    <input type = "text"  name = "phone" value = "{{ $phone ?? '' }}" data-jqv-required="true">-->
@@ -247,8 +232,7 @@
                                 </div>
                             </div>    
 
-                            <div id="card-element"></div>
-                            <div id="card-errors" role="alert"></div>
+                            
                             <div class="col-12 text-center">
                                 <div class="d-flex flex-column gap-3 justify-content-center align-items-center">
                                     <button type="submit" style="width:280px;" class="thm-btn d-flex gap-2 align-items-center justify-content-center" >
@@ -304,7 +288,7 @@
     App.initFormView();
    
     let form_in_progress=0;
-    const stripe = Stripe('<?php echo env('STRIPE_SECRET'); ?>');
+    const stripe = Stripe('<?php echo env('STRIPE_KEY'); ?>');
 const elements = stripe.elements();
 
 // Create an instance of the card Element
@@ -379,18 +363,6 @@ card.mount('#card-element');
                     required:true
                 },
                 
-                card_number:{
-                    required:true
-                },
-                expiration_month:{
-                    required:true
-                },
-                expiration_year:{
-                    required:true
-                },
-                cvc:{
-                    required:true
-                },
                 // company_license:{
                 //     required:function(){
                 //         return ($('#account_type option:selected').val() === 1);

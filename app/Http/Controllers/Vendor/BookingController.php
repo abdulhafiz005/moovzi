@@ -394,7 +394,20 @@ class BookingController extends Controller
         }
         if($request->acknowledge==1){
         $user =  User::find($booking->sender_id);
-        $company=User::find($booking->company_id);
+         $company = Auth::user();
+        //$company=User::find($booking->company_id);
+        $share=isset($booking->company->admin_share)?$booking->company->admin_share:5;
+        $booking->comission_amount=intval(get_commission_amount($booking->qouted_amount,$share));
+        $booking->total_amount=intval($booking->comission_amount+$booking->qouted_amount);
+         $booking->is_paid='yes';
+        $booking->save();
+        $balance= $booking->total_amount;
+        \Stripe\Stripe::setApiKey(env('STRIPE_SECRET'));
+        $charge = \Stripe\Charge::create([
+            'amount' => ceil($balance) * 100, // Amount in cents
+            'currency' => 'AED',
+            'customer' => $company->stripe_customer_id,
+        ]);
         $link = url('portal');
         $mailbody =  view("mail.company_quote_confirmed",compact('booking','company','user','link'));
         $res = send_email($user->email,'Quote awarded successfully!!',$mailbody);

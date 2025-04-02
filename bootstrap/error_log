@@ -66,3 +66,7 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14
+[02-Apr-2025 13:36:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/bootstrap/app.php on line 14
