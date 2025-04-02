@@ -57,7 +57,7 @@ class EarningController extends Controller
                             }
                         })
                         ->orderBy('bookings.id','DESC')
-                        ->where('bookings.status','delivered')
+                        ->where('bookings.status','customer_accepted')
                         ->where('bookings.is_paid','yes');
 
     $result = $sqlBuilder->get();

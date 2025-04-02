@@ -14,7 +14,13 @@ use App\Models\Company;
 use App\Models\User;
 use Validator;
 use Hash;
+use LVR\CreditCard\CardNumber;
+use LVR\CreditCard\CardExpirationMonth;
+use LVR\CreditCard\CardExpirationYear;
+use LVR\CreditCard\CardCvc;
 use Carbon\Carbon;
+use Stripe\PaymentIntent;
+use Stripe\Stripe;
 
 class HomeController extends Controller
 {
@@ -334,6 +340,10 @@ class HomeController extends Controller
                             'latitude' => 'required',
                             'longitude' => 'required',
                             'about_us' => 'required',
+                            'card_number' => ['required', new CardNumber],
+                            'expiration_month' => ['required', new CardExpirationMonth($request->get('expiration_year'))],
+                            'expiration_year' => ['required', new CardExpirationYear($request->get('expiration_month'))],
+                            'cvc' => ['required', new CardCvc($request->get('card_number'))],
                         ];
 
                     }else{
@@ -353,6 +363,10 @@ class HomeController extends Controller
                             'latitude' => 'required',
                             'longitude' => 'required',
                             'about_us' => 'required',
+                            'card_number' => ['required', new CardNumber],
+                            'expiration_month' => ['required', new CardExpirationMonth($request->expiration_year)],
+                            'expiration_year' => ['required', new CardExpirationYear($requestexpiration_month)],
+                            'cvc' => ['required', new CardCvc($request->card_number)],
                         ];
                     }
 
@@ -364,6 +378,7 @@ class HomeController extends Controller
                         $errors = $validator->messages();
                     }
                     else {
+                        Stripe::setApiKey(env('STRIPE_SECRET'));
                         
                         $user = new User();
                         $user->name = $request->company_name ?? ($request->first_name." ".$request->last_name);
@@ -378,9 +393,44 @@ class HomeController extends Controller
                         $user->address = $request->address;
                         $user->latitude = $request->latitude;
                         $user->longitude = $request->longitude;
-                        $user->save();     
+                        $user->save();
+
+                        $paymentMethod = \Stripe\PaymentMethod::create([
+                            'type' => 'card',
+                            'card' => [
+                                'number' => $request->card_number,
+                                'exp_month' => $request->card_number,
+                                'exp_year' => $request->expiration_year,
+                                'cvc' =>$request-> cvc,
+                            ],
+                            'billing_details' => [
+                                'name' => 'Customer Name',
+                                'email' => 'customer@example.com',
+                                // Include other billing details if required
+                            ],
+                        ]);
+                        $customer = \Stripe\Customer::create([
+                            'email' => $user->email,
+                            'name' => $request->first_name." ".$request->last_name,
+                            'payment_method' => $paymentMethod->id,
+                            // Add other relevant customer information
+                        ]);
+                        
+                        $customerId = $customer->id;
+
+                        \Stripe\Customer::update(
+                            $customerId,
+                            [
+                                'invoice_settings' => [
+                                    'default_payment_method' => $paymentMethod->id,
+                                ],
+                            ]
+                        );
+                        
+                        
 
                         if(!empty($user)){
+                            $user->stripe_customer_id=$customerId;
                             $company   = new Company();
                             $company->name    = $request->company_name;
                             $company->first_name    = $request->first_name;

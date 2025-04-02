@@ -165,6 +165,27 @@
                                      </div>
                                  </div>
                             </div>
+                            <div class="col-lg-6 mb-4">
+                                <label class="form-label">Card Number</label>
+                                <input type = "number"  name = "card_number" value = "" id = "card_number" data-jqv-required="true">
+                                
+                            </div>
+
+                            <div class="col-lg-3 mb-4">
+                                <label class="form-label">Expiration Month</label>
+                                <input type = "number"  name = "expiration_month" value = "" id = "expiration_month" data-jqv-required="true">
+                                
+                            </div>
+                            <div class="col-lg-3 mb-4">
+                                <label class="form-label">Expiration Year</label>
+                                <input type = "number"  name = "expiration_year" value = "" id = "expiration_year" data-jqv-required="true">
+                                
+                            </div>
+                            <div class="col-lg-12 mb-4">
+                                <label class="form-label">Cvc</label>
+                                <input type = "number"  name = "cvc" value = "" id = "cvc" data-jqv-required="true">
+                                
+                            </div>
                             <!-- <div class="col-lg-6 mb-4">-->
                             <!--    <label class="form-label">Number</label>-->
                             <!--    <input type = "text"  name = "phone" value = "{{ $phone ?? '' }}" data-jqv-required="true">-->
@@ -206,6 +227,8 @@
                                     <textarea placeholder="Message" style="resize: none;" name = "about_us" id="" cols="30" rows="4"></textarea>
                                     
                                 </div>
+
+                               
 
                                 
 
@@ -343,6 +366,10 @@
                     required:true
                 },
                 phone:{
+                    required:true
+                },
+                
+                card_number:{
                     required:true
                 },
                 // company_license:{
