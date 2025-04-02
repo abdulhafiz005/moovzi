@@ -44,7 +44,9 @@ class Kernel extends HttpKernel
             'throttle:api',
             \Illuminate\Routing\Middleware\SubstituteBindings::class,
         ],
-        'vendor.auth' => \App\Http\Middleware\RedirectIfNotVendor::class,
+        'vendor.auth' =>[ 
+            \App\Http\Middleware\RedirectIfNotVendor::class,
+         ],
     ];
 
     /**
