@@ -174,3 +174,43 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/UserSeeder.php on line 10
+[29-Mar-2025 07:24:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/moovzy1/database/seeders/CountrySeeder.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/CountrySeeder.php on line 10
+[31-Mar-2025 21:34:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/moovzy1/database/seeders/CountrySeeder.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/CountrySeeder.php on line 10
+[31-Mar-2025 21:34:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/moovzy1/database/seeders/DatabaseSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/DatabaseSeeder.php on line 8
+[31-Mar-2025 21:34:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/moovzy1/database/seeders/ResetBookingHomeHelocationsSequenceSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/ResetBookingHomeHelocationsSequenceSeeder.php on line 8
+[31-Mar-2025 21:34:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/moovzy1/database/seeders/ResetBookingOfficeRelocationsSequenceSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/ResetBookingOfficeRelocationsSequenceSeeder.php on line 8
+[31-Mar-2025 21:34:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/moovzy1/database/seeders/ResetBookingPicturesSequenceSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/ResetBookingPicturesSequenceSeeder.php on line 8
+[31-Mar-2025 21:34:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/moovzy1/database/seeders/ResetBookingStorageServicesSequenceSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/ResetBookingStorageServicesSequenceSeeder.php on line 8
+[31-Mar-2025 21:34:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/moovzy1/database/seeders/ResetBookingsSequenceSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/ResetBookingsSequenceSeeder.php on line 8
+[31-Mar-2025 21:34:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/moovzy1/database/seeders/RoleSeeder.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/RoleSeeder.php on line 10
+[31-Mar-2025 21:34:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/moovzy1/database/seeders/UserSeeder.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/seeders/UserSeeder.php on line 10

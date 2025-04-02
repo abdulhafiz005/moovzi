@@ -151,7 +151,7 @@
                             </div>
                              <div class="col-lg-6 mb-4">
                                         <label class="form-label">Phone</label>
-                                 <div class="row">
+                                 <div class="row row align-items-start">
                                      <div class="col-lg-4 col-5 pe-0 select2-error">
                                         <select class=" select2 w-100" name = "dial_code" data-jqv-required="true">
                                             <option value = "">Dial Code</option>
@@ -227,11 +227,11 @@
 
                             <div class="col-12 text-center">
                                 <div class="d-flex flex-column gap-3 justify-content-center align-items-center">
-                                    <button type="submit" style="width:230px;" class="thm-btn" >
+                                    <button type="submit" style="width:280px;" class="thm-btn d-flex gap-2 align-items-center justify-content-center" >
                                         Submit
                                     </button>
                                     
-                                    <a class="btn btn-outline-primary text-center custom-btn-size" style="width:230px;" href="{{route('vendor.login')}}">Got to Login</a>
+                                    <a class="btn btn-outline-primary text-center custom-btn-size" style="width:280px;" href="{{route('vendor.login')}}">Got to Login</a>
                                 </div>
                             </div>
 

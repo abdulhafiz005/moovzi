@@ -174,3 +174,31 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/app/Mail/CustomerRequestMail.php on line 12
+[30-Mar-2025 09:17:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/dxbitprojects/public_html/moovzy1/app/Mail/CustomerRequestUpdateMail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Mail/CustomerRequestUpdateMail.php on line 12
+[30-Mar-2025 15:37:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/dxbitprojects/public_html/moovzy1/app/Mail/DriverRequestMail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Mail/DriverRequestMail.php on line 12
+[31-Mar-2025 21:33:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/dxbitprojects/public_html/moovzy1/app/Mail/CustomerAccountMail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Mail/CustomerAccountMail.php on line 12
+[31-Mar-2025 21:33:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/dxbitprojects/public_html/moovzy1/app/Mail/CustomerRequestMail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Mail/CustomerRequestMail.php on line 12
+[31-Mar-2025 21:33:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/dxbitprojects/public_html/moovzy1/app/Mail/CustomerRequestUpdateMail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Mail/CustomerRequestUpdateMail.php on line 12
+[31-Mar-2025 21:33:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/dxbitprojects/public_html/moovzy1/app/Mail/DriverQoutedRequest.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Mail/DriverQoutedRequest.php on line 12
+[31-Mar-2025 21:33:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/dxbitprojects/public_html/moovzy1/app/Mail/DriverRequestMail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Mail/DriverRequestMail.php on line 12

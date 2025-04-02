@@ -50,3 +50,11 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php on line 8
+[29-Mar-2025 22:19:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php on line 8
+[31-Mar-2025 21:33:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Console/Kernel.php on line 8

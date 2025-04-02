@@ -117,13 +117,13 @@
                             <h2 class="section-title__title"> Login Here</h2>
                         </div>
                         @if ($errors->any())
-    <div class="alert alert-danger">
-        <ul>
-            @foreach ($errors->all() as $error)
-                <li>{{ $error }}</li>
-            @endforeach
-        </ul>
-    </div>
+    <!--<div class="alert alert-danger">-->
+    <!--    <ul>-->
+    <!--        @foreach ($errors->all() as $error)-->
+    <!--            <li>{{ $error }}</li>-->
+    <!--        @endforeach-->
+    <!--    </ul>-->
+    <!--</div>-->
 @endif
                 <form method="POST" id="login-form" action="{{ route('vendor.check_login') }}">
                     @csrf
@@ -134,7 +134,12 @@
                         <!--</div>-->
                         <div class="col-md-12">
                             <div class="mb-4">
-                                <label for="inputEmail" class="">Your Email</label>
+                                <div class="d-flex justify-content-between">
+                                    <label for="inputEmail" class="">Your Email</label>
+                                    @foreach ($errors->all() as $error)
+                                        <p class="text-danger mb-0 text-end fs-6">{{ $error }}</p>
+                                    @endforeach
+                                </div>
                                 <input
                                     id="email"
                                     type="email"

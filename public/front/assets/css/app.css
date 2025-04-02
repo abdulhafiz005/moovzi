@@ -636,3 +636,10 @@
   margin-bottom: 0.2em;
   font-family: var(--body-font);
 }
+
+.select2-search__field{
+        height: max-content !important;
+    min-height: fit-content !important;
+        line-height: normal;
+
+}

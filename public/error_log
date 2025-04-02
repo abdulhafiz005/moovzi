@@ -19,3 +19,139 @@ Stack trace:
 [16-Jan-2025 16:50:07 UTC] PHP Fatal error:  Declaration of Ozdemir\Datatables\DB\DBAdapter::getQueryString($query) must be compatible with Ozdemir\Datatables\DB\DatabaseInterface::getQueryString($query): string in /home/dxbitprojects/public_html/moovzy1/app/overrides/ozdemir/datatables/DBAdapter.php on line 101
 [16-Jan-2025 21:37:04 Asia/Dubai] PHP Fatal error:  Array and string offset access syntax with curly braces is no longer supported in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Admin/BookingController.php on line 547
 [16-Jan-2025 21:37:17 Asia/Dubai] PHP Fatal error:  Array and string offset access syntax with curly braces is no longer supported in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Admin/BookingController.php on line 547
+[02-Apr-2025 05:36:21 UTC] PHP Fatal error:  Uncaught TypeError: Illuminate\Routing\Router::middlewareGroup(): Argument #2 ($middleware) must be of type array, string given, called in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php on line 445 and defined in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php:1028
+Stack trace:
+#0 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(445): Illuminate\Routing\Router->middlewareGroup('vendor.auth', 'App\\Http\\Middle...')
+#1 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(118): Illuminate\Foundation\Http\Kernel->syncMiddlewareToRouter()
+#2 [internal function]: Illuminate\Foundation\Http\Kernel->__construct(Object(Illuminate\Foundation\Application), Object(Illuminate\Routing\Router))
+#3 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#4 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build('App\\Http\\Kernel')
+#5 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('App\\Http\\Kernel', Array, false)
+#6 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(295): Illuminate\Foundation\Application->resolve('App\\Http\\Kernel', Array, false)
+#7 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(885): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#8 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build(Object(Closure))
+#9 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#10 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(706): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#11 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(843): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#12 /home/dxbitprojects/public_html/moovzy1/public/index.php(49): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#13 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php on line 1028
+[02-Apr-2025 05:36:25 UTC] PHP Fatal error:  Uncaught TypeError: Illuminate\Routing\Router::middlewareGroup(): Argument #2 ($middleware) must be of type array, string given, called in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php on line 445 and defined in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php:1028
+Stack trace:
+#0 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(445): Illuminate\Routing\Router->middlewareGroup('vendor.auth', 'App\\Http\\Middle...')
+#1 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(118): Illuminate\Foundation\Http\Kernel->syncMiddlewareToRouter()
+#2 [internal function]: Illuminate\Foundation\Http\Kernel->__construct(Object(Illuminate\Foundation\Application), Object(Illuminate\Routing\Router))
+#3 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#4 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build('App\\Http\\Kernel')
+#5 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('App\\Http\\Kernel', Array, false)
+#6 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(295): Illuminate\Foundation\Application->resolve('App\\Http\\Kernel', Array, false)
+#7 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(885): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#8 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build(Object(Closure))
+#9 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#10 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(706): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#11 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(843): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#12 /home/dxbitprojects/public_html/moovzy1/public/index.php(49): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#13 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php on line 1028
+[02-Apr-2025 05:36:53 UTC] PHP Fatal error:  Uncaught TypeError: Illuminate\Routing\Router::middlewareGroup(): Argument #2 ($middleware) must be of type array, string given, called in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php on line 445 and defined in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php:1028
+Stack trace:
+#0 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(445): Illuminate\Routing\Router->middlewareGroup('vendor.auth', 'App\\Http\\Middle...')
+#1 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(118): Illuminate\Foundation\Http\Kernel->syncMiddlewareToRouter()
+#2 [internal function]: Illuminate\Foundation\Http\Kernel->__construct(Object(Illuminate\Foundation\Application), Object(Illuminate\Routing\Router))
+#3 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#4 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build('App\\Http\\Kernel')
+#5 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('App\\Http\\Kernel', Array, false)
+#6 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(295): Illuminate\Foundation\Application->resolve('App\\Http\\Kernel', Array, false)
+#7 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(885): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#8 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build(Object(Closure))
+#9 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#10 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(706): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#11 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(843): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#12 /home/dxbitprojects/public_html/moovzy1/public/index.php(49): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#13 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php on line 1028
+[02-Apr-2025 05:36:57 UTC] PHP Fatal error:  Uncaught TypeError: Illuminate\Routing\Router::middlewareGroup(): Argument #2 ($middleware) must be of type array, string given, called in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php on line 445 and defined in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php:1028
+Stack trace:
+#0 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(445): Illuminate\Routing\Router->middlewareGroup('vendor.auth', 'App\\Http\\Middle...')
+#1 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(118): Illuminate\Foundation\Http\Kernel->syncMiddlewareToRouter()
+#2 [internal function]: Illuminate\Foundation\Http\Kernel->__construct(Object(Illuminate\Foundation\Application), Object(Illuminate\Routing\Router))
+#3 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#4 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build('App\\Http\\Kernel')
+#5 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('App\\Http\\Kernel', Array, false)
+#6 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(295): Illuminate\Foundation\Application->resolve('App\\Http\\Kernel', Array, false)
+#7 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(885): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#8 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build(Object(Closure))
+#9 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#10 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(706): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#11 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(843): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#12 /home/dxbitprojects/public_html/moovzy1/public/index.php(49): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#13 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php on line 1028
+[02-Apr-2025 05:41:08 UTC] PHP Fatal error:  Uncaught TypeError: Illuminate\Routing\Router::middlewareGroup(): Argument #2 ($middleware) must be of type array, string given, called in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php on line 445 and defined in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php:1028
+Stack trace:
+#0 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(445): Illuminate\Routing\Router->middlewareGroup('vendor.auth', 'App\\Http\\Middle...')
+#1 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(118): Illuminate\Foundation\Http\Kernel->syncMiddlewareToRouter()
+#2 [internal function]: Illuminate\Foundation\Http\Kernel->__construct(Object(Illuminate\Foundation\Application), Object(Illuminate\Routing\Router))
+#3 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#4 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build('App\\Http\\Kernel')
+#5 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('App\\Http\\Kernel', Array, false)
+#6 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(295): Illuminate\Foundation\Application->resolve('App\\Http\\Kernel', Array, false)
+#7 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(885): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#8 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build(Object(Closure))
+#9 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#10 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(706): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#11 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(843): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#12 /home/dxbitprojects/public_html/moovzy1/public/index.php(49): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#13 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php on line 1028
+[02-Apr-2025 05:41:10 UTC] PHP Fatal error:  Uncaught TypeError: Illuminate\Routing\Router::middlewareGroup(): Argument #2 ($middleware) must be of type array, string given, called in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php on line 445 and defined in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php:1028
+Stack trace:
+#0 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(445): Illuminate\Routing\Router->middlewareGroup('vendor.auth', 'App\\Http\\Middle...')
+#1 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(118): Illuminate\Foundation\Http\Kernel->syncMiddlewareToRouter()
+#2 [internal function]: Illuminate\Foundation\Http\Kernel->__construct(Object(Illuminate\Foundation\Application), Object(Illuminate\Routing\Router))
+#3 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#4 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build('App\\Http\\Kernel')
+#5 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('App\\Http\\Kernel', Array, false)
+#6 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(295): Illuminate\Foundation\Application->resolve('App\\Http\\Kernel', Array, false)
+#7 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(885): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#8 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build(Object(Closure))
+#9 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#10 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(706): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#11 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(843): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#12 /home/dxbitprojects/public_html/moovzy1/public/index.php(49): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#13 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php on line 1028
+[02-Apr-2025 05:41:12 UTC] PHP Fatal error:  Uncaught TypeError: Illuminate\Routing\Router::middlewareGroup(): Argument #2 ($middleware) must be of type array, string given, called in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php on line 445 and defined in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php:1028
+Stack trace:
+#0 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(445): Illuminate\Routing\Router->middlewareGroup('vendor.auth', 'App\\Http\\Middle...')
+#1 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(118): Illuminate\Foundation\Http\Kernel->syncMiddlewareToRouter()
+#2 [internal function]: Illuminate\Foundation\Http\Kernel->__construct(Object(Illuminate\Foundation\Application), Object(Illuminate\Routing\Router))
+#3 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#4 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build('App\\Http\\Kernel')
+#5 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('App\\Http\\Kernel', Array, false)
+#6 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(295): Illuminate\Foundation\Application->resolve('App\\Http\\Kernel', Array, false)
+#7 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(885): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#8 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build(Object(Closure))
+#9 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#10 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(706): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#11 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(843): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#12 /home/dxbitprojects/public_html/moovzy1/public/index.php(49): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#13 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php on line 1028
+[02-Apr-2025 05:41:15 UTC] PHP Fatal error:  Uncaught TypeError: Illuminate\Routing\Router::middlewareGroup(): Argument #2 ($middleware) must be of type array, string given, called in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php on line 445 and defined in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php:1028
+Stack trace:
+#0 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(445): Illuminate\Routing\Router->middlewareGroup('vendor.auth', 'App\\Http\\Middle...')
+#1 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(118): Illuminate\Foundation\Http\Kernel->syncMiddlewareToRouter()
+#2 [internal function]: Illuminate\Foundation\Http\Kernel->__construct(Object(Illuminate\Foundation\Application), Object(Illuminate\Routing\Router))
+#3 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(929): ReflectionClass->newInstanceArgs(Array)
+#4 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build('App\\Http\\Kernel')
+#5 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('App\\Http\\Kernel', Array, false)
+#6 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(295): Illuminate\Foundation\Application->resolve('App\\Http\\Kernel', Array, false)
+#7 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(885): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#8 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build(Object(Closure))
+#9 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(858): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#10 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Container/Container.php(706): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#11 /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(843): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#12 /home/dxbitprojects/public_html/moovzy1/public/index.php(49): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#13 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php on line 1028

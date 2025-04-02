@@ -322,3 +322,43 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/routes/vendor.php on line 4
+[31-Mar-2025 21:31:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/dxbitprojects/public_html/moovzy1/routes/admin.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/routes/admin.php on line 3
+[31-Mar-2025 21:31:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/dxbitprojects/public_html/moovzy1/routes/api.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/routes/api.php on line 18
+[31-Mar-2025 21:31:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Broadcast" not found in /home/dxbitprojects/public_html/moovzy1/routes/channels.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/routes/channels.php on line 16
+[31-Mar-2025 21:31:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Artisan" not found in /home/dxbitprojects/public_html/moovzy1/routes/console.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/routes/console.php on line 17
+[31-Mar-2025 21:31:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/dxbitprojects/public_html/moovzy1/routes/vendor.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/routes/vendor.php on line 4
+[31-Mar-2025 21:31:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/dxbitprojects/public_html/moovzy1/routes/web.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/routes/web.php on line 17
+[02-Apr-2025 06:35:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/dxbitprojects/public_html/moovzy1/routes/admin.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/routes/admin.php on line 3
+[02-Apr-2025 07:24:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Broadcast" not found in /home/dxbitprojects/public_html/moovzy1/routes/channels.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/routes/channels.php on line 16
+[02-Apr-2025 07:24:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/dxbitprojects/public_html/moovzy1/routes/vendor.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/routes/vendor.php on line 4
+[02-Apr-2025 07:35:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Artisan" not found in /home/dxbitprojects/public_html/moovzy1/routes/console.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/routes/console.php on line 17
