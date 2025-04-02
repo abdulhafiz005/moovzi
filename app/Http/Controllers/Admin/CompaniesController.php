@@ -8,6 +8,7 @@ use App\Models\Company;
 use App\Models\User;
 use App\Models\Category;
 use App\Models\Booking;
+use App\Models\CompanyCategory;
 use Illuminate\Support\Facades\Auth;
 use Yajra\DataTables\Facades\DataTables;
 use Illuminate\Support\Facades\Storage;
@@ -677,7 +678,9 @@ class CompaniesController extends Controller
                 'bookings.comission_amount as comission_amount',
                 'bookings.is_paid as is_paid',
                 'bookings.created_at as created_at',
-            ])->where('admin_response','approved')->where('bookings.status','!=','delivered')->where('bookings.company_id',$id)->orderBy('bookings.id','DESC');//
+            ])->where('admin_response','approved')
+            ->addSelect(['total_companies' => CompanyCategory::selectRaw('count(*) as total_categories')
+            ->whereColumn('categories.id', 'company_categories.category_id')])->where('bookings.status','!=','delivered')->where('bookings.company_id',$id)->orderBy('bookings.id','DESC');//
         }else{
             $sqlBuilder = Booking::join('users as customers','customers.id','=','bookings.sender_id')->join('categories','categories.id','=','bookings.category_id')->leftJoin('users as companies','companies.id','=','bookings.company_id')->select([
                 'bookings.id as id',
@@ -691,7 +694,9 @@ class CompaniesController extends Controller
                 'bookings.comission_amount as comission_amount',
                 'bookings.is_paid as is_paid',
                 'bookings.created_at as created_at',
-            ])->where('admin_response','approved')->where('bookings.status',$status)->where('bookings.company_id',$id)->orderBy('bookings.id','DESC');//
+            ])->where('admin_response','approved')
+            ->addSelect(['total_companies' => CompanyCategory::selectRaw('count(*) as total_categories')
+            ->whereColumn('categories.id', 'company_categories.category_id')])->where('bookings.status',$status)->where('bookings.company_id',$id)->orderBy('bookings.id','DESC');//
         }
 
         
