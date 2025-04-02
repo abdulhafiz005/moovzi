@@ -65,6 +65,10 @@ class NotificationController extends Controller
                 // Apply search to the cust_name column in the database
                 $query->orWhere('description', 'ilike', "%{$keyword}%");
             })
+            ->filterColumn('user_name', function ($query, $keyword) {
+                // Apply search to the cust_name column in the database
+                $query->orWhere('users.name', 'ilike', "%{$keyword}%");
+            })
              ->filterColumn('status_text', function ($query, $keyword) {
                 // Apply search to the cust_name column in the database
                 $query->orWhere('status', 'ilike', "%{$keyword}%");
