@@ -385,5 +385,13 @@
     
         })
     </script>
+     <?php if(isset($_GET['acknowledge'])){ ?>
+    
+        <script>
+            
+            var m = 'Booking acknowledged.';
+                                App.alert(m, 'Thanks!','success');
+        </script>
+        <?php } ?>
 
 @stop

@@ -451,5 +451,13 @@
         }
       
     </script>
+     <?php if(isset($_GET['acknowledge'])){ ?>
+    
+        <script>
+            
+            var m = 'Booking acknowledged.';
+                                App.alert(m, 'Thanks!','success');
+        </script>
+        <?php } ?>
         <script async defer src="https://maps.googleapis.com/maps/api/js?key={{ env('GOOGLE_MAPS_API_KEY') }}&callback=initMap"></script>
 @stop
