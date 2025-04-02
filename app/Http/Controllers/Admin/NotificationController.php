@@ -29,97 +29,87 @@ class NotificationController extends Controller
             return view('admin.notificaiton.list',compact('mode', 'page_heading'));
         }
 
-        public function getNotiList(Request $request){
+        public function getNotiList(Request $request)
+{
+    $sqlBuilder = NewNotification::select([
+            'new_notifications.title',
+            'new_notifications.description as customer_desc',
+            'new_notifications.status',
+            'new_notifications.created_at',
+            'new_notifications.id',
+            'users.name as user_name'
+        ])
+        ->join('users', 'new_notifications.user_id', '=', 'users.id')
+        ->orderBy('new_notifications.id', 'DESC');
 
-
-         
-
-        $sqlBuilder = NewNotification::select([
-                'new_notifications.title',
-                'new_notifications.description as customer_desc',
-                'new_notifications.status',
-                'new_notifications.created_at',
-                'new_notifications.id',
-                'users.name as user_name'
-            ])
-            ->Join('users', 'new_notifications.user_id', '=', 'users.id')
-            ->orderBy('new_notifications.id', 'DESC');
-
-            return DataTables::of($sqlBuilder)
-        ->editColumn('created_at',function($data){
-                return (new Carbon($data['created_at']))->format('d/m/y H:i A');
-            })->editColumn('status_text', function ($data) {
-                $statusTextHtml = '';
-                if ($data["status"] == 'active') {
-                    $statusTextHtml = '<div class="ticket active">
-                    <i class="fas fa-check-circle text-success"></i>'. ucfirst($data["status"]).' </div>';
-                } else {
-                    $statusTextHtml = '<div class="ticket disabled">
-                    <i class="fas fa-times-circle text-danger"></i> Disabled
-                    </div>';
-                }
-                return $statusTextHtml;
-                
-            })
-             ->filterColumn('customer_desc', function ($query, $keyword) {
-                // Apply search to the cust_name column in the database
-                $query->orWhere('description', 'ilike', "%{$keyword}%");
-            })
-            ->filterColumn('user_name', function ($query, $keyword) {
-                // Apply search to the cust_name column in the database
-                $query->orWhere('users.name', 'ilike', "%{$keyword}%");
-            })
-             ->filterColumn('status_text', function ($query, $keyword) {
-                // Apply search to the cust_name column in the database
-                $query->orWhere('status', 'ilike', "%{$keyword}%");
-            })
-            ->editColumn('status',function($data){
-                if(get_user_permission('notifications','u')){
-                    $checked = ($data["status"]=='active')?"checked":"";
-                        $html= '<label class="switch s-icons s-outline  s-outline-warning  mb-4 mr-2">
+    return DataTables::of($sqlBuilder)
+        ->editColumn('created_at', function ($data) {
+            return (new Carbon($data->created_at))->format('d/m/y H:i A');
+        })
+        ->editColumn('status_text', function ($data) {
+            if ($data->status == 'active') {
+                return '<div class="ticket active">
+                            <i class="fas fa-check-circle text-success"></i>' . ucfirst($data->status) . '
+                        </div>';
+            } else {
+                return '<div class="ticket disabled">
+                            <i class="fas fa-times-circle text-danger"></i> Disabled
+                        </div>';
+            }
+        })
+        ->filterColumn('customer_desc', function ($query, $keyword) {
+            $query->orWhere('new_notifications.description', 'ilike', "%{$keyword}%");
+        })
+        ->filterColumn('user_name', function ($query, $keyword) {
+            $query->orWhere('users.name', 'ilike', "%{$keyword}%");
+        })
+        ->filterColumn('status_text', function ($query, $keyword) {
+            $query->orWhere('new_notifications.status', 'ilike', "%{$keyword}%");
+        })
+        ->editColumn('status', function ($data) {
+            if (get_user_permission('notifications', 'u')) {
+                $checked = ($data->status == 'active') ? "checked" : "";
+                return '<label class="switch s-icons s-outline s-outline-warning mb-4 mr-2">
                             <input type="checkbox" data-role="active-switch"
-                                data-href="'.route('notification.status_change', ['id' => encrypt($data['id'])]).'"
-                                '.$checked.' >
+                                data-href="' . route('notification.status_change', ['id' => encrypt($data->id)]) . '"
+                                ' . $checked . ' >
                             <span class="slider round"></span>
                         </label>';
-                }else{
-                    $checked = ($data["status"]=='active')?"Active":"InActive";
-                    $class = ($data["status"]=='active')?"badge-success":"badge-danger";
-                    $html = '<span class="badge '.$class.'" '.$checked.' </span>';
-                }
-              return $html;
-            })->editColumn('customer_desc',function($data){
-                $desciption = substr($data['customer_desc'],0,50).'...!';
-                return $desciption;
-            })->addColumn('action', function($data) {
-                $html = '<div class="dropdown custom-dropdown">
-                    <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink7"
-                        data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
-                        <i class="flaticon-dot-three"></i>
-                    </a>
-    
-                    <div class="dropdown-menu" aria-labelledby="dropdownMenuLink7">';
-                        if(get_user_permission('notifications','u')){
-                        $html.='<a class="dropdown-item"
-                            href="'.route('notification.edit',['id'=>encrypt($data['id'])]).'"><i
+            } else {
+                $statusText = ($data->status == 'active') ? "Active" : "Inactive";
+                $class = ($data->status == 'active') ? "badge-success" : "badge-danger";
+                return '<span class="badge ' . $class . '">' . $statusText . '</span>';
+            }
+        })
+        ->editColumn('customer_desc', function ($data) {
+            return substr($data->customer_desc, 0, 50) . '...!';
+        })
+        ->addColumn('action', function ($data) {
+            $html = '<div class="dropdown custom-dropdown">
+                        <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink7"
+                            data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+                            <i class="flaticon-dot-three"></i>
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="dropdownMenuLink7">';
+            if (get_user_permission('notifications', 'u')) {
+                $html .= '<a class="dropdown-item"
+                            href="' . route('notification.edit', ['id' => encrypt($data->id)]) . '"><i
                                 class="flaticon-pencil-1"></i> Edit</a>';
-                        }
-                        
-                        if(get_user_permission('notifications','d')){
-                            $html.='<a class="dropdown-item" data-role="unlink"
-                                data-message="Do you want to remove this category?"
-                                href="'.route('notification.delete',['id'=>encrypt($data['id'])]).'"><i
-                                    class="flaticon-delete-1"></i> Delete</a>';
-                            }                             
-                        
-    
-                $html.='</div>
-                </div>';
-                return $html;
-            }) ->rawColumns(['status_text','action','created_at','status'])
+            }
+            if (get_user_permission('notifications', 'd')) {
+                $html .= '<a class="dropdown-item" data-role="unlink"
+                            data-message="Do you want to remove this category?"
+                            href="' . route('notification.delete', ['id' => encrypt($data->id)]) . '"><i
+                                class="flaticon-delete-1"></i> Delete</a>';
+            }
+            $html .= '</div>
+                    </div>';
+            return $html;
+        })
+        ->rawColumns(['status_text', 'action', 'created_at', 'status'])
         ->make(true);
-            
-        }
+}
+
 
         public function create($id=''){
             $page_heading = 'Notification Create';
