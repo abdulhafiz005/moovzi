@@ -101,7 +101,7 @@ class EarningController extends Controller
             $booking->customer_name,
             $booking->company_name ? $booking->company_name . ' (' . number_format($booking->qouted_amount, 3) . ')' : 'Not Approved Yet',
             number_format(get_earned_amount($booking->total_amount, $booking->qouted_amount), 3),
-            $booking->comission_amount . '%',
+            $booking->comission_amount ,
             '<span class="badge badge-'.$status_color.'">'.$status.'</span>',
             (new Carbon($booking->created_at))->format('d/m/y H:i A'),
             '<div class="dropdown custom-dropdown">

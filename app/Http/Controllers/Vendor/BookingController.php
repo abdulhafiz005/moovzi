@@ -392,7 +392,7 @@ class BookingController extends Controller
 
 
         }
-        if($request->acknowledge==1){
+        if($request->acknowledge==1 && $booking->is_paid!='yes'){
         $user =  User::find($booking->sender_id);
          $company = Auth::user();
         //$company=User::find($booking->company_id);

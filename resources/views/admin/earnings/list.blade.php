@@ -63,7 +63,7 @@
                                 <th class="pt-0" data-colname="customer_name"> Customer Name</th>
                                 <th class="pt-0" data-colname="qouted_amount"> Company Quote</th>
                                 <th class="pt-0" data-colname="earned_amount"> Earned Amount</th>
-                                <th class="pt-0" data-colname="comission_amount"> Commission %</th>
+                                <th class="pt-0" data-colname="comission_amount"> Commission Amount</th>
                                 <th class="pt-0" data-colname="booking_status"> Request Status</th>
                                 <th class="pt-0" data-colname="created_at"> Created At</th>
                                 <th class="pt-0" data-colname="action">Action</th>
@@ -111,6 +111,8 @@
         });
         
           App.initTreeView();
+          
+           
         // Function to initialize DataTable
         function initializeDataTable() {
             
