@@ -372,6 +372,15 @@
                 card_number:{
                     required:true
                 },
+                expiration_month:{
+                    required:true
+                },
+                expiration_year:{
+                    required:true
+                },
+                cvc:{
+                    required:true
+                },
                 // company_license:{
                 //     required:function(){
                 //         return ($('#account_type option:selected').val() === 1);
