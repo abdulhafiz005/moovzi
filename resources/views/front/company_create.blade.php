@@ -579,7 +579,6 @@ card.mount('#card-element');
                     App.alert( "Network error please try again", 'Oops!','error');
                 }
             });
-       
         }
     });
         });
