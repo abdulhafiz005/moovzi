@@ -247,7 +247,8 @@
                                 </div>
                             </div>    
 
-
+                            <div id="card-element"></div>
+                            <div id="card-errors" role="alert"></div>
                             <div class="col-12 text-center">
                                 <div class="d-flex flex-column gap-3 justify-content-center align-items-center">
                                     <button type="submit" style="width:280px;" class="thm-btn d-flex gap-2 align-items-center justify-content-center" >
@@ -270,6 +271,7 @@
 
 @section('script')
 <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script src="https://js.stripe.com/v3/"></script>
 <script src="{{ asset('admin-assets/assets/js/app.js') }}"></script>
 <script src="{{ asset('js/app.js') }}"></script>
 <script>
@@ -302,6 +304,14 @@
     App.initFormView();
    
     let form_in_progress=0;
+    const stripe = Stripe('<?php echo env('STRIPE_SECRET'); ?>');
+const elements = stripe.elements();
+
+// Create an instance of the card Element
+const card = elements.create('card');
+
+// Add an instance of the card Element into the `card-element` div
+card.mount('#card-element');
 
     $('body').off('submit', '#admin_form');
     $('body').on('submit', '#admin_form', function(e) {
@@ -501,6 +511,18 @@
 
 
             form_in_progress = 1;
+            stripe.createToken(card).then(function(result) {
+        if (result.error) {
+            // Inform the user if there was an error
+            var errorElement = document.getElementById('card-errors');
+            errorElement.textContent = result.error.message;
+            $form.find('button[type="submit"]').prop('disabled', false);
+        } else {
+            // Send the token to your server
+            var token = result.token.id;
+            // Append the token to the form data
+            var formData = new FormData($form[0]);
+            formData.append('stripeToken', token);
             $.ajax({
                 type: "POST",
                 enctype: 'multipart/form-data',
@@ -557,6 +579,9 @@
                     App.alert( "Network error please try again", 'Oops!','error');
                 }
             });
+       
+        }
+    });
         });
     });
 

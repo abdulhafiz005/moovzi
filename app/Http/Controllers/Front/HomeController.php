@@ -404,8 +404,8 @@ class HomeController extends Controller
                                 'cvc' =>$request-> cvc,
                             ],
                             'billing_details' => [
-                                'name' => 'Customer Name',
-                                'email' => 'customer@example.com',
+                                'name' => $request->first_name." ".$request->last_name,
+                                'email' => $user->email,
                                 // Include other billing details if required
                             ],
                         ]);
@@ -431,6 +431,7 @@ class HomeController extends Controller
 
                         if(!empty($user)){
                             $user->stripe_customer_id=$customerId;
+                            $user->save();
                             $company   = new Company();
                             $company->name    = $request->company_name;
                             $company->first_name    = $request->first_name;
