@@ -3039,8 +3039,10 @@ class BookingController extends Controller
         $res = send_email($user->email,'Quote accepted successfully!!',$mailbody);
          
         $company=User::find($booking->company_id);
+        
         $link = url('portal');
         $mailbody =  view("mail.company_quote_accepted",compact('booking','company','user','link'));
+        $user=$company;
         $res = send_email($user->email,'The customer has accepted your offer!!',$mailbody);
 
         
