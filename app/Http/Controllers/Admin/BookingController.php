@@ -553,6 +553,7 @@ class BookingController extends Controller
         ])
          ->where('admin_response', 'approved')
         ->where('bookings.status', '!=', 'delivered')
+        ->where('bookings.is_paid', '!=', 'yes')
         ->join('users as customers', 'customers.id', '=', 'bookings.sender_id')
             ->join('categories', 'categories.id', '=', 'bookings.category_id')
         ->leftJoin('users as companies', 'companies.id', '=', 'bookings.company_id');
