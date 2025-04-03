@@ -105,11 +105,11 @@ class BookingController extends Controller
         $dt->edit('is_paid', function ($data) {
             $status = '';
             $status_color = '';
-            if($data['booking_status'] != 'customer_accepted'){
+            if($data['is_paid'] != 'yes'){
                 $status = 'UNPAID';
                 $status_color = 'danger';
             }
-            else if($data['booking_status'] == 'customer_accepted'){
+            else {
                 $status = 'PAID';
                 $status_color = 'info';
             }
@@ -590,11 +590,11 @@ class BookingController extends Controller
         ->editColumn('is_paid', function ($data) {
             $status = '';
             $status_color = '';
-            if($data['booking_status'] != 'customer_accepted'){
+            if($data['is_paid'] != 'yes'){
                 $status = 'UNPAID';
                 $status_color = 'danger';
             }
-            else if($data['booking_status'] == 'customer_accepted'){
+            else {
                 $status = 'PAID';
                 $status_color = 'info';
             }
@@ -1321,11 +1321,11 @@ class BookingController extends Controller
         })->editColumn('is_paid', function ($data) {
             $status = '';
             $status_color = '';
-            if($data['booking_status'] != 'customer_accepted'){
+            if($data['is_paid'] != 'yes'){
                 $status = 'UNPAID';
                 $status_color = 'danger';
             }
-            else if($data['booking_status'] == 'customer_accepted'){
+            else{
                 $status = 'PAID';
                 $status_color = 'info';
             }
