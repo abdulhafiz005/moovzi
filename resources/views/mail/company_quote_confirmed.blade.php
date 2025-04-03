@@ -53,7 +53,7 @@
                                                                 <table style="font-size: 14px; width: 100%;">
                                                                     <tbody>
                                                                         <tr>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Booking ID</td>
+                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Booking ID:</td>
                                                                             <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">{{$booking->booking_number}}</td>
                                                                         </tr>
                                                                         <tr>
@@ -85,7 +85,7 @@
                                                                 <table style="font-size: 14px; width: 100%;">
                                                                     <tbody>
                                                                         <tr>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Name</td>
+                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Name:</td>
                                                                             <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">{{$user->first_name.' '.$user->last_name}}</td>
                                                                         </tr>
                                                                         <tr>
