@@ -196,6 +196,8 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.3/jquery.validate.js"></script>
     <script src="{{ asset('admin-assets/plugins/notification/toastr/toastr.min.js') }}"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/js/all.min.js" integrity="sha512-8pHNiqTlsrRjVD4A/3va++W1sMbUHwWxxRPWNyVlql3T+Hgfd81Qc6FC5WMXDC+tSauxxzp1tgiAvSKFu1qIlA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="{{ asset('admin-assets/assets/js/app.js') }}"></script>
+<script src="{{ asset('js/app.js') }}"></script>
     <script>
         // Toaster options
         toastr.options = {
@@ -280,6 +282,15 @@
         }
     }
     </script>
+
+<?php if(isset($_GET['acknowledge'])){ ?>
+    
+    <script>
+        App.initFormView();
+        var m = 'Thanks for acknowledging the quote acceptance mail. You will get one more email with the customer details. ';
+                            App.alert(m, 'Thanks!','success');
+    </script>
+    <?php } ?>
 
     <!-- END GLOBAL MANDATORY SCRIPTS -->
     @stop

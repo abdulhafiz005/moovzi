@@ -389,7 +389,7 @@
     
         <script>
             
-            var m = 'Booking acknowledged.';
+            var m = 'Thanks for acknowledging the quote acceptance mail. You will get one more email with the customer details. ';
                                 App.alert(m, 'Thanks!','success');
         </script>
         <?php } ?>
