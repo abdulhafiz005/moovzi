@@ -418,10 +418,13 @@ class BookingController extends Controller
         $mailbody =  view("mail.company_quote_confirmed",compact('booking','company','user','link'));
         $res = send_email($user->email,'Quote awarded successfully!!',$mailbody);
         $company = Auth::user();
-         if(empty($company)){
+       
+        
+        }
+        
+         if(empty($company) && $request->acknowledge==1){
          $page_title='Vendor Login';
         return view('vendor.login',compact('page_title'));
-        }
         }
        
        
