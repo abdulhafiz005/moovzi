@@ -562,8 +562,7 @@ class BookingController extends Controller
             'bookings.created_at as created_at'
         ])
          ->where('admin_response', 'approved')
-         ->where('bookings.created_at', '>', $user->created_at)
-        ->where('bookings.status', '!=', 'customer_accepted')
+        ->where('bookings.status', '!=', 'delivered')
         ->join('users as customers', 'customers.id', '=', 'bookings.sender_id')
             ->join('categories', 'categories.id', '=', 'bookings.category_id')
         ->leftJoin('users as companies', 'companies.id', '=', 'bookings.company_id');
@@ -1219,6 +1218,8 @@ class BookingController extends Controller
         ])->addSelect(['total_companies' => CompanyCategory::selectRaw('count(*) as total_categories')
             ->whereColumn('categories.id', 'company_categories.category_id')])
             ->where('admin_response','approved')
+            ->where('bookings.created_at', '>', $user->created_at)
+        ->where('bookings.status', '!=', 'customer_accepted')
             ->orderBy('bookings.id','DESC');
         
         $user = Auth::user();
