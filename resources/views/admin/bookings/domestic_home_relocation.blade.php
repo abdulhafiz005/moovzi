@@ -124,7 +124,7 @@
         
             $p_status = '';
             $p_status_color = '';
-            if($data['is_paid'] != 'yes'){
+            if($booking->is_paid != 'yes'){
                 $p_status = 'UNPAID';
                 $p_status_color = 'danger';
             }
