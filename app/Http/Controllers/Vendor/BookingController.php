@@ -1204,7 +1204,7 @@ class BookingController extends Controller
     
     
     public function getnewbookingList($status){
-        
+        $user = Auth::user();
         $sqlBuilder = Booking::join('users as customers','customers.id','=','bookings.sender_id')->join('categories','categories.id','=','bookings.category_id')->
         select([
             DB::raw('bookings.id::text as id'),
@@ -1222,7 +1222,7 @@ class BookingController extends Controller
         ->where('bookings.status', '!=', 'customer_accepted')
             ->orderBy('bookings.id','DESC');
         
-        $user = Auth::user();
+        
         if ($user && $user->company) {
                 $companyCategories = $user->company->categories->pluck('id')->toArray();
                 $sqlBuilder->whereIn('bookings.category_id', $companyCategories);
