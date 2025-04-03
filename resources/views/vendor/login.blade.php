@@ -281,6 +281,10 @@
             hide_eye.style.display = "none";
         }
     }
+    $(document).on('click', '.main-btn.secondary-btn.btn-hover', function() {
+        alert('here');
+    $(this).closest('.modal').modal('hide');
+});
     </script>
 
 <?php if(isset($_GET['acknowledge'])){ ?>
@@ -289,9 +293,7 @@
         App.initFormView();
         var m = 'Thanks for acknowledging the quote acceptance mail. You will get one more email with the customer details. ';
                             App.alert(m, 'Thanks!','success');
-                            $(document).on('click', '.main-btn.secondary-btn.btn-hover', function() {
-    $(this).closest('.modal').modal('hide');
-});
+                            
     </script>
     <?php } ?>
 
