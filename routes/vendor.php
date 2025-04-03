@@ -12,7 +12,7 @@ Route::post('bookings/getdeliveredbookingList','Vendor\BookingController@getdeli
 
 Route::get('bookings/list','Vendor\BookingController@index')->name('vendor.bookings.list')->middleware('vendor.auth');
 Route::post('bookings/get_booking_list','Vendor\BookingController@getbookingList')->name('vendor.getbookingList')->middleware('vendor.auth');
-Route::get('bookings/view/{id}','Vendor\BookingController@view')->name('vendor.bookings.view')->middleware('vendor.auth');
+Route::get('bookings/view/{id}','Vendor\BookingController@view')->name('vendor.bookings.view');
 Route::get('bookings/qoutes/{id}/{type}','Vendor\BookingController@booking_qoutes')->name('vendor.booking.qoutes')->middleware('vendor.auth');
 Route::post('bookings/get_booking_qoutes/{id}','Vendor\BookingController@getBookingQouteList')->name('vendor.getBookingQouteList')->middleware('vendor.auth');
 Route::get('bookings/send/qoutes/{id}','Vendor\BookingController@send_quote')->name('vendor.booking.sendquote')->middleware('vendor.auth');

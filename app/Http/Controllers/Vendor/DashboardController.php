@@ -34,6 +34,7 @@ class DashboardController extends Controller
         $roles = DB::table('bookings')
         ->whereIn('bookings.category_id', $companyCategories)
         ->where('admin_response','pending')
+        ->where('bookings.created_at', '>', $user->created_at)
         ->count();
 
         $Inprogress = DB::table('bookings')
@@ -41,12 +42,14 @@ class DashboardController extends Controller
         ->where('admin_response', 'approved')
         ->where('bookings.status', '=', 'customer_accepted')
         ->where('bookings.company_id', $user->id)
+        ->where('bookings.created_at', '>', $user->created_at)
         ->count();
 
         $Completed = DB::table('bookings')
         ->whereIn('bookings.category_id', $companyCategories)
         ->where('admin_response', 'approved')
         ->where('bookings.company_id', $user->id)
+        ->where('bookings.is_paid','yes')
         ->count();
                     
 

@@ -3180,7 +3180,7 @@ class BookingController extends Controller
 
             return response()->json([
                 'status' => "1",
-                'message' => 'Rating added',
+                'message' => 'Rating added successfully ',
                 'oData' => [],
                 'errors' => (object) [],
             ]);

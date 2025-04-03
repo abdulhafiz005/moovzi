@@ -392,26 +392,38 @@ class BookingController extends Controller
 
 
         }
-        if($request->acknowledge==1 && $booking->is_paid!='yes'){
+       
+        if($request->acknowledge==1 && $booking->is_paid!='yes' ){
         $user =  User::find($booking->sender_id);
-         $company = Auth::user();
-        //$company=User::find($booking->company_id);
+         
+        $company=User::find($booking->company_id);
         $share=isset($booking->company->admin_share)?$booking->company->admin_share:5;
         $booking->comission_amount=intval(get_commission_amount($booking->qouted_amount,$share));
         $booking->total_amount=intval($booking->comission_amount+$booking->qouted_amount);
-         $booking->is_paid='yes';
+        $booking->is_paid='yes';
         $booking->save();
+        if(!empty($company->stripe_customer_id)){
         $balance= $booking->total_amount;
         \Stripe\Stripe::setApiKey(env('STRIPE_SECRET'));
         $charge = \Stripe\Charge::create([
             'amount' => ceil($balance) * 100, // Amount in cents
             'currency' => 'AED',
             'customer' => $company->stripe_customer_id,
+            'metadata' => [
+                    'booking_id' => $booking->booking_number, // Replace with the actual booking ID variable
+                ],
         ]);
+        }
         $link = url('portal');
         $mailbody =  view("mail.company_quote_confirmed",compact('booking','company','user','link'));
         $res = send_email($user->email,'Quote awarded successfully!!',$mailbody);
+        $company = Auth::user();
+         if(empty($company)){
+         $page_title='Vendor Login';
+        return view('vendor.login',compact('page_title'));
         }
+        }
+       
        
        // dd($view);
         return view($view,$compact);
@@ -1289,7 +1301,7 @@ class BookingController extends Controller
             DB::raw('bookings.comission_amount::text as comission_amount'),
             DB::raw('bookings.is_paid::text as is_paid'),
             DB::raw('bookings.created_at::text as created_at'),
-        ])->where('admin_response','approved')->where('bookings.status','customer_accepted');
+        ])->where('admin_response','approved')->where('bookings.status','customer_accepted')->where('bookings.is_paid','yes');
         
         $user = Auth::user();
         if ($user && $user->company) {

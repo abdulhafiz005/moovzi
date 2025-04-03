@@ -58,3 +58,7 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/front/layout.blade.php on line 82
+[03-Apr-2025 05:01:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/resources/views/front/company_create.blade.php:334
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/front/company_create.blade.php on line 334

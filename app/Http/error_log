@@ -34,3 +34,7 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Kernel.php on line 7
+[03-Apr-2025 04:56:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Kernel" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Kernel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Kernel.php on line 7

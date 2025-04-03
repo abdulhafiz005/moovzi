@@ -305,7 +305,7 @@ class CompaniesController extends Controller
             ->where('bookings.admin_response','approved')->where('bookings.status','!=','delivered')])
         ->addSelect(['total_delivered_requests' => Booking::selectRaw('count(*) as total_delivered_requests')
             ->whereColumn('companies.user_id', 'bookings.company_id')
-            ->where('bookings.admin_response','approved')->where('bookings.status','=','delivered')])->orderBy('users.id','DESC');
+            ->where('bookings.admin_response','approved')->where('bookings.status','=','customer_accepted')->where('bookings.is_paid','=','yes')])->orderBy('users.id','DESC');
          return DataTables::of($sqlBuilder)
         ->editColumn('created_at',function($data){
             return (new Carbon($data['created_at']))->format('d/m/y H:i A');
@@ -445,8 +445,8 @@ class CompaniesController extends Controller
 
                     if(get_user_permission('company','v')){
                         $html.='<a class="dropdown-item"
-                            href="'.route('company.bookings',['id'=>encrypt($data['id']), 'status' => 'progress']).'"><i
-                                class="bx bxs-truck"></i> Delivered Requests  ('.$data['total_inprogress_requests'].')</a>';
+                            href="'.route('company.bookings',['id'=>encrypt($data['id']), 'status' => 'delivered']).'"><i
+                                class="bx bxs-truck"></i> Delivered Requests  ('.$data['total_delivered_requests'].')</a>';
                     }
 
                     
@@ -696,7 +696,7 @@ class CompaniesController extends Controller
                 'bookings.created_at as created_at',
             ])->where('admin_response','approved')
             ->addSelect(['total_companies' => CompanyCategory::selectRaw('count(*) as total_categories')
-            ->whereColumn('categories.id', 'company_categories.category_id')])->where('bookings.status',$status)->where('bookings.company_id',$id)->orderBy('bookings.id','DESC');//
+            ->whereColumn('categories.id', 'company_categories.category_id')])->where('bookings.status','customer_accepted')->where('bookings.is_paid','yes')->where('bookings.company_id',$id)->orderBy('bookings.id','DESC');//
         }
 
         
@@ -719,7 +719,7 @@ class CompaniesController extends Controller
     ->editColumn('category_name', function ($data) {
         $html = '';
         $html .= '<b>' . $data['category_name'] . '</b>';
-        $html .= '<br><small> Total Companies (' . $data['total_companies'] . ') </small>';
+       
         return $html;
     })
     ->addColumn('action', function ($data) {

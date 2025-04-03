@@ -244,7 +244,7 @@ class CustomerController extends Controller
                 ->where('bookings.admin_response', 'approved')->where('bookings.status', '!=', 'delivered')])
             ->addSelect(['total_delivered_requests' => Booking::selectRaw('count(*) as total_delivered_requests')
                 ->whereColumn('users.id', 'bookings.sender_id')
-                ->where('bookings.admin_response', 'approved')->where('bookings.status', '=', 'delivered')])->orderBy('users.id','DESC');;
+                ->where('bookings.admin_response', 'approved')->where('bookings.status','=','customer_accepted')->where('bookings.is_paid','=','yes')])->orderBy('users.id','DESC');;
         return DataTables::of($sqlBuilder)
         ->editColumn('created_at', function ($data) {
             return (new Carbon($data['created_at']))->format('d/m/y H:i A');
@@ -733,7 +733,7 @@ class CustomerController extends Controller
                 'bookings.comission_amount as comission_amount',
                 'bookings.is_paid as is_paid',
                 'bookings.created_at as created_at',
-            ])->where('admin_response', 'approved')->where('bookings.status', 'delivered')->where('bookings.sender_id', $id)->orderBy('bookings.id', 'DESC'); //
+            ])->where('admin_response', 'approved')->where('bookings.status','=','customer_accepted')->where('bookings.is_paid','=','yes')->where('bookings.sender_id', $id)->orderBy('bookings.id', 'DESC'); //
         }
 
         return DataTables::of($sqlBuilder)
@@ -755,7 +755,6 @@ class CustomerController extends Controller
     ->editColumn('category_name', function ($data) {
         $html = '';
         $html .= '<b>' . $data['category_name'] . '</b>';
-        $html .= '<br><small> Total Companies (' . $data['total_companies'] . ') </small>';
         return $html;
     })
     ->addColumn('action', function ($data) {
@@ -847,7 +846,7 @@ class CustomerController extends Controller
         ->editColumn('category_name', function ($data) {
             $html = '';
             $html .= '<b>' . $data['category_name'] . '</b>';
-            $html .= '<br><small> Total Companies (' . $data['total_companies'] . ') </small>';
+           
             return $html;
         })
         ->addColumn('action', function ($data) {

@@ -1098,3 +1098,15 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/config/logging.php on line 20
+[02-Apr-2025 18:27:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/services.php on line 18
+[02-Apr-2025 18:43:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/filesystems.php on line 16
+[02-Apr-2025 20:49:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/moovzy1/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/view.php on line 17
