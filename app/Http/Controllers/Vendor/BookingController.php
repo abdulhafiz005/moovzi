@@ -562,7 +562,8 @@ class BookingController extends Controller
             'bookings.created_at as created_at'
         ])
          ->where('admin_response', 'approved')
-        ->where('bookings.status', '!=', 'delivered')
+         ->where('bookings.created_at', '>', $user->created_at)
+        ->where('bookings.status', '!=', 'customer_accepted')
         ->join('users as customers', 'customers.id', '=', 'bookings.sender_id')
             ->join('categories', 'categories.id', '=', 'bookings.category_id')
         ->leftJoin('users as companies', 'companies.id', '=', 'bookings.company_id');
@@ -605,11 +606,11 @@ class BookingController extends Controller
         ->editColumn('is_paid', function ($data) {
             $status = '';
             $status_color = '';
-            if($data['booking_status'] != 'customer_accepted'){
+            if($data['is_paid']=='yes'){
                 $status = 'UNPAID';
                 $status_color = 'danger';
             }
-            else if($data['booking_status'] == 'customer_accepted'){
+            else {
                 $status = 'PAID';
                 $status_color = 'info';
             }
@@ -1340,11 +1341,11 @@ class BookingController extends Controller
         })->editColumn('is_paid', function ($data) {
             $status = '';
             $status_color = '';
-            if($data['booking_status'] != 'customer_accepted'){
+            if($data['is_paid']=='yes'){
                 $status = 'UNPAID';
                 $status_color = 'danger';
             }
-            else if($data['booking_status'] == 'customer_accepted'){
+            else {
                 $status = 'PAID';
                 $status_color = 'info';
             }
