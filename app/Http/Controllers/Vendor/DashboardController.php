@@ -44,6 +44,7 @@ class DashboardController extends Controller
         ->where('bookings.status', '=', 'customer_accepted')
         ->where('bookings.company_id', $user->id)
         ->where('bookings.created_at', '>', $user->created_at)
+        ->where('bookings.is_paid', '!=', 'yes')
         ->count();
 
         $Completed = DB::table('bookings')
