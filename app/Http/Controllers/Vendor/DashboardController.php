@@ -24,6 +24,7 @@ class DashboardController extends Controller
         
         $companyCategories = $user->company->categories->pluck('id')->toArray();
         $bookings = DB::table('bookings')
+            ->where('bookings.created_at', '>', $user->created_at)
             ->whereIn('bookings.category_id', $companyCategories)
             ->get();
 
