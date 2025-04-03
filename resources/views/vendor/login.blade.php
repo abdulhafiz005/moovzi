@@ -282,8 +282,7 @@
         }
     }
     $(document).on('click', '.main-btn.secondary-btn.btn-hover', function() {
-        alert('here');
-    $(this).closest('.modal').modal('hide');
+        $('.btn-close').trigger('click');
 });
     </script>
 
