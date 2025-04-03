@@ -403,7 +403,7 @@ class BookingController extends Controller
         $booking->is_paid='yes';
         $booking->save();
         if(!empty($company->stripe_customer_id)){
-        $balance= $booking->total_amount;
+        $balance= $booking->comission_amount;
         \Stripe\Stripe::setApiKey(env('STRIPE_SECRET'));
         $charge = \Stripe\Charge::create([
             'amount' => ceil($balance) * 100, // Amount in cents
