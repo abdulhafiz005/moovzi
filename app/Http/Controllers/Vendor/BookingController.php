@@ -685,6 +685,7 @@ class BookingController extends Controller
             return $html;
         })
          ->addColumn('action', function ($data) {
+            $booking_qoute = BookingQoute::where('booking_id',$data['id'])->where('company_id', $user->id)->first();
             $html = '<div class="dropdown custom-dropdown">
                 <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink7"
                     data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
@@ -695,9 +696,19 @@ class BookingController extends Controller
                 $html .= '<a class="dropdown-item"
                         href="' . route('vendor.bookings.view', ['id' => encrypt($data['id'])]) . '"><i
                             class="bx bx-show"></i> View</a>';
-                $html .= '<a class="dropdown-item"
-                            href="' . route('vendor.booking.sendquote', ['id' => encrypt($data['id']), 'type'=>'Companies']) . '">
-                            <i class="fa-solid fa-sack-dollar"></i> Send Quote</a>';
+                if(empty($booking_qoute)){ 
+                    if($data['booking_status'] != 'customer_accepted'){         
+                    $html .= '<a class="dropdown-item"
+                                href="' . route('vendor.booking.sendquote', ['id' => encrypt($data['id']), 'type'=>'Companies']) . '"><i
+                            class="bx bxs-dollar"></i> Send Quote</a>';
+                        }
+                   
+                    }
+                    else{
+                          $html .= '<a class="dropdown-item"
+                                href="#"><i
+                            class="bx bxs-dollar"></i>Quote Amount ('.$booking_qoute->price.')</a>';
+                    }
                 $html .= '<a class="dropdown-item"
                             href="' . route('vendor.booking.qoutes', ['id' => encrypt($data['id']), 'type'=>'Companies']) . '"><i
                         class="bx bxs-truck"></i> Company Quotes</a>';
