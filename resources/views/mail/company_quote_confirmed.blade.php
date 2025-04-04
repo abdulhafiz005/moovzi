@@ -54,11 +54,11 @@
                                                                     <tbody>
                                                                         <tr>
                                                                             <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Booking ID:</td>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">AED {{$booking->booking_number}}</td>
+                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">{{$booking->booking_number}}</td>
                                                                         </tr>
                                                                         <tr>
                                                                             <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Quote Amount:</td>
-                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">{{ $booking->qouted_amount}}</td>
+                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">AED {{ $booking->qouted_amount}}</td>
                                                                         </tr>
                                                                         
 
