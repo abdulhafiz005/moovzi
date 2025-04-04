@@ -685,6 +685,7 @@ class BookingController extends Controller
             return $html;
         })
          ->addColumn('action', function ($data) {
+            $user = Auth::user();
             $booking_qoute = BookingQoute::where('booking_id',$data['id'])->where('company_id', $user->id)->first();
             $html = '<div class="dropdown custom-dropdown">
                 <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink7"
