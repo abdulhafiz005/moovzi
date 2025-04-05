@@ -25,3 +25,13 @@ Route::match(['get', 'post'], 'bookings/get_earning_list/{from?}/{to?}', 'Vendor
 //Vendor
 Route::get('profile','Vendor\CompaniesController@create')->name('vendor.profile.edit')->middleware('vendor.auth');
 Route::post('profile/submit','Vendor\CompaniesController@submit')->name('vendor.profile.submit')->middleware('vendor.auth');
+
+
+Route::get("user_cards", "Vendor\UserCardController@index")->name('user_cards.list')->middleware('vendor.auth');
+Route::post("user_cards/getdeligateList", "Vendor\UserCardController@getcategoryList")->name('getuser_cards')->middleware('vendor.auth');
+Route::get("user_cards/create", "Vendor\UserCardController@create")->name('user_cards.create')->middleware('vendor.auth');
+Route::post("categories/change_status", "Vendor\UserCardController@change_status")->name('categories.change_status')->middleware('vendor.auth');
+Route::get("user_cards/edit/{id}", "Vendor\UserCardController@edit")->name('user_cards.edit')->middleware('vendor.auth');
+Route::get("user_cards/delete/{id}", "Vendor\UserCardController@destroy")->name('user_cards.destroy')->middleware('vendor.auth');
+Route::get("user_cards/make_default/{id}", "Vendor\UserCardController@destroy")->name('user_cards.make_default')->middleware('vendor.auth');
+Route::post("save_user_cards", "Vendor\UserCardController@store")->name('user_cards.store')->middleware('vendor.auth');
