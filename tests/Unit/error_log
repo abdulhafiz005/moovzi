@@ -34,3 +34,7 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/tests/Unit/ExampleTest.php on line 7
+[03-Apr-2025 21:20:06 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/Unit/ExampleTest.php on line 7

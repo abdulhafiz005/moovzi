@@ -155,3 +155,4 @@ Stack trace:
 #12 /home/dxbitprojects/public_html/moovzy1/public/index.php(49): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
 #13 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/vendor/laravel/framework/src/Illuminate/Routing/Router.php on line 1028
+[05-Apr-2025 21:59:48 Asia/Dubai] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Vendor\UserCardController::destroy() in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/UserCardController.php on line 125

@@ -1,0 +1,4 @@
+[05-Apr-2025 03:44:11 UTC] PHP Warning:  Undefined variable $faq in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 27
+[05-Apr-2025 03:44:11 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 27
+[05-Apr-2025 03:44:11 UTC] PHP Warning:  Undefined variable $faq in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 28
+[05-Apr-2025 03:44:11 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 28

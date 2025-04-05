@@ -62,3 +62,15 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/front/company_create.blade.php on line 334
+[04-Apr-2025 08:20:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/resources/views/front/company_create.blade.php:343
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/front/company_create.blade.php on line 343
+[04-Apr-2025 19:11:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Models\ContactusSetting" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/front/layout.blade.php:82
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/front/layout.blade.php on line 82
+[04-Apr-2025 20:40:28 UTC] PHP Fatal error:  Uncaught Error: Class "App\Models\AboutusPageSetting" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/front/home.blade.php:105
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/front/home.blade.php on line 105

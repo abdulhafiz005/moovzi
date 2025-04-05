@@ -1110,3 +1110,7 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/config/view.php on line 17
+[05-Apr-2025 05:28:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/hashing.php on line 32

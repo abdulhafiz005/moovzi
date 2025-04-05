@@ -18,7 +18,7 @@ class UserCardController extends Controller
     public function index(REQUEST $request) {
         $user = Auth::user();
         $page_heading = "User Cards";
-        $list = UserCard::orderBy('created_at','desc')->where('users_id',$user->id)->get();
+        $list = UserCard::orderBy('created_at','desc')->where('user_id',$user->id)->get();
         $mode="List";
         return view('vendor.user_cards.list',compact('page_heading','mode','list'));
     }
@@ -44,12 +44,10 @@ class UserCardController extends Controller
         $redirectUrl = '';
 
         $rules = [
-            'name' => 'required',
+            'stripeToken'=>'required',
+            'last4'=>'required',
         ];
 
-        if($request->id == null || $request->id == ''){
-            $rules['image'] = 'required';
-        }
         $all = $request->all();
                 
         $validator = Validator::make($request->all(), $rules);
@@ -60,39 +58,25 @@ class UserCardController extends Controller
         } else {
             $input = $request->all();
 
-            $check_exist = UserCard::where(['name' => $request->name])->where('id', '!=', $request->id)->get()->toArray();
-            if (empty($check_exist)) {
-                $ins = [
-                    'name' => $request->name,
-                    'updated_at' => gmdate('Y-m-d H:i:s'),
-                    'status' => $request->status,
-                ];
-
-                if($request->file("image")){
-                    $response = image_upload($request,'banner_images','image');
-                    if($response['status']){
-                        $ins['image'] = $response['link'];
-                    }
-                }
-
-                if ($request->id != "") {
-                    $category = Webbanner::find($request->id);
-                    $category->update($ins);
+            $user_card = new UserCard();
+            
+            $user = Auth::user();
+             $user_card->user_id=$user->id;
+             $user_card->stripe_customer_id=$request->stripeToken;
+             $user_card->card_number='xxxxxxxxxxxx'.$request->last4;
+             $list = UserCard::orderBy('created_at','desc')->where('user_id',$user->id)->first();
+              
+             $user_card->is_default=($list )?'0':'1';
+             $user_card->save();
+             
+             if(empty($list)){
+              $user->stripe_customer_id=$user_card->stripe_customer_id;
+              $user->save();
+             }
+        
 
                     $status = "1";
-                    $message = "Web Banner updated succesfully";
-                } else {
-                    $ins['created_at'] = gmdate('Y-m-d H:i:s');
-                    $category = Webbanner::create($ins);
-
-                    $status = "1";
-                    $message = "Web Banner added successfully";
-                }
-            } else {
-                $status = "0";
-                $message = "Banner Name should be unique";
-                $errors['name'] = $request->name . " already added";
-            }
+                    $message = "Card added successfully";
 
         }
         echo json_encode(['status' => $status, 'message' => $message, 'errors' => $errors]);
@@ -125,9 +109,37 @@ class UserCardController extends Controller
         $message = "";
         $o_data = [];
         $id = decrypt($id);
-        $category = Webbanner::find($id);
+        $category = UserCard::find($id);
         if ($category) {
             $category->delete();
+             $status = "1";
+            $message = "User Card removed successfully";
+        } else {
+            $message = "Sorry!.. You cant do this?";
+        }
+
+        return redirect()->back();
+
+    }
+    
+    public function make_default($id)
+    {
+
+        $status = "0";
+        $message = "";
+        $o_data = [];
+        $id = decrypt($id);
+        
+        $user = Auth::user();
+        UserCard::where('user_id', $user->id)->update(['is_default' => 0]);
+        $user_card = UserCard::find($id);
+        if ($user_card) {
+             $user_card->is_default='1';
+             $user_card->save();
+            
+              $user->stripe_customer_id=$user_card->stripe_customer_id;
+              $user->save();
+             
              $status = "1";
             $message = "WebBanner removed successfully";
         } else {

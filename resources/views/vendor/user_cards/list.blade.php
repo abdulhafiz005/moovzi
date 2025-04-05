@@ -1,4 +1,4 @@
-@extends("admin.template.layout")
+@extends("vendor.template.layout")
 
 @section('content')
 <div class="container-xxl flex-grow-1 container-p-y">
@@ -7,9 +7,9 @@
               <div class="card">
                 <div class="card-header d-flex justify-content-between align-items-center">
                     <h5 class="mb-0">{{$mode ?? $page_heading}}</h5>
-                    @if(get_user_permission('categories','c'))
+                    
                     <a href="{{route('user_cards.create')}}" class="main-btn primary-btn btn-hover btn-sm"><i class='bx bx-plus'></i> Create</a>
-                    @endif
+                   
                   </div>
                 <div class="card-body">
                   <div class="card-datatable text-nowrap">
@@ -19,7 +19,6 @@
                           <tr>
                               <th>#</th>
                               <th>Card Number</th>
-                              <th>Image</th>
                               <th>Created Date</th>
                               <th>Action</th>
                           </tr>
@@ -32,17 +31,19 @@
                              
                               <td>{{ $user_card->created_at->format('d M Y') }}</td>
                               <td>
+                                   @if($user_card->is_default!=1)
                                   <form action="{{ route('user_cards.destroy', ['id' => encrypt($user_card->id)]) }}" method="POST" style="display:inline;">
                                       @csrf
                                       @method('GET')
                                       <button type="submit" class="btn btn-danger btn-sm" onclick="return confirm('Are you sure?')">Delete</button>
                                   </form>
-
+                                   
                                   <form action="{{ route('user_cards.make_default', ['id' => encrypt($user_card->id)]) }}" method="POST" style="display:inline;">
                                     @csrf
                                     @method('GET')
-                                    <button type="submit" class="btn btn-danger btn-sm" onclick="return confirm('Are you sure you want this card make default?')">Delete</button>
+                                    <button type="submit" class="btn btn-danger btn-sm" onclick="return confirm('Are you sure you want this card make default?')">Make Default</button>
                                 </form>
+                                @endif
                               </td>
 
                           </tr>

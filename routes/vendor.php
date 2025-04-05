@@ -33,5 +33,5 @@ Route::get("user_cards/create", "Vendor\UserCardController@create")->name('user_
 Route::post("categories/change_status", "Vendor\UserCardController@change_status")->name('categories.change_status')->middleware('vendor.auth');
 Route::get("user_cards/edit/{id}", "Vendor\UserCardController@edit")->name('user_cards.edit')->middleware('vendor.auth');
 Route::get("user_cards/delete/{id}", "Vendor\UserCardController@destroy")->name('user_cards.destroy')->middleware('vendor.auth');
-Route::get("user_cards/make_default/{id}", "Vendor\UserCardController@destroy")->name('user_cards.make_default')->middleware('vendor.auth');
+Route::get("user_cards/make_default/{id}", "Vendor\UserCardController@make_default")->name('user_cards.make_default')->middleware('vendor.auth');
 Route::post("save_user_cards", "Vendor\UserCardController@store")->name('user_cards.store')->middleware('vendor.auth');

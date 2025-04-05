@@ -1,52 +1,6 @@
-@extends('admin.template.layout')
+@extends("vendor.template.layout")
 @section('header')
-   <style>
-    /* Additional CSS to make it match other form-controls */
-    .custom-form-control{
-            width: 100%;
-            outline: none;
-            border: 1px solid #d1d2e1;
-            border-radius: 5px;
-            padding: 3px 20px;
-            height: 56px;
-            color: var(--primary-color) !important;
-            border-color: #d1d2e1 !important;
-            background-color: #f8f8f8;
-            font-size: 15px;
-            font-weight: 600;
-            /* margin-bottom: 20px; */
-            display: flex;
-            align-items: center;
-        }
-        .StripeElement {
-          box-sizing: border-box;
-          height: calc(2.25rem + 2px);
-          padding: .375rem .75rem;
-          border: 1px solid #ced4da;
-          border-radius: .25rem;
-          background-color: #fff;
-          background-clip: padding-box;
-          box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.075);
-          transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
-        }
-        
-        .StripeElement--focus {
-          color: #495057;
-          background-color: #fff;
-          border-color: #80bdff;
-          outline: 0;
-          box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
-        }
-        
-        .StripeElement--invalid {
-          border-color: #dc3545;
-        }
-        
-        .StripeElement--webkit-autofill {
-          background-color: #fefde5 !important;
-        }
-
-    </style>
+   
 @stop
 @section('content')
     <div class="card mb-5">
@@ -54,7 +8,6 @@
             <div class="col-xs-12">
                 <form method="post" id="admin-form" action="{{ route('user_cards.store') }}" enctype="multipart/form-data"
                     data-parsley-validate="true">
-                    <input type="hidden" name="id" id="cid" value="{{ $id }}">
                     @csrf()
                     <div class="row">
                         <div class="col-lg-12 mb-4">
@@ -162,6 +115,7 @@ card.mount('#card-element');
 
             var parent_tree = $('option:selected', "#parent_id").attr('data-tree');
             formData.append('stripeToken', token);
+            formData.append('last4', result.token.card.last4)
 
             $.ajax({
                 type: "POST",
@@ -205,7 +159,7 @@ card.mount('#card-element');
                     } else {
                         App.alert(res['message'], 'Success!');
                                 setTimeout(function(){
-                                    window.location.href = App.siteUrl('/admin/user_cards');
+                                    window.location.href = App.siteUrl('/vendor/user_cards');
                                 },1500);
                        
                     }

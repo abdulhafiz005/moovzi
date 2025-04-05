@@ -182,6 +182,14 @@
                     <span class="text"> Earnings </span>
                 </a>
             </li>
+            <li class="nav-item @if( in_array(\Route::currentRouteName(),["user_cards.list"])) active @endif">
+                <a href="{{route('user_cards.list')}}">
+                            <span class="icon">
+                            <i class="fa-solid fa-sack-dollar"></i>
+                            </span>
+                    <span class="text">Bank Cards </span>
+                </a>
+            </li>
         </ul>
 
     </nav>
