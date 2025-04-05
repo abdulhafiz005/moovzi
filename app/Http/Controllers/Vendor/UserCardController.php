@@ -17,7 +17,7 @@ class UserCardController extends Controller
     //
     public function index(REQUEST $request) {
         $user = Auth::user();
-        $page_heading = "User Cards";
+        $page_heading = "Bank Cards";
         $list = UserCard::orderBy('created_at','desc')->where('user_id',$user->id)->get();
         $mode="List";
         return view('vendor.user_cards.list',compact('page_heading','mode','list'));
@@ -25,14 +25,15 @@ class UserCardController extends Controller
 
     public function create()
     {
-        $page_heading = "Web Banner Create";
+        $page_heading = "Bank Card Create";
         $mode = "create";
         $id = "";
         $name = "";
         $image = "";
         $status = "1";
         $route_back = route('user_cards.list');
-        return view("vendor.user_cards.create", compact('page_heading', 'mode', 'id', 'name', 'image', 'status','route_back'));
+        $user = Auth::user();
+        return view("vendor.user_cards.create", compact('page_heading', 'mode', 'id', 'name', 'image', 'status','route_back','user'));
     }
 
     public function store(Request $request)
@@ -71,6 +72,7 @@ class UserCardController extends Controller
              
              if(empty($list)){
               $user->stripe_customer_id=$user_card->stripe_customer_id;
+              $user->card_saved=1;
               $user->save();
              }
         
@@ -113,7 +115,7 @@ class UserCardController extends Controller
         if ($category) {
             $category->delete();
              $status = "1";
-            $message = "User Card removed successfully";
+            $message = "Bank Card removed successfully";
         } else {
             $message = "Sorry!.. You cant do this?";
         }

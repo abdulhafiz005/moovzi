@@ -128,19 +128,7 @@
                          <form id="admin_form" method="post" action="{{route('company.fornt.submit')}}" enctype="multipart/form-data">
                     
                         <div class="row">
-                            <div class="col-lg-6 mb-4 ">
-                                <label class="form-label" >Categories</label>
-                                <div class="select2-error">
-                                    <select class=" select2 w-100" name = "categories[]" data-jqv-required="true" multiple >
-                                <option value = "">Select Categories</option>
-                                @foreach(get_categories() as $category)
-                                    <option value = "{{$category->id}}" {{in_array($category->id,$categories)?'selected':''}}>{{$category->name}}</option>
-                                @endforeach
-                            </select>
-                                </div>
-                                  
-                            
-                                </div>
+                           
 
                         <input type = "hidden" name = "account_type" value = "1" id = "account_type">
                         
@@ -187,19 +175,12 @@
 
                         </div>
 
-                             <div class="col-lg-4 mb-4">
+                             <div class="col-lg-6 mb-4">
                                 <label class="form-label">Email</label>
                                 <input type = "email"  name = "email" value = "{{$company_email ?? ''}}" data-jqv-required="true">
                             </div>
-                             <div class="col-lg-4 mb-4">
-                                <label class="form-label">Password</label>
-                                <input type = "password"  name = "password" value = "" id = "password" data-jqv-required="true">
-                            </div>
-                             <div class="col-lg-4 mb-4">
-                                <label class="form-label">Confirm Password</label>
-                                <input type = "password"  name = "confirm_password" value = "" id = "confirm_password" data-jqv-required="true">
-                                <span id='password-message'></span>
-                            </div>
+                            
+                           
                              <div class="col-lg-6 mb-4">
                                         <label class="form-label">Phone</label>
                                  <div class="row row align-items-start">
@@ -216,12 +197,7 @@
                                      </div>
                                  </div>
                             </div>
-                            <div class="col-lg-6 mb-4">
-                                <label class="form-label">Card Details</label>
-                                <div id="card-element"></div>
-                            <div id="card-errors" role="alert"></div>
-                                
-                            </div>
+                           
 
                             <!-- <div class="col-lg-6 mb-4">-->
                             <!--    <label class="form-label">Number</label>-->
@@ -231,17 +207,10 @@
 
                             
 
-                                 <div class="col-lg-4 col-md-6 mb-4">
-                                    
-                                    <label class="form-label">Company Logo <span class="text-danger">*</span></label>
-                                    <input type = "file" value="{{ $logo }}" name = "logo" class = "form-control-plaintext" >
-                                    @if($logo != null)
-                                    <img src = "{{ $logo }}" style="height: 50px; width: 50px">
-                                    @endif
-                                </div>
+                                 
 
 
-                                <div class="col-lg-4 col-md-6 mb-3 company">
+                                <div class="col-lg-6 col-md-6 mb-3 company">
                                     
                                     <label class="form-label">Company License <span class="text-danger">*</span></label>
                                     <input type = "file" name = "company_license" class = "form-control-plaintext" >
@@ -250,39 +219,10 @@
                                     @endif
                                 </div>
 
-                                <div class="col-lg-4 col-md-6 company">
-                                    
-                                    <label class="form-label">Company Banner <span class="text-danger">*</span></label>
-                                    <input type = "file"  name = "banner" class = "form-control-plaintext" >
-                                    @if($banner != null)
-                                    <img src = "{{ $banner }}" style="height: 50px; width: 50px">
-                                    @endif
-                                </div>
                                 
-                                <div class="col-lg-12 mb-4">
-                                    <label class="form-label">About Us</label>
-                                    <textarea placeholder="Message" style="resize: none;" name = "about_us" id="" cols="30" rows="4"></textarea>
-                                    
-                                </div>
-
+                                
                                
 
-                                
-
-                                
-
-                            <div class="col-md-12 mb-4">
-                                <div class="form-group" value = "{{$address ?? ''}}">
-
-                                    <x-elements.map-location  
-                                    addressFieldName="address"
-                                    :lat="$latitude ?? ''"
-                                    :lng="$longitude ?? ''"
-                                    :address="$address ?? ''"
-                                    
-                                    />
-                                </div>
-                            </div>    
 
                             
                             <div class="col-12 text-center">
@@ -340,46 +280,7 @@
     App.initFormView();
    
     let form_in_progress=0;
-    const stripe = Stripe('<?php echo env('STRIPE_KEY'); ?>');
-// const elements = stripe.elements();
-
-// // Create an instance of the card Element
-// const card = elements.create('card');
-
-// // Add an instance of the card Element into the `card-element` div
-// card.mount('#card-element');
-
-const elements = stripe.elements();
     
-// Custom styling for the card element
-const style = {
-  base: {
-    color: '#495057',
-    fontSize: '16px',
-    fontFamily: '"Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
-    fontSmoothing: 'antialiased',
-    '::placeholder': {
-      color: '#6c757d',
-    },
-  },
-  invalid: {
-    color: '#dc3545',
-    iconColor: '#dc3545',
-  },
-};
-
-// Create an instance of the card Element with custom styling
-const card = elements.create('card', {
-  style: style,
-  classes: {
-    base: 'custom-form-control',
-    focus: 'is-focused',
-    invalid: 'is-invalid',
-  }
-});
-
-// Add an instance of the card Element into the `card-element` div
-card.mount('#card-element');
 
     $('body').off('submit', '#admin_form');
     $('body').on('submit', '#admin_form', function(e) {
@@ -411,16 +312,12 @@ card.mount('#card-element');
                 'categories[]':{
                     required:true
                 },
-                // first_name:{
-                //     required:function(){
-                //         return ($('#account_type option:selected').val() == 0 || $('#account_type option:selected').val() == '');
-                //   }
-                // },
-                // last_name:{
-                //     required:function(){
-                //         return ($('#account_type option:selected').val() == 0 || $('#account_type option:selected').val() == '');
-                //     }
-                // },
+                first_name:{
+                    required:true,
+                },
+                last_name:{
+                    required:true,
+                },
                 // company_name:{
                 //     required:function(){
                 //         return $('#account_type option:selected').val() == 1;
@@ -433,13 +330,7 @@ card.mount('#card-element');
                     required:true,
                     email:true
                 },
-                password:{
-                    required:true,
-                },
-                confirm_password:{
-                    required:true,
-                    equalTo:"#password"
-                },
+               
                 dial_code:{
                     required:true
                 },
@@ -461,15 +352,8 @@ card.mount('#card-element');
                 company_license:{
                     required:true  
                 },
-                logo:{
-                    required:true  
-                },
-                banner:{
-                    required:true  
-                },
-                about_us:{
-                    required:true  
-                },
+                
+               
                 admin_share:{
                     required:true  
                 },
@@ -567,18 +451,10 @@ card.mount('#card-element');
 
 
             form_in_progress = 1;
-            stripe.createToken(card).then(function(result) {
-        if (result.error) {
-            // Inform the user if there was an error
-            var errorElement = document.getElementById('card-errors');
-            errorElement.textContent = result.error.message;
-            $form.find('button[type="submit"]').prop('disabled', false);
-        } else {
-            // Send the token to your server
-            var token = result.token.id;
+           
+            
             // Append the token to the form data
             var formData = new FormData($form[0]);
-            formData.append('stripeToken', token);
             $.ajax({
                 type: "POST",
                 enctype: 'multipart/form-data',
@@ -635,8 +511,8 @@ card.mount('#card-element');
                     App.alert( "Network error please try again", 'Oops!','error');
                 }
             });
-        }
-    });
+        
+   
         });
     });
 

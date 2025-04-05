@@ -6,6 +6,9 @@
     <div class="card mb-5">
         <div class="card-body">
             <div class="col-xs-12">
+                @if($user->card_saved==0)
+                <div class="alert alert-danger">Please save your card details</div>
+                @endif
                 <form method="post" id="admin-form" action="{{ route('user_cards.store') }}" enctype="multipart/form-data"
                     data-parsley-validate="true">
                     @csrf()

@@ -77,6 +77,7 @@ class CompaniesController extends Controller
             $is_approved = $company->company->is_approved;
             $admin_share = $company->company->admin_share;
             $company_share = $company->company->company_share;
+            $password_sent=$company->password_sent;
             if(count($categories) > 0){
                 $categories = $categories->toArray();
             }
@@ -87,7 +88,7 @@ class CompaniesController extends Controller
         $site_modules = config('crud.site_modules');
         $operations   = config('crud.operations');
         $route_back = route('company.list');
-        return view('admin.company.create',compact('mode', 'page_heading','company_license','id','company_name','first_name','last_name','account_type','company_status','logo','banner','about_us','operations','site_modules','address','latitude','longitude','company_email','dial_code','company_email','phone','categories','is_approved','admin_share','company_share','route_back'));
+        return view('admin.company.create',compact('password_sent','mode', 'page_heading','company_license','id','company_name','first_name','last_name','account_type','company_status','logo','banner','about_us','operations','site_modules','address','latitude','longitude','company_email','dial_code','company_email','phone','categories','is_approved','admin_share','company_share','route_back'));
 
     }
 
@@ -126,19 +127,19 @@ class CompaniesController extends Controller
                         ];
                     }else{
                         $rules = [
-                            'categories'   => 'required',
                             'account_type' => 'required',
                             'company_name' => 'required',
                             'email' => 'required|unique:users,email,'.$id,
                             'dial_code' => 'required',
                             'phone' => 'required|unique:users,phone,'.$id,
-                            'address' => 'required',
-                            'latitude' => 'required',
-                            'longitude' => 'required',
-                            'about_us' => 'required',
+                            
                         ];
                     }
-
+                    
+                     $user = User::find($id);
+                      if($user->password_sent==0){
+                          $rules['password'] = 'required';
+                      }
                     $validator = Validator::make($request->all(),$rules);
             
                     if ($validator->fails()) {
@@ -167,7 +168,16 @@ class CompaniesController extends Controller
                             $user->save();
 
                             if(!empty($user)){
-                            
+                               
+                                if($user->password_sent==0){
+                                $link = url('portal');
+                                $password=$request->password;
+                                $mailbody =  view("mail.registration_password_successful",compact('user','password','link'));
+                                $res = send_email($user->email,'Your Password Set Successfully!!',$mailbody);
+                                $user->password_sent=1;
+                                $user->save();
+                                }
+                                
                                 $company   = Company::where('user_id',$id)->first();
                                 $company->name    = $request->company_name;
                                 $company->first_name    = $request->first_name;
@@ -234,6 +244,14 @@ class CompaniesController extends Controller
                             $user->save();
 
                             if(!empty($user)){
+                                 if($user->password_sent==0){
+                                $link = url('portal');
+                                $password=$request->password;
+                                $mailbody =  view("mail.registration_password_successful",compact('user','password','link'));
+                                $res = send_email($user->email,'Your Password Set Successfully!!',$mailbody);
+                                $user->password_sent=1;
+                                $user->save();
+                                }
                                 $company   = Company::where('user_id',$id)->first();
                                 $company->name    = $request->company_name;
                                 $company->first_name    = $request->first_name;
@@ -246,6 +264,7 @@ class CompaniesController extends Controller
                                 $company->save();     
 
                                 $selectedCategories = $request->categories;
+                                if(!empty($selectedCategories)){
                                 $allCategories = $company->categories->pluck('id');
                                 if(count($allCategories) > 0){
                                     $allCategories = $allCategories->toArray();
@@ -261,6 +280,7 @@ class CompaniesController extends Controller
 
                                 // Remove unselected categories
                                 $company->categories()->detach($unselectedCategories);
+                                }
                             }
 
 
@@ -291,7 +311,8 @@ class CompaniesController extends Controller
             DB::raw('users.status::text as status'),
             DB::raw('users.status::text as status_text'),
             DB::raw('users.created_at::text as created_at'),
-            DB::raw('users.id::text as id')
+            DB::raw('users.id::text as id'),
+             DB::raw('users.profile_completed::text as profile_completed')
         ])->whereNotIn('users.id', function($query) {
             $query->select('user_id')
                   ->from('blacklists')
@@ -336,6 +357,19 @@ class CompaniesController extends Controller
             } else {
                 $statusTextHtml = '<div class="ticket disabled">
                 <i class="fas fa-times-circle text-danger"></i> Disabled
+                </div>';
+            }
+            return $statusTextHtml;
+            
+        })
+        ->editColumn('profile_completed', function ($data) {
+            $statusTextHtml = '';
+            if ($data["profile_completed"] == '1') {
+                $statusTextHtml = '<div class="ticket active">
+                <i class="fas fa-check-circle text-success"></i>Yes</div>';
+            } else {
+                $statusTextHtml = '<div class="ticket disabled">
+                <i class="fas fa-times-circle text-danger"></i> No
                 </div>';
             }
             return $statusTextHtml;
@@ -461,7 +495,7 @@ class CompaniesController extends Controller
             return $html;
         })
 
-       ->rawColumns(['ratings','status', 'action','status_text'])
+       ->rawColumns(['ratings','status', 'action','status_text','profile_completed'])
         ->make(true);
     }
 

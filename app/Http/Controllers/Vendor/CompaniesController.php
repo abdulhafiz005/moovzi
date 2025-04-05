@@ -49,6 +49,7 @@ class CompaniesController extends Controller
         $permissions= [];
         $is_approved = '';
         $datamain = Settings::find('1');
+        $profile_completed='';
         
         $admin_share = $datamain->service_charge;
         $company_share = '';
@@ -75,6 +76,7 @@ class CompaniesController extends Controller
             $is_approved = $company->company->is_approved;
             $admin_share = $company->company->admin_share;
             $company_share = $company->company->company_share;
+            $profile_completed=$company->profile_completed;
             if(count($categories) > 0){
                 $categories = $categories->toArray();
             }
@@ -84,13 +86,13 @@ class CompaniesController extends Controller
         $site_modules = config('crud.site_modules');
         $operations   = config('crud.operations');
         $route_back = route('vendor.dashboard');
-        return view('vendor.company.create',compact('mode', 'page_heading','company_license','id','company_name','first_name','last_name','account_type','company_status','logo','banner','about_us','operations','site_modules','address','latitude','longitude','company_email','dial_code','company_email','phone','categories','is_approved','admin_share','company_share','route_back'));
+        return view('vendor.company.create',compact('mode','profile_completed', 'page_heading','company_license','id','company_name','first_name','last_name','account_type','company_status','logo','banner','about_us','operations','site_modules','address','latitude','longitude','company_email','dial_code','company_email','phone','categories','is_approved','admin_share','company_share','route_back'));
 
     }
 
 
     public function submit(REQUEST $request){
-        
+      
         $status     = "0";
         $message    = "";
         $o_data     = [];
@@ -135,9 +137,14 @@ class CompaniesController extends Controller
                             'about_us' => 'required',
                         ];
                     }
-
+                    $user = User::find($id);
+                    
+                     if($user->profile_completed=='0'){
+                       $rules['logo']=  'required';
+                       $rules['banner']=  'required';
+                     }
                     $validator = Validator::make($request->all(),$rules);
-            
+                     
                     if ($validator->fails()) {
                         $status = "0";
                         $message = "Validation error occured";
@@ -161,6 +168,7 @@ class CompaniesController extends Controller
                             $user->address = $request->address;
                             $user->latitude = $request->latitude;
                             $user->longitude = $request->longitude;
+                            $user->profile_completed=1;
                             $user->save();
 
                             if(!empty($user)){

@@ -26,6 +26,7 @@
                                 <th class="pt-0" data-colname="phone">Phone</th>
                                 <th class="pt-0" data-colname="status">Status</th>
                                 <th class="pt-0" data-colname="status_text">Status</th>
+                                <th class="pt-0" data-colname="profile_completed">Profile Completed</th>
                                 <th class="pt-0" data-colname="created_at">Created on</th>
                                 <th class="pt-0" data-colname="action">Action</th>
                             </tr>

@@ -166,30 +166,23 @@ class HomeController extends Controller
                     if($request->account_type == '0'){
             
                         $rules = [
-                            'categories'   => 'required',
                             'account_type' => 'required',
                             'first_name' => 'required',
                             'last_name' => 'required',
                             'email' => 'required|unique:users,email,'.$id,
                             'dial_code' => 'required',
                             'phone' => 'required|unique:users,phone,'.$id,
-                            'address' => 'required',
-                            'latitude' => 'required',
-                            'longitude' => 'required',
-                            'about_us' => 'required',
+                            
                         ];
                     }else{
                         $rules = [
-                            'categories'   => 'required',
                             'account_type' => 'required',
                             'company_name' => 'required',
                             'email' => 'required|unique:users,email,'.$id,
                             'dial_code' => 'required',
                             'phone' => 'required|unique:users,phone,'.$id,
                             'address' => 'required',
-                            'latitude' => 'required',
-                            'longitude' => 'required',
-                            'about_us' => 'required',
+                            
                         ];
                     }
 
@@ -328,7 +321,6 @@ class HomeController extends Controller
                     if($request->account_type == '0'){
                        
                         $rules = [
-                            'categories'   => 'required',
                             'account_type' => 'required',
                             'first_name' => 'required',
                             'last_name' => 'required',
@@ -336,32 +328,19 @@ class HomeController extends Controller
                             'password'  => 'required',
                             'dial_code' => 'required',
                             'phone'     => 'required|unique:users',
-                            'address' => 'required',
-                            'latitude' => 'required',
-                            'longitude' => 'required',
-                            'about_us' => 'required',
-                            'stripeToken'=>'required',
                             
                         ];
 
                     }else{
 
                         $rules = [
-                            'categories'   => 'required',
+                            
                             'account_type' => 'required',
                             'company_name' => 'required',
                             'email'     => 'required|unique:users',
-                            'password'  => 'required',
                             'dial_code' => 'required',
                             'phone'     => 'required|unique:users',
-                            'logo' => 'required',
-                            'banner' => 'required',
                             'company_license' => 'required',
-                            'address' => 'required',
-                            'latitude' => 'required',
-                            'longitude' => 'required',
-                            'about_us' => 'required',
-                            'stripeToken'=>'required',
                         ];
                     }
 
@@ -373,7 +352,7 @@ class HomeController extends Controller
                         $errors = $validator->messages();
                     }
                     else {
-                        Stripe::setApiKey(env('STRIPE_SECRET'));
+                       
                         
                         $user = new User();
                         $user->name = $request->company_name ?? ($request->first_name." ".$request->last_name);
@@ -385,25 +364,19 @@ class HomeController extends Controller
                         $user->role_id = 4;
                         $user->email_verified_at = Carbon::now();
                         $user->status ='inactive';
-                        $user->address = $request->address;
-                        $user->latitude = $request->latitude;
-                        $user->longitude = $request->longitude;
+                        $user->card_saved = '0';
+                        $user->profile_completed = '0';
+                        $user->password_sent = '0';
                         $user->save();
 
-                        // Create a Customer:
-                        $customer = \Stripe\Customer::create([
-                            'email' => $user->email,
-                            'source' => $request->stripeToken,
-                        ]);
                         
-                        // Save the customer ID and other details to your database
-                        $customerId = $customer->id;
+                        
+                        
                         
                         
 
                         if(!empty($user)){
-                            $user->stripe_customer_id=$customerId;
-                            $user->save();
+                           
                             $company   = new Company();
                             $company->name    = $request->company_name;
                             $company->first_name    = $request->first_name;
@@ -440,12 +413,15 @@ class HomeController extends Controller
                             }
 
                             $company->save();
+                            
+                            if(!empty($request->categories)){
 
                             $selectedCategories = $request->categories;
                            
                             $selectedCategories = array_filter($request->categories);
 
                             $company->categories()->sync($selectedCategories);
+                            }
                             $status = "1";
                             $msg = "Successfully verified";
                 

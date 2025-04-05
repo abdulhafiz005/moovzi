@@ -11,6 +11,9 @@
                     <h5 class="mb-0"> {{$page_heading." ".$mode}}</h5>
 
                 </div>
+                @if($profile_completed==0)
+                <div class="alert alert-danger">Please complete your profile</div>
+                @endif
                 <form id="admin_form" method="post" action="{{route('vendor.profile.submit')}}" enctype="multipart/form-data">
                     <div class="card-body">
                         <div class="row">
@@ -182,7 +185,7 @@
                                     <label class="form-label">Company Logo <span class="text-danger">*</span></label>
                                     <input type = "file" value="{{ $logo }}" name = "logo" class = "form-control-plaintext" >
                                     @if($logo != null)
-                                    <img src = "{{ $logo }}" style="height: 50px; width: 50px">
+                                    <a href="{{ $logo }}" target="_blank">Check Logo</a>
                                     @endif
                                 </div>
 
@@ -192,7 +195,8 @@
                                     <label class="form-label">Company License <span class="text-danger">*</span></label>
                                     <input type = "file" name = "company_license" class = "form-control-plaintext" >
                                     @if($company_license != null)
-                                    <img src = "{{ $company_license}}" style="height: 50px; width: 50px">
+                                    <a href="{{ $company_license }}" target="_blank"> Check Company License</a>
+                                   
                                     @endif
                                 </div>
 
@@ -201,7 +205,8 @@
                                     <label class="form-label">Company Banner <span class="text-danger">*</span></label>
                                     <input type = "file"  name = "banner" class = "form-control-plaintext" >
                                     @if($banner != null)
-                                    <img src = "{{ $banner }}" style="height: 50px; width: 50px">
+                                   
+                                     <a href="{{ $banner }}" target="_blank">Check Banner</a>
                                     @endif
                                 </div>
                                 

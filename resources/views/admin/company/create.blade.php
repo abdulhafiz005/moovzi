@@ -11,6 +11,10 @@
                     <h5 class="mb-0"> {{$page_heading." ".$mode}}</h5>
 
                 </div>
+                @if($password_sent==0)
+                
+                <div class="alert alert-danger">Password for the company is not set</div>
+                @endif
                 <form id="admin_form" method="post" action="{{route('company.submit')}}" enctype="multipart/form-data">
                     <div class="card-body">
                         <div class="row">
@@ -177,12 +181,12 @@
                                 
                             </div>
 
-                                <div class="col-md-6 company">
+                               <div class="col-md-6 company">
                                     
                                     <label class="form-label">Company Logo <span class="text-danger">*</span></label>
                                     <input type = "file" value="{{ $logo }}" name = "logo" class = "form-control-plaintext" >
                                     @if($logo != null)
-                                    <img src = "{{ $logo }}" style="height: 50px; width: 50px">
+                                    <a href="{{ $logo }}" target="_blank">Check Logo</a>
                                     @endif
                                 </div>
 
@@ -192,7 +196,8 @@
                                     <label class="form-label">Company License <span class="text-danger">*</span></label>
                                     <input type = "file" name = "company_license" class = "form-control-plaintext" >
                                     @if($company_license != null)
-                                    <img src = "{{ $company_license}}" style="height: 50px; width: 50px">
+                                    <a href="{{ $company_license }}" target="_blank"> Check Company License</a>
+                                   
                                     @endif
                                 </div>
 
@@ -201,7 +206,8 @@
                                     <label class="form-label">Company Banner <span class="text-danger">*</span></label>
                                     <input type = "file"  name = "banner" class = "form-control-plaintext" >
                                     @if($banner != null)
-                                    <img src = "{{ $banner }}" style="height: 50px; width: 50px">
+                                   
+                                     <a href="{{ $banner }}" target="_blank">Check Banner</a>
                                     @endif
                                 </div>
                                 
@@ -304,9 +310,7 @@
                 account_type:{
                     required:true
                 },
-                'categories[]':{
-                    required:true
-                },
+                
                 // first_name:{
                 //     required:function(){
                 //         return ($('#account_type option:selected').val() == 0 || $('#account_type option:selected').val() == '');
@@ -356,15 +360,8 @@
                 company_license:{
                     required:true  
                 },
-                logo:{
-                    required:true  
-                },
-                banner:{
-                    required:true  
-                },
-                about_us:{
-                    required:true  
-                },
+                
+                
                 admin_share:{
                     required:true  
                 },
@@ -386,9 +383,7 @@
                 account_type:{
                     required:true
                 },
-                'categories[]':{
-                    required:true
-                },
+               
                 // first_name:{
                 //     required:function(){
                 //         return ($('#account_type option:selected').val() == 0 || $('#account_type option:selected').val() == '');
@@ -420,9 +415,7 @@
                 phone:{
                     required:true
                 },
-                about_us:{
-                    required:true  
-                },
+                
                 admin_share:{
                     required:true  
                 },
