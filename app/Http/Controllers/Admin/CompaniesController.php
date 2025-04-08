@@ -173,7 +173,7 @@ class CompaniesController extends Controller
                                 $link = url('portal');
                                 $password=$request->password;
                                 $mailbody =  view("mail.registration_password_successful",compact('user','password','link'));
-                                $res = send_email($user->email,'Your Password Set Successfully!!',$mailbody);
+                                $res = send_email($user->email,'Welcome to MOOVZY - your account is approved. !!',$mailbody);
                                 $user->password_sent=1;
                                 $user->save();
                                 }

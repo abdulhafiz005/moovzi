@@ -21,7 +21,7 @@
                                                                 <td style="width: 75%;" align="center">
                                                                     <img src="{{ asset('') }}admin-assets/assets/img/logo.png" alt="" style="max-width: 190px; margin-bottom: 0px;" />
 
-                                                                    <h1 style="color: #000; font-size: 25px; line-height: 26px; margin: 30px 0 0 0;">Your Password Set Successfully!!</h1>
+                                                                    <h1 style="color: #000; font-size: 25px; line-height: 26px; margin: 30px 0 0 0;">Welcome to MOOVZY - your account is approved. !!</h1>
                                                                 </td>
                                                             </tr>
                                                         </tbody>
@@ -49,13 +49,50 @@
                                                                                         margin-top: 30px;
                                                                                     "
                                                                                 >
-                                                                                    <h4 style="font-weight: 600; font-size: 18px; color: #000;">Dear {{$user->first_name.' '}},</h4>
+                                                                                    <h4 style="font-weight: 600; font-size: 18px; color: #000;">Hi Mover,</h4>
                                                                                     <p style="margin: 0 0 16px; font-size: 14px; line-height: 26px; color: #000; text-align: left;">
-                                                                                        Congratulation! Your Moovzy partner account is successfully created. <br>
-                                                                                        Here is your Password <strong>{{$password}}</strong>  set by admin<br>
-                                                                                        You can now login to the partner panel using your registered email address and password. <br>For any assistance contact Moovzy helpline 04252622 / 052323424 or send email at <span style="color: #2e3280; font-weight: 600">partners@moovzy.com</span>.
-                                                                                    </p>
+                                                                                        Thanks for applying to join MOOVZY - we're excited to have you on board 🎉 <br>
+                                                                                        Your application has been reviewed and approved. You can now login to your Movers dashboard to start receiving job request from customers, submit quotes and grow your business with ease. <br>
+                                                                                        </p>
                                                                                 </div>
+                                                                                <table border="0" cellpadding="20" cellspacing="0" width="100%" >
+                                                                                    <tbody>
+                                                                                        <tr>
+                                                                                            <td colspan="12" style=" padding-top: 0; padding-bottom: 0; "><h4 style="margin-left: 10px;font-weight: 600; font-size: 18px; color: #000; margin: 0; padding: 0; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Your login details</h4></td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td style="font-size: 14px; padding-bottom: 20px">
+                                                                                                <table style="font-size: 14px; width: 100%;">
+                                                                                                    <tbody>
+                                                                                                        <tr>
+                                                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Login email:</td>
+                                                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">{{$user->email}}</td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Temporary password:</td>
+                                                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">{{$password}}</td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;">Login link:</td>
+                                                                                                            <td style="padding: 5px; font-size: 16px; color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;"><?php echo '<a class="dropdown-item"
+                                                                                                                href="' . route('vendor.login') . '"><i
+                                                                                                                    class="bx bx-show"></i> Moovzy Partner Panel </a>'; ?></td>
+                                                                                                        </tr>
+                                                                                                    </tbody>
+                                                                                                </table>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                    </tbody>
+                                                                                </table>
+                                                                            </td>
+                                                                            
+                                                                        </tr>
+                                                                        <tr>
+                                                                            <td>
+                                                                                <h4 style="color:#000;font-size:14px;margin:0px 0px 8px;text-align:left;font-weight:700">What's next</h4>
+                                                                                <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">1. Log in to your dashboard.</p>
+                                                                                <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">2. Complete your profile and payment details</p>
+                                                                                <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">3. Start accepting request from customers</p>
                                                                             </td>
                                                                         </tr>
                                                                         <tr>
