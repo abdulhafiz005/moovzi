@@ -154,6 +154,11 @@ class User extends Authenticatable
         return $this->hasMany(UserRating::class, 'vendor_id','id');
     }
 
+    public function vendor()
+    {
+        return $this->hasOne(self::class, 'vendor_id');
+    }
+
     public function hasPermission($permission)
     {
         return in_array($permission, $this->permissions ?? []);
