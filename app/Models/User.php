@@ -18,7 +18,10 @@ class User extends Authenticatable
      * @var array<int, string>
      */
     protected $fillable = [
+        'vendor_id',
         'name',
+        'first_name',
+        'last_name',
         'email',
         'password',
         'dial_code',
@@ -31,7 +34,8 @@ class User extends Authenticatable
         'user_device_type',
         'user_access_token',
         'firebase_user_key',
-        'status'
+        'status',
+        'permissions'
     ];
 
 
@@ -53,6 +57,7 @@ class User extends Authenticatable
      */
     protected $casts = [
         'email_verified_at' => 'datetime',
+        'permissions' => 'array',
     ];
 
 
@@ -134,7 +139,7 @@ class User extends Authenticatable
     }
 
     public function company(){
-        return $this->hasOne(Company::class,'user_id','id');
+        return $this->hasOne(Company::class, 'user_id', $this->vendor_id ? 'vendor_id' : 'id');
     }
 
     public function blacklist(){
@@ -147,6 +152,11 @@ class User extends Authenticatable
 
     public function vendor_rating() {
         return $this->hasMany(UserRating::class, 'vendor_id','id');
+    }
+
+    public function hasPermission($permission)
+    {
+        return in_array($permission, $this->permissions ?? []);
     }
 }
 

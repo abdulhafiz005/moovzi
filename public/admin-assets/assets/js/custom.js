@@ -344,5 +344,4 @@ function hideDropdown($dropdown, $dropdownmenu, $removeClass) {
 }
 
 
-
 hideDropdown( '.app-dropdown, .message-dropdown, .notification-dropdown', '.app-dropdown .dropdown-menu, .message-dropdown .dropdown-menu, .notification-dropdown .dropdown-menu', 'show' );

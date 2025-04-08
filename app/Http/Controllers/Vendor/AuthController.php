@@ -13,7 +13,7 @@ class AuthController extends Controller
     //
     public function login()
     {
-        if (Auth::check() && (Auth::user()->role_id == '4')) {
+        if (Auth::check() && (Auth::user()->role_id == '4' || Auth::user()->role_id == '5')) {
             return redirect()->route('vendor.dashboard');
         }
         $page_title='Vendor Login';
@@ -29,7 +29,7 @@ class AuthController extends Controller
         // Validate request
         if (Auth::attempt(['email' => $request->email, 'password' => $request->password])) {
            
-            if (Auth::check() && (Auth::user()->role_id == '4')) {
+            if (Auth::check() && (Auth::user()->role_id == '4' || Auth::user()->role_id == '5')) {
                 if(Auth::user()->status !== 'active'){
                     session()->pull("user_id");
         Auth::logout();
