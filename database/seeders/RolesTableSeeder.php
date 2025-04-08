@@ -22,7 +22,7 @@ class RolesTableSeeder extends Seeder
             
             [
                 'id'         => 5,
-                'name'       => 'Vendor',
+                'role'       => 'Vendor',
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ],
