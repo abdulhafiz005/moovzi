@@ -94,3 +94,91 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/AuthController.php on line 11
+[15-Apr-2025 05:45:58 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/CompaniesController.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/CompaniesController.php on line 19
+[15-Apr-2025 11:09:29 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/DashboardController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/DashboardController.php on line 12
+[15-Apr-2025 17:24:31 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/UserController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/UserController.php on line 16
+[15-Apr-2025 21:32:37 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/EarningController.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/EarningController.php on line 27
+[15-Apr-2025 21:47:53 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/UserCardController.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/UserCardController.php on line 15
+[15-Apr-2025 22:52:39 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/AuthController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/AuthController.php on line 11
+[16-Apr-2025 00:18:42 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/BookingController.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/BookingController.php on line 37
+[25-Apr-2025 15:17:53 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/AuthController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/AuthController.php on line 11
+[25-Apr-2025 15:17:57 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/BookingController.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/BookingController.php on line 37
+[25-Apr-2025 15:18:01 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/UserController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/UserController.php on line 16
+[25-Apr-2025 15:18:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/UserCardController.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/UserCardController.php on line 15
+[25-Apr-2025 15:18:17 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/EarningController.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/EarningController.php on line 27
+[25-Apr-2025 15:18:26 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/DashboardController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/DashboardController.php on line 12
+[25-Apr-2025 15:18:30 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/CompaniesController.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/CompaniesController.php on line 19
+[29-Apr-2025 06:53:31 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/EarningController.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/EarningController.php on line 27
+[29-Apr-2025 10:31:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/DashboardController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/DashboardController.php on line 12
+[29-Apr-2025 11:53:26 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/AuthController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/AuthController.php on line 11
+[29-Apr-2025 12:30:22 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/BookingController.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/BookingController.php on line 37
+[29-Apr-2025 18:47:43 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/CompaniesController.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/CompaniesController.php on line 19
+[29-Apr-2025 18:51:08 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/UserCardController.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/UserCardController.php on line 15
+[29-Apr-2025 20:30:44 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/UserController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/UserController.php on line 16
+[06-May-2025 08:08:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/DashboardController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Http/Controllers/Vendor/DashboardController.php on line 12

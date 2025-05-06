@@ -223,7 +223,7 @@
 
                                 <div class="col-md-6 company">
                                     @if($logo != null)
-                                    <img src = "{{ $logo }}" style="height: 50px; width: 50px" data-toggle="modal" data-target="#exampleModalCenter" class = "img-view img-thumbnail" >
+                                    <a href="{{ $logo }}" target="_blank">Check Logo</a>
                                     @endif
                                     <label class="form-label">Company Logo </label>
         
@@ -231,16 +231,18 @@
 
 
                                 <div class="col-md-6 mb-3 company">
-                                    @if($company_license != null)
-                                    <img src = "{{ $company_license}}" style="height: 50px; width: 50px" data-toggle="modal" data-target="#exampleModalCenter" class = "img-view img-thumbnail" >
+                                   @if($company_license != null)
+                                    <a href="{{ $company_license }}" target="_blank"> Check Company License</a>
+                                   
                                     @endif
                                     <label class="form-label">Company License </label>
         
                                 </div>
 
                                 <div class="col-md-6 company">
-                                    @if($banner != null)
-                                    <img src = "{{ $banner }}" style="height: 50px; width: 50px" data-toggle="modal" data-target="#exampleModalCenter" class = "img-view img-thumbnail" >
+                                   @if($banner != null)
+                                   
+                                     <a href="{{ $banner }}" target="_blank">Check Banner</a>
                                     @endif
                                     <label class="form-label">Company Banner </label>
                                    

@@ -7,3 +7,52 @@
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php on line 50
+[22-Apr-2025 15:02:57 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php on line 50
+[22-Apr-2025 15:02:57 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php on line 50
+[22-Apr-2025 19:09:09 UTC] PHP Warning:  Undefined variable $faq in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 27
+[22-Apr-2025 19:09:09 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 27
+[22-Apr-2025 19:09:09 UTC] PHP Warning:  Undefined variable $faq in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 28
+[22-Apr-2025 19:09:09 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 28
+[23-Apr-2025 07:33:49 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php on line 50
+[23-Apr-2025 07:33:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php on line 50
+[23-Apr-2025 19:33:18 UTC] PHP Warning:  Undefined variable $faq in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 27
+[23-Apr-2025 19:33:18 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 27
+[23-Apr-2025 19:33:18 UTC] PHP Warning:  Undefined variable $faq in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 28
+[23-Apr-2025 19:33:18 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 28
+[25-Apr-2025 08:14:53 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php on line 50
+[25-Apr-2025 08:14:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php on line 50
+[25-Apr-2025 15:15:39 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php on line 50
+[25-Apr-2025 15:15:39 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php on line 50
+[25-Apr-2025 15:15:43 UTC] PHP Warning:  Undefined variable $faq in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 27
+[25-Apr-2025 15:15:43 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 27
+[25-Apr-2025 15:15:43 UTC] PHP Warning:  Undefined variable $faq in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 28
+[25-Apr-2025 15:15:43 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 28
+[26-Apr-2025 07:38:17 UTC] PHP Warning:  Undefined variable $faq in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 27
+[26-Apr-2025 07:38:17 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 27
+[26-Apr-2025 07:38:17 UTC] PHP Warning:  Undefined variable $faq in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 28
+[26-Apr-2025 07:38:17 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 28
+[28-Apr-2025 15:43:24 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php on line 50
+[28-Apr-2025 15:43:24 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/list.blade.php on line 50
+[28-Apr-2025 19:42:54 UTC] PHP Warning:  Undefined variable $faq in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 27
+[28-Apr-2025 19:42:54 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 27
+[28-Apr-2025 19:42:54 UTC] PHP Warning:  Undefined variable $faq in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 28
+[28-Apr-2025 19:42:54 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 28
+[06-May-2025 03:45:21 UTC] PHP Warning:  Undefined variable $faq in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 27
+[06-May-2025 03:45:21 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 27
+[06-May-2025 03:45:21 UTC] PHP Warning:  Undefined variable $faq in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 28
+[06-May-2025 03:45:21 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/faq/edit.blade.php on line 28

@@ -176,7 +176,7 @@
                                 <div class="main-menu__right">
                                     <div class="main-menu__right-cart-search">
                                         <div class="main-menu__right-search-box">
-                                            <a href="{{route('company.fornt.create')}}" class="thm-btn search-toggler">For companies</a>
+                                            <a href="{{route('vendor.login')}}" class="thm-btn search-toggler">For companies</a>
                                         </div>
                                     </div>
                                 </div>

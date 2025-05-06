@@ -38,3 +38,23 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/tests/Unit/ExampleTest.php on line 7
+[08-Apr-2025 09:31:17 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/Unit/ExampleTest.php on line 7
+[17-Apr-2025 06:24:44 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/Unit/ExampleTest.php on line 7
+[24-Apr-2025 02:42:08 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/Unit/ExampleTest.php on line 7
+[28-Apr-2025 23:09:39 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/Unit/ExampleTest.php on line 7
+[04-May-2025 21:44:07 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/Unit/ExampleTest.php on line 7

@@ -251,6 +251,46 @@
 <script src="{{ asset('admin-assets/assets/js/app.js') }}"></script>
 <script src="{{ asset('js/app.js') }}"></script>
 <script>
+  $(document).ready(function(){
+    $('input[name="phone"]').on('keydown', function(e) {
+      // Allowed key codes: backspace (8), tab (9), delete (46), enter (13), escape (27),
+      // home (36), end (35), left arrow (37), right arrow (39), up (38), down (40)
+      var allowedKeys = [8, 9, 13, 27, 35, 36, 37, 38, 39, 40, 46];
+      // Allow: Ctrl+A / Command+A
+      if ((e.keyCode == 65 && (e.ctrlKey === true || e.metaKey === true))) {
+          return;
+      }
+      // If key is one of the allowed keys, then don't block it.
+      if (allowedKeys.indexOf(e.keyCode) !== -1) {
+        return;
+      }
+      
+      // If shift key is pressed or if key is not a number from top row or numpad, prevent the input.
+      if ((e.shiftKey || (e.keyCode < 48 || e.keyCode > 57)) &&
+          (e.keyCode < 96 || e.keyCode > 105)) {
+          e.preventDefault();
+      }
+    });
+    
+    // Handle paste events: remove non-numeric characters
+    $('input[name="phone"]').on('paste', function(e) {
+      var pasteData = e.originalEvent.clipboardData.getData('text');
+      // If the pasted data contains non-digit characters, prevent the paste
+      if (/\D/.test(pasteData)) {
+          e.preventDefault();
+          // Optionally, clean the pasted data and set it in the field
+          var cleaned = pasteData.replace(/\D/g, '');
+          document.execCommand('insertText', false, cleaned);
+      }
+    });
+    
+    // Optional: On input event, strip out any non-numeric characters
+    $('input[name="phone"]').on('input', function() {
+      this.value = this.value.replace(/\D/g, '');
+    });
+  });
+</script>
+<script>
 
     $(document).on('keyup','#admin_share',function(){
 

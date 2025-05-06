@@ -1114,3 +1114,539 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/config/hashing.php on line 32
+[07-Apr-2025 18:23:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/session.php on line 21
+[07-Apr-2025 18:23:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php on line 16
+[07-Apr-2025 18:23:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/global.php on line 4
+[07-Apr-2025 18:23:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/filesystems.php on line 16
+[07-Apr-2025 18:23:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/app.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/app.php on line 18
+[07-Apr-2025 18:23:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/database.php on line 18
+[07-Apr-2025 18:23:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/services.php on line 18
+[07-Apr-2025 18:23:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/moovzy1/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/view.php on line 17
+[07-Apr-2025 18:23:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/cache.php on line 18
+[07-Apr-2025 18:23:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/broadcasting.php on line 18
+[07-Apr-2025 18:23:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/hashing.php on line 32
+[07-Apr-2025 18:23:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/queue.php on line 16
+[07-Apr-2025 18:23:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/firebase.php on line 11
+[07-Apr-2025 18:24:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/logging.php on line 20
+[07-Apr-2025 18:24:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/mail.php on line 16
+[08-Apr-2025 20:25:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/app.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/app.php on line 18
+[08-Apr-2025 22:25:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/global.php on line 4
+[12-Apr-2025 09:13:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php on line 16
+[12-Apr-2025 10:45:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/cache.php on line 18
+[13-Apr-2025 01:02:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/broadcasting.php on line 18
+[13-Apr-2025 07:46:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/session.php on line 21
+[13-Apr-2025 11:35:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/global.php on line 4
+[13-Apr-2025 13:06:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/app.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/app.php on line 18
+[13-Apr-2025 13:06:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/database.php on line 18
+[13-Apr-2025 13:09:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/filesystems.php on line 16
+[13-Apr-2025 16:52:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/hashing.php on line 32
+[14-Apr-2025 05:56:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/services.php on line 18
+[14-Apr-2025 09:56:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/firebase.php on line 11
+[14-Apr-2025 13:06:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/queue.php on line 16
+[14-Apr-2025 16:56:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/mail.php on line 16
+[14-Apr-2025 22:17:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/moovzy1/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/view.php on line 17
+[14-Apr-2025 23:52:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/logging.php on line 20
+[16-Apr-2025 07:41:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/firebase.php on line 11
+[16-Apr-2025 09:24:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/app.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/app.php on line 18
+[16-Apr-2025 11:21:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/queue.php on line 16
+[16-Apr-2025 11:21:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/mail.php on line 16
+[16-Apr-2025 11:40:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/broadcasting.php on line 18
+[16-Apr-2025 11:44:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/moovzy1/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/view.php on line 17
+[16-Apr-2025 12:35:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/cache.php on line 18
+[16-Apr-2025 12:39:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/global.php on line 4
+[16-Apr-2025 13:47:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/session.php on line 21
+[16-Apr-2025 14:31:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php on line 16
+[16-Apr-2025 17:35:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/services.php on line 18
+[16-Apr-2025 21:43:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/database.php on line 18
+[16-Apr-2025 22:10:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/hashing.php on line 32
+[16-Apr-2025 22:10:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/logging.php on line 20
+[16-Apr-2025 23:33:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/filesystems.php on line 16
+[17-Apr-2025 10:03:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/services.php on line 18
+[17-Apr-2025 13:55:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/firebase.php on line 11
+[17-Apr-2025 17:02:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/queue.php on line 16
+[17-Apr-2025 20:59:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/mail.php on line 16
+[18-Apr-2025 19:31:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/global.php on line 4
+[18-Apr-2025 19:31:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/firebase.php on line 11
+[18-Apr-2025 19:33:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php on line 16
+[18-Apr-2025 19:46:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/filesystems.php on line 16
+[18-Apr-2025 19:48:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/services.php on line 18
+[18-Apr-2025 19:57:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/queue.php on line 16
+[18-Apr-2025 20:02:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/cache.php on line 18
+[18-Apr-2025 20:02:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/session.php on line 21
+[18-Apr-2025 20:04:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/moovzy1/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/view.php on line 17
+[18-Apr-2025 20:06:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/mail.php on line 16
+[18-Apr-2025 20:12:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/hashing.php on line 32
+[18-Apr-2025 20:20:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/app.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/app.php on line 18
+[18-Apr-2025 20:20:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/logging.php on line 20
+[18-Apr-2025 20:25:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/database.php on line 18
+[20-Apr-2025 22:32:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/app.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/app.php on line 18
+[20-Apr-2025 22:49:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/app.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/app.php on line 18
+[21-Apr-2025 04:59:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/moovzy1/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/view.php on line 17
+[21-Apr-2025 04:59:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/session.php on line 21
+[21-Apr-2025 05:00:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/cache.php on line 18
+[21-Apr-2025 05:44:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/mail.php on line 16
+[22-Apr-2025 10:11:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/database.php on line 18
+[22-Apr-2025 11:30:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/session.php on line 21
+[23-Apr-2025 05:00:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/firebase.php on line 11
+[24-Apr-2025 21:46:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/global.php on line 4
+[25-Apr-2025 11:12:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/cache.php on line 18
+[26-Apr-2025 14:45:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/logging.php on line 20
+[26-Apr-2025 14:57:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/moovzy1/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/view.php on line 17
+[26-Apr-2025 15:04:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/app.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/app.php on line 18
+[26-Apr-2025 20:42:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/mail.php on line 16
+[26-Apr-2025 20:43:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/database.php on line 18
+[26-Apr-2025 20:43:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/moovzy1/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/view.php on line 17
+[26-Apr-2025 20:44:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/moovzy1/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/view.php on line 17
+[27-Apr-2025 05:26:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/logging.php on line 20
+[27-Apr-2025 06:01:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/database.php on line 18
+[27-Apr-2025 08:35:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/global.php on line 4
+[27-Apr-2025 09:46:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/firebase.php on line 11
+[27-Apr-2025 09:59:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/app.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/app.php on line 18
+[27-Apr-2025 11:49:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/services.php on line 18
+[27-Apr-2025 12:22:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/hashing.php on line 32
+[27-Apr-2025 12:26:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/services.php on line 18
+[27-Apr-2025 12:26:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/mail.php on line 16
+[27-Apr-2025 12:27:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/global.php on line 4
+[27-Apr-2025 14:12:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/moovzy1/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/view.php on line 17
+[27-Apr-2025 14:12:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/services.php on line 18
+[27-Apr-2025 14:12:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/session.php on line 21
+[27-Apr-2025 14:13:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/cache.php on line 18
+[27-Apr-2025 14:13:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/global.php on line 4
+[27-Apr-2025 14:30:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/moovzy1/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/view.php on line 17
+[27-Apr-2025 17:20:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/filesystems.php on line 16
+[27-Apr-2025 19:34:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/cache.php on line 18
+[27-Apr-2025 19:51:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php on line 16
+[27-Apr-2025 21:27:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/firebase.php on line 11
+[27-Apr-2025 21:28:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php on line 16
+[27-Apr-2025 21:28:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/hashing.php on line 32
+[27-Apr-2025 21:48:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/session.php on line 21
+[27-Apr-2025 22:18:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/broadcasting.php on line 18
+[27-Apr-2025 22:26:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/queue.php on line 16
+[27-Apr-2025 22:38:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php on line 16
+[27-Apr-2025 22:38:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/hashing.php on line 32
+[28-Apr-2025 00:23:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/mail.php on line 16
+[29-Apr-2025 08:02:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/queue.php on line 16
+[30-Apr-2025 09:19:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php on line 16
+[03-May-2025 02:46:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/app.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/app.php on line 18
+[03-May-2025 03:05:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/sanctum.php on line 16
+[03-May-2025 03:05:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/queue.php on line 16
+[03-May-2025 04:46:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/broadcasting.php on line 18
+[03-May-2025 06:02:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/firebase.php on line 11
+[03-May-2025 11:48:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/session.php on line 21
+[03-May-2025 13:18:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/hashing.php on line 32
+[03-May-2025 14:32:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/database.php on line 18
+[03-May-2025 15:20:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/mail.php on line 16
+[03-May-2025 15:37:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/cache.php on line 18
+[03-May-2025 16:47:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/logging.php on line 20
+[03-May-2025 17:42:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/global.php on line 4
+[03-May-2025 19:01:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/services.php on line 18
+[03-May-2025 19:20:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/filesystems.php on line 16
+[03-May-2025 21:16:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/moovzy1/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/view.php on line 17
+[04-May-2025 02:45:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/app.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/app.php on line 18
+[04-May-2025 03:22:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/app.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/app.php on line 18
+[04-May-2025 11:12:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/mail.php on line 16
+[04-May-2025 11:38:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/moovzy1/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/view.php on line 17
+[04-May-2025 11:39:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/session.php on line 21
+[04-May-2025 11:39:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/config/cache.php on line 18

@@ -2,3 +2,27 @@
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/template/layout.blade.php on line 8
+[10-Apr-2025 03:09:13 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/template/layout.blade.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/template/layout.blade.php on line 8
+[11-Apr-2025 16:11:08 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/template/layout.blade.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/template/layout.blade.php on line 8
+[23-Apr-2025 19:29:21 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/template/layout.blade.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/template/layout.blade.php on line 8
+[28-Apr-2025 04:27:27 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/template/layout.blade.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/template/layout.blade.php on line 8
+[05-May-2025 17:05:10 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/template/layout.blade.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/template/layout.blade.php on line 8
+[06-May-2025 06:10:43 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/template/layout.blade.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/template/layout.blade.php on line 8

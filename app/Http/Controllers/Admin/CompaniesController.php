@@ -248,7 +248,7 @@ class CompaniesController extends Controller
                                 $link = url('portal');
                                 $password=$request->password;
                                 $mailbody =  view("mail.registration_password_successful",compact('user','password','link'));
-                                $res = send_email($user->email,'Your Password Set Successfully!!',$mailbody);
+                                $res = send_email($user->email,'Welcome to MOOVZY - your account is approved',$mailbody);
                                 $user->password_sent=1;
                                 $user->save();
                                 }
@@ -312,7 +312,9 @@ class CompaniesController extends Controller
             DB::raw('users.status::text as status_text'),
             DB::raw('users.created_at::text as created_at'),
             DB::raw('users.id::text as id'),
-             DB::raw('users.profile_completed::text as profile_completed')
+             DB::raw('users.profile_completed::text as profile_completed'),
+             DB::raw('users.card_saved::text as card_saved'),
+             
         ])->whereNotIn('users.id', function($query) {
             $query->select('user_id')
                   ->from('blacklists')
@@ -364,7 +366,7 @@ class CompaniesController extends Controller
         })
         ->editColumn('profile_completed', function ($data) {
             $statusTextHtml = '';
-            if ($data["profile_completed"] == '1') {
+            if ($data["card_saved"] == '1') {
                 $statusTextHtml = '<div class="ticket active">
                 <i class="fas fa-check-circle text-success"></i>Yes</div>';
             } else {

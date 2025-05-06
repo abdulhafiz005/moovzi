@@ -614,3 +614,517 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 85
+[05-Apr-2025 20:40:25 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 85
+[05-Apr-2025 20:40:25 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 85
+[05-Apr-2025 20:40:25 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 125
+[05-Apr-2025 20:40:25 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 125
+[05-Apr-2025 20:40:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 149
+[07-Apr-2025 11:42:31 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 85
+[07-Apr-2025 11:42:31 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 85
+[07-Apr-2025 11:42:31 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 125
+[07-Apr-2025 11:42:31 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 125
+[07-Apr-2025 11:42:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 149
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 35
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 35
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 39
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 39
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 43
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 43
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 47
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 47
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 51
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 51
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 55
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 55
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 59
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 59
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 63
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 63
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 67
+[07-Apr-2025 11:59:36 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 67
+[07-Apr-2025 11:59:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 85
+[08-Apr-2025 13:52:25 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 85
+[08-Apr-2025 13:52:25 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 85
+[08-Apr-2025 13:52:25 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 125
+[08-Apr-2025 13:52:25 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 125
+[08-Apr-2025 13:52:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 149
+[14-Apr-2025 04:59:41 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 85
+[14-Apr-2025 04:59:41 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 85
+[14-Apr-2025 04:59:41 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 127
+[14-Apr-2025 04:59:41 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 127
+[14-Apr-2025 04:59:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 151
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 35
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 35
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 39
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 39
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 43
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 43
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 47
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 47
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 51
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 51
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 55
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 55
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 59
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 59
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 63
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 63
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 67
+[14-Apr-2025 09:45:06 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 67
+[14-Apr-2025 09:45:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 85
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 35
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 35
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 39
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 39
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 43
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 43
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 47
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 47
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 51
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 51
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 55
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 55
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 59
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 59
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 63
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 63
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 67
+[14-Apr-2025 10:33:46 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 67
+[14-Apr-2025 10:33:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 85
+[17-Apr-2025 07:48:06 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 85
+[17-Apr-2025 07:48:06 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 85
+[17-Apr-2025 07:48:06 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 125
+[17-Apr-2025 07:48:06 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 125
+[17-Apr-2025 07:48:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 149
+[17-Apr-2025 10:55:35 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 85
+[17-Apr-2025 10:55:35 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 85
+[17-Apr-2025 10:55:35 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 125
+[17-Apr-2025 10:55:35 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 125
+[17-Apr-2025 10:55:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 149
+[17-Apr-2025 17:29:43 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 85
+[17-Apr-2025 17:29:43 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 85
+[17-Apr-2025 17:29:43 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 125
+[17-Apr-2025 17:29:43 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 125
+[17-Apr-2025 17:29:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 149
+[17-Apr-2025 17:50:26 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 85
+[17-Apr-2025 17:50:26 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 85
+[17-Apr-2025 17:50:26 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 125
+[17-Apr-2025 17:50:26 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 125
+[17-Apr-2025 17:50:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 149
+[21-Apr-2025 01:33:09 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 85
+[21-Apr-2025 01:33:09 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 85
+[21-Apr-2025 01:33:09 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 125
+[21-Apr-2025 01:33:09 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 125
+[21-Apr-2025 01:33:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 149
+[21-Apr-2025 01:33:14 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 85
+[21-Apr-2025 01:33:14 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 85
+[21-Apr-2025 01:33:14 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 127
+[21-Apr-2025 01:33:14 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 127
+[21-Apr-2025 01:33:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 151
+[21-Apr-2025 01:33:33 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 85
+[21-Apr-2025 01:33:33 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 85
+[21-Apr-2025 01:33:33 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 125
+[21-Apr-2025 01:33:33 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 125
+[21-Apr-2025 01:33:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 149
+[22-Apr-2025 06:13:05 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 85
+[22-Apr-2025 06:13:05 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 85
+[22-Apr-2025 06:13:05 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 125
+[22-Apr-2025 06:13:05 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 125
+[22-Apr-2025 06:13:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 149
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 35
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 35
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 39
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 39
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 43
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 43
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 47
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 47
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 51
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 51
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 55
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 55
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 59
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 59
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 63
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 63
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 67
+[22-Apr-2025 10:31:44 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 67
+[22-Apr-2025 10:31:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 85
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 35
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 35
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 39
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 39
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 43
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 43
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 47
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 47
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 51
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 51
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 55
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 55
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 59
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 59
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 63
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 63
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 67
+[22-Apr-2025 16:30:58 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 67
+[22-Apr-2025 16:30:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 85
+[23-Apr-2025 04:45:35 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 85
+[23-Apr-2025 04:45:35 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 85
+[23-Apr-2025 04:45:35 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 125
+[23-Apr-2025 04:45:35 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 125
+[23-Apr-2025 04:45:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 149
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 35
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 35
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 39
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 39
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 43
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 43
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 47
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 47
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 51
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 51
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 55
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 55
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 59
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 59
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 63
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 63
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 67
+[23-Apr-2025 09:07:11 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 67
+[23-Apr-2025 09:07:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 85
+[23-Apr-2025 10:30:03 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 85
+[23-Apr-2025 10:30:03 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 85
+[23-Apr-2025 10:30:03 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 125
+[23-Apr-2025 10:30:03 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 125
+[23-Apr-2025 10:30:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 149
+[23-Apr-2025 11:50:20 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 85
+[23-Apr-2025 11:50:20 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 85
+[23-Apr-2025 11:50:20 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 125
+[23-Apr-2025 11:50:20 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 125
+[23-Apr-2025 11:50:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 149
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 35
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 35
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 39
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 39
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 43
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 43
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 47
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 47
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 51
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 51
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 55
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 55
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 59
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 59
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 63
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 63
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 67
+[23-Apr-2025 11:52:51 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 67
+[23-Apr-2025 11:52:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 85
+[23-Apr-2025 14:54:25 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 85
+[23-Apr-2025 14:54:25 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 85
+[23-Apr-2025 14:54:25 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 125
+[23-Apr-2025 14:54:25 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 125
+[23-Apr-2025 14:54:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 149
+[23-Apr-2025 15:07:42 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 85
+[23-Apr-2025 15:07:42 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 85
+[23-Apr-2025 15:07:42 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 125
+[23-Apr-2025 15:07:42 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 125
+[23-Apr-2025 15:07:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 149
+[23-Apr-2025 21:43:29 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 85
+[23-Apr-2025 21:43:29 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 85
+[23-Apr-2025 21:43:29 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 125
+[23-Apr-2025 21:43:29 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 125
+[23-Apr-2025 21:43:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 149
+[23-Apr-2025 22:05:24 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 85
+[23-Apr-2025 22:05:24 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 85
+[23-Apr-2025 22:05:24 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 125
+[23-Apr-2025 22:05:24 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 125
+[23-Apr-2025 22:05:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 149
+[23-Apr-2025 23:55:58 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 85
+[23-Apr-2025 23:55:58 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 85
+[23-Apr-2025 23:55:58 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 127
+[23-Apr-2025 23:55:58 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 127
+[23-Apr-2025 23:55:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 151
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 35
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 35
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 39
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 39
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 43
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 43
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 47
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 47
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 51
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 51
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 55
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 55
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 59
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 59
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 63
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 63
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 67
+[26-Apr-2025 00:13:08 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 67
+[26-Apr-2025 00:13:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 85
+[26-Apr-2025 00:13:13 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 85
+[26-Apr-2025 00:13:13 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 85
+[26-Apr-2025 00:13:13 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 125
+[26-Apr-2025 00:13:13 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 125
+[26-Apr-2025 00:13:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 149
+[26-Apr-2025 00:13:26 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 85
+[26-Apr-2025 00:13:26 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 85
+[26-Apr-2025 00:13:26 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 125
+[26-Apr-2025 00:13:26 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 125
+[26-Apr-2025 00:13:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 149
+[26-Apr-2025 00:13:35 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 85
+[26-Apr-2025 00:13:35 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 85
+[26-Apr-2025 00:13:35 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 127
+[26-Apr-2025 00:13:35 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 127
+[26-Apr-2025 00:13:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 151
+[26-Apr-2025 00:13:39 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 85
+[26-Apr-2025 00:13:39 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 85
+[26-Apr-2025 00:13:39 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 125
+[26-Apr-2025 00:13:39 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 125
+[26-Apr-2025 00:13:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 149
+[26-Apr-2025 00:13:46 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 85
+[26-Apr-2025 00:13:46 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 85
+[26-Apr-2025 00:13:46 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 125
+[26-Apr-2025 00:13:46 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 125
+[26-Apr-2025 00:13:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 149
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 35
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 35
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 39
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 39
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 43
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 43
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 47
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 47
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 51
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 51
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 55
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 55
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 59
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 59
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 63
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 63
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 67
+[26-Apr-2025 00:13:52 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 67
+[26-Apr-2025 00:13:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 85
+[26-Apr-2025 00:14:00 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 85
+[26-Apr-2025 00:14:00 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 85
+[26-Apr-2025 00:14:00 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 125
+[26-Apr-2025 00:14:00 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 125
+[26-Apr-2025 00:14:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 149
+[26-Apr-2025 00:15:49 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 85
+[26-Apr-2025 00:15:49 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 85
+[26-Apr-2025 00:15:49 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 125
+[26-Apr-2025 00:15:49 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 125
+[26-Apr-2025 00:15:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 149
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 35
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 35
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 39
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 39
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 43
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 43
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 47
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 47
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 51
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 51
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 55
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 55
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 59
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 59
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 63
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 63
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 67
+[28-Apr-2025 03:43:24 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 67
+[28-Apr-2025 03:43:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/edit.blade.php on line 85
+[28-Apr-2025 06:19:42 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 85
+[28-Apr-2025 06:19:42 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 85
+[28-Apr-2025 06:19:42 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 125
+[28-Apr-2025 06:19:42 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 125
+[28-Apr-2025 06:19:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/office_relocation.blade.php on line 149
+[28-Apr-2025 09:12:19 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 85
+[28-Apr-2025 09:12:19 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 85
+[28-Apr-2025 09:12:19 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 127
+[28-Apr-2025 09:12:19 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 127
+[28-Apr-2025 09:12:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/domestic_home_relocation.blade.php on line 151
+[28-Apr-2025 10:06:17 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 85
+[28-Apr-2025 10:06:17 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 85
+[28-Apr-2025 10:06:17 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 125
+[28-Apr-2025 10:06:17 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 125
+[28-Apr-2025 10:06:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/item_delivery.blade.php on line 149
+[28-Apr-2025 10:24:15 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 85
+[28-Apr-2025 10:24:15 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 85
+[28-Apr-2025 10:24:15 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 125
+[28-Apr-2025 10:24:15 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 125
+[28-Apr-2025 10:24:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_recovery.blade.php on line 149
+[28-Apr-2025 10:25:46 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 85
+[28-Apr-2025 10:25:46 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 85
+[28-Apr-2025 10:25:46 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 125
+[28-Apr-2025 10:25:46 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 125
+[28-Apr-2025 10:25:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/vehicle_shipping.blade.php on line 149
+[28-Apr-2025 14:44:12 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 85
+[28-Apr-2025 14:44:12 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 85
+[28-Apr-2025 14:44:12 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 125
+[28-Apr-2025 14:44:12 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 125
+[28-Apr-2025 14:44:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/international_home_relocation.blade.php on line 149
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 35
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 35
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 39
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 39
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 43
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 43
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 47
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 47
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 51
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 51
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 55
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 55
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 59
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 59
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 63
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 63
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 67
+[28-Apr-2025 17:35:12 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 67
+[28-Apr-2025 17:35:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/view.blade.php on line 85
+[28-Apr-2025 19:28:42 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 85
+[28-Apr-2025 19:28:42 UTC] PHP Warning:  Attempt to read property "status" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 85
+[28-Apr-2025 19:28:42 UTC] PHP Warning:  Undefined variable $booking in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 125
+[28-Apr-2025 19:28:42 UTC] PHP Warning:  Attempt to read property "is_paid" on null in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 125
+[28-Apr-2025 19:28:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php:149
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/bookings/storage_services.blade.php on line 149

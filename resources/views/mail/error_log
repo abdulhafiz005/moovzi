@@ -14,3 +14,111 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_confirmed.blade.php on line 113
+[11-Apr-2025 09:28:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/registration_password_successful.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/registration_password_successful.blade.php on line 78
+[11-Apr-2025 09:41:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_confirmed.blade.php:113
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_confirmed.blade.php on line 113
+[11-Apr-2025 12:16:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_accepted.blade.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_accepted.blade.php on line 42
+[11-Apr-2025 14:17:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success.blade.php on line 78
+[11-Apr-2025 15:09:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success_to_vendor.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success_to_vendor.blade.php on line 78
+[16-Apr-2025 07:32:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/registration_password_successful.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/registration_password_successful.blade.php on line 78
+[22-Apr-2025 05:47:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_accepted.blade.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_accepted.blade.php on line 42
+[22-Apr-2025 06:31:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success_to_vendor.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success_to_vendor.blade.php on line 78
+[22-Apr-2025 08:20:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success_to_vendor.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success_to_vendor.blade.php on line 78
+[22-Apr-2025 11:52:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/registration_password_successful.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/registration_password_successful.blade.php on line 78
+[22-Apr-2025 14:00:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success.blade.php on line 78
+[22-Apr-2025 15:45:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_confirmed.blade.php:113
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_confirmed.blade.php on line 113
+[22-Apr-2025 20:14:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/registration_password_successful.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/registration_password_successful.blade.php on line 78
+[25-Apr-2025 15:09:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success_to_vendor.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success_to_vendor.blade.php on line 78
+[25-Apr-2025 15:10:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success.blade.php on line 78
+[25-Apr-2025 15:11:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/registration_password_successful.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/registration_password_successful.blade.php on line 78
+[25-Apr-2025 15:11:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_confirmed.blade.php:113
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_confirmed.blade.php on line 113
+[25-Apr-2025 15:12:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_accepted.blade.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_accepted.blade.php on line 42
+[27-Apr-2025 05:07:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_confirmed.blade.php:113
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_confirmed.blade.php on line 113
+[27-Apr-2025 07:05:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/registration_password_successful.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/registration_password_successful.blade.php on line 78
+[27-Apr-2025 14:39:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success.blade.php on line 78
+[27-Apr-2025 15:43:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success_to_vendor.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success_to_vendor.blade.php on line 78
+[27-Apr-2025 18:46:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_accepted.blade.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_accepted.blade.php on line 42
+[05-May-2025 07:57:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success.blade.php on line 78
+[05-May-2025 12:21:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success_to_vendor.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/order_success_to_vendor.blade.php on line 78
+[05-May-2025 20:41:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_confirmed.blade.php:113
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_confirmed.blade.php on line 113
+[05-May-2025 20:42:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function route() in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_accepted.blade.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/mail/company_quote_accepted.blade.php on line 42

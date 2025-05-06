@@ -10,3 +10,19 @@
 [05-Mar-2025 05:54:06 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/webbanners/create.blade.php on line 27
 [21-Mar-2025 21:55:10 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/webbanners/create.blade.php on line 26
 [21-Mar-2025 21:55:10 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/webbanners/create.blade.php on line 27
+[23-Apr-2025 19:25:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/user_cards/create.blade.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/user_cards/create.blade.php on line 54
+[24-Apr-2025 08:29:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/user_cards/create.blade.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/user_cards/create.blade.php on line 54
+[26-Apr-2025 00:16:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/user_cards/create.blade.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/user_cards/create.blade.php on line 54
+[28-Apr-2025 04:25:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/user_cards/create.blade.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/resources/views/vendor/user_cards/create.blade.php on line 54

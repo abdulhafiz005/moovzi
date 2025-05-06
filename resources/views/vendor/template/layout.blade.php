@@ -187,17 +187,17 @@
                             <span class="icon">
                             <i class="fa-solid fa-sack-dollar"></i>
                             </span>
-                    <span class="text">Bank Cards </span>
+                    <span class="text">Debit/Credit Cards </span>
                 </a>
             </li>
-            <li class="nav-item @if( in_array(\Route::currentRouteName(),["vendor_users.list"])) active @endif">
-                <a href="{{route('vendor_users.list')}}">
-                            <span class="icon">
-                            <i class="fa-solid fa-users"></i>
-                            </span>
-                    <span class="text">Users </span>
-                </a>
-            </li>
+            <!--<li class="nav-item @if( in_array(\Route::currentRouteName(),["vendor_users.list"])) active @endif">-->
+            <!--    <a href="{{route('vendor_users.list')}}">-->
+            <!--                <span class="icon">-->
+            <!--                <i class="fa-solid fa-users"></i>-->
+            <!--                </span>-->
+            <!--        <span class="text">Users </span>-->
+            <!--    </a>-->
+            <!--</li>-->
         </ul>
 
     </nav>

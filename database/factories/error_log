@@ -42,3 +42,23 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/database/factories/UserFactory.php on line 11
+[08-Apr-2025 09:30:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/dxbitprojects/public_html/moovzy1/database/factories/UserFactory.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/factories/UserFactory.php on line 11
+[16-Apr-2025 05:19:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/dxbitprojects/public_html/moovzy1/database/factories/UserFactory.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/factories/UserFactory.php on line 11
+[17-Apr-2025 10:50:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/dxbitprojects/public_html/moovzy1/database/factories/UserFactory.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/factories/UserFactory.php on line 11
+[19-Apr-2025 19:18:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/dxbitprojects/public_html/moovzy1/database/factories/UserFactory.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/factories/UserFactory.php on line 11
+[29-Apr-2025 08:23:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/dxbitprojects/public_html/moovzy1/database/factories/UserFactory.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/factories/UserFactory.php on line 11

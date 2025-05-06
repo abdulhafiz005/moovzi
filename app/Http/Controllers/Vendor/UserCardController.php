@@ -26,7 +26,7 @@ class UserCardController extends Controller
     public function create()
     {
         $page_heading = "Bank Card Create";
-        $mode = "create";
+        $mode = "Add Card Details";
         $id = "";
         $name = "";
         $image = "";
