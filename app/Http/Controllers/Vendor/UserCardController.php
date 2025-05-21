@@ -62,8 +62,13 @@ class UserCardController extends Controller
             $user_card = new UserCard();
             
             $user = Auth::user();
+             \Stripe\Stripe::setApiKey(env('STRIPE_SECRET'));
+            $customer = \Stripe\Customer::create([
+                'email'  => $user->email,
+                'source' => $request->stripeToken,
+              ]);
              $user_card->user_id=$user->id;
-             $user_card->stripe_customer_id=$request->stripeToken;
+             $user_card->stripe_customer_id=$customer->id;
              $user_card->card_number='xxxxxxxxxxxx'.$request->last4;
              $list = UserCard::orderBy('created_at','desc')->where('user_id',$user->id)->first();
               

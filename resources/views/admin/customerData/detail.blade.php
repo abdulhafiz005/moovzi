@@ -145,6 +145,16 @@
                                         <label class="form-label">Role</label>
                                         <div class="form-control-plaintext">{{$user->role_id==3?'Business':'Individual'}}</div>    
                                     </div>
+                                    
+                                     <div class="col-md-6">
+                                        <label class="form-label">User Image</label>
+                                        <a class="form-control-plaintext" href="{{$user->processed_user_image}}">view image</a>    
+                                    </div>
+                                    
+                                     <div class="col-md-6">
+                                        <label class="form-label">Trade License</label>
+                                        <a href="{{$user->processed_trade_license}}" class="form-control-plaintext">view file</a>    
+                                    </div>
 
                                    
 

@@ -86,10 +86,7 @@
                                 <label class="form-label">Address</label>
                                 <div class="form-control-plaintext">{{$user->address ?? 'Not added yet'}}</div>
                             </div>
-                            <div class="col-md-4">
-                                <label class="form-label">Account Status</label>
-                                <div class="form-control-plaintext">{{$user->user_status ? 'Active': 'Inactive'}}</div>
-                            </div>
+                            
                         </div>
                         <div class="row">
                             <div class="col-12">

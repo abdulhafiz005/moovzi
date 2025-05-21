@@ -112,7 +112,7 @@ function send_single_notification($fcm_token, $notification, $data, $priority = 
     $curl_response = curl_exec($curl);
     
     curl_close($curl);
-
+     //   dd($curl_response);
     if ($curl_response) {
         return json_decode($curl_response);
     } else {
@@ -433,7 +433,7 @@ function send_email($to, $subject, $mailbody)
         $mail->Host = "smtp.gmail.com";
         $mail->SMTPAuth = true;
         $mail->Username = "noticedappuae@gmail.com";
-        $mail->Password = "awmbtvupqdptvcxz";
+        $mail->Password = "tizcvpghysfdeely";
         $mail->SMTPSecure = "STARTTLS";
         $mail->Port = 587;
         $mail->setFrom("noticedappuae@gmail.com");

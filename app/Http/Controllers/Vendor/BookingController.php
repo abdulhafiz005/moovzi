@@ -402,6 +402,7 @@ class BookingController extends Controller
         $booking->total_amount=intval($booking->comission_amount+$booking->qouted_amount);
         $booking->is_paid='yes';
         $booking->save();
+      
         if(!empty($company->stripe_customer_id)){
         $balance= $booking->comission_amount;
         \Stripe\Stripe::setApiKey(env('STRIPE_SECRET'));
@@ -422,10 +423,10 @@ class BookingController extends Controller
         
         }
         
-         if(empty($company) && $request->acknowledge==1){
-         $page_title='Vendor Login';
-        return view('vendor.login',compact('page_title'));
-        }
+        //  if(empty($company) && $request->acknowledge==1){
+        //  $page_title='Vendor Login';
+        // return view('vendor.login',compact('page_title'));
+        // }
        
        
        // dd($view);

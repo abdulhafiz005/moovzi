@@ -66,3 +66,7 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php on line 8
+[16-May-2025 11:50:36 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/tests/Feature/ExampleTest.php on line 8

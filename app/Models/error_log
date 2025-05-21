@@ -3962,3 +3962,1235 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/AboutusPageSetting.php on line 7
+[14-May-2025 19:54:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingItemDelivery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingItemDelivery.php on line 8
+[14-May-2025 19:54:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/user_wallet_transactions.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/user_wallet_transactions.php on line 8
+[14-May-2025 19:55:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingOfficeRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingOfficeRelocation.php on line 8
+[14-May-2025 19:56:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingAdditionalCharge.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingAdditionalCharge.php on line 8
+[14-May-2025 19:57:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsModel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsModel.php on line 8
+[14-May-2025 19:59:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/AboutusPageSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/AboutusPageSetting.php on line 7
+[14-May-2025 20:00:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingHomeRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingHomeRelocation.php on line 8
+[14-May-2025 20:01:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStorageService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStorageService.php on line 8
+[14-May-2025 20:02:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRecovery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRecovery.php on line 8
+[14-May-2025 20:05:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/DeligateAttribute.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/DeligateAttribute.php on line 8
+[14-May-2025 20:06:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/booking_reviews.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/booking_reviews.php on line 8
+[14-May-2025 20:07:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CategoryLanguages.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CategoryLanguages.php on line 8
+[14-May-2025 20:10:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRelocation.php on line 8
+[14-May-2025 20:11:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Booking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Booking.php on line 8
+[14-May-2025 20:12:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Product.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Product.php on line 8
+[14-May-2025 20:13:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Country.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Country.php on line 8
+[14-May-2025 20:17:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingQoute.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingQoute.php on line 8
+[14-May-2025 20:18:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Manufacturer.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Manufacturer.php on line 8
+[14-May-2025 20:21:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ProductCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ProductCategory.php on line 8
+[14-May-2025 20:21:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BusinessEnquiry.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BusinessEnquiry.php on line 10
+[14-May-2025 20:23:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/NewNotification.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/NewNotification.php on line 8
+[14-May-2025 20:24:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactusSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactusSetting.php on line 7
+[14-May-2025 20:25:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsRequest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsRequest.php on line 8
+[14-May-2025 20:26:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRating.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRating.php on line 8
+[14-May-2025 20:35:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinRequest.php on line 7
+[14-May-2025 20:36:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BlackList.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BlackList.php on line 8
+[14-May-2025 20:37:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/DriverDetail.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/DriverDetail.php on line 8
+[14-May-2025 20:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TypeOfStores.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TypeOfStores.php on line 9
+[14-May-2025 20:39:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Settings.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Settings.php on line 8
+[14-May-2025 20:40:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCard.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCard.php on line 8
+[14-May-2025 20:41:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Deligate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Deligate.php on line 8
+[14-May-2025 20:42:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CustomerType.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CustomerType.php on line 9
+[14-May-2025 20:43:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Category.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Category.php on line 10
+[14-May-2025 20:44:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStatusTracking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStatusTracking.php on line 8
+[14-May-2025 20:47:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/RolePermissions.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/RolePermissions.php on line 8
+[14-May-2025 20:48:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CompanyCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CompanyCategory.php on line 8
+[14-May-2025 20:49:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/EventInvitation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/EventInvitation.php on line 8
+[14-May-2025 20:50:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Webbanner.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Webbanner.php on line 10
+[14-May-2025 20:51:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleType.php on line 8
+[14-May-2025 20:52:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Languages.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Languages.php on line 9
+[14-May-2025 20:53:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TruckType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TruckType.php on line 8
+[14-May-2025 20:54:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingPicture.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingPicture.php on line 8
+[14-May-2025 20:55:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCategories.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCategories.php on line 8
+[14-May-2025 20:56:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ShippingMethod.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ShippingMethod.php on line 8
+[14-May-2025 21:05:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCategories.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCategories.php on line 8
+[14-May-2025 21:08:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Notifications.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Notifications.php on line 8
+[14-May-2025 21:09:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Page.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Page.php on line 8
+[14-May-2025 21:11:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Role.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Role.php on line 9
+[14-May-2025 21:12:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/User.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/User.php on line 12
+[14-May-2025 21:13:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Wallet.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Wallet.php on line 8
+[14-May-2025 21:14:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Malls.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Malls.php on line 10
+[14-May-2025 21:15:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Event.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Event.php on line 8
+[14-May-2025 21:17:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Album.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Album.php on line 9
+[14-May-2025 21:19:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Company.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Company.php on line 9
+[14-May-2025 21:27:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TempUser.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TempUser.php on line 8
+[14-May-2025 21:46:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TempGallery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TempGallery.php on line 8
+[14-May-2025 21:47:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserAddress.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserAddress.php on line 8
+[14-May-2025 21:48:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRoles.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRoles.php on line 9
+[14-May-2025 22:03:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleModel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleModel.php on line 8
+[14-May-2025 22:23:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinUsModel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinUsModel.php on line 7
+[14-May-2025 23:07:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/FaqModel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/FaqModel.php on line 8
+[14-May-2025 23:24:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingItemDelivery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingItemDelivery.php on line 8
+[14-May-2025 23:25:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/user_wallet_transactions.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/user_wallet_transactions.php on line 8
+[14-May-2025 23:26:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingOfficeRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingOfficeRelocation.php on line 8
+[14-May-2025 23:27:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingAdditionalCharge.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingAdditionalCharge.php on line 8
+[14-May-2025 23:28:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsModel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsModel.php on line 8
+[14-May-2025 23:29:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/AboutusPageSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/AboutusPageSetting.php on line 7
+[14-May-2025 23:30:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRecovery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRecovery.php on line 8
+[14-May-2025 23:31:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingHomeRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingHomeRelocation.php on line 8
+[14-May-2025 23:32:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStorageService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStorageService.php on line 8
+[14-May-2025 23:33:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/DeligateAttribute.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/DeligateAttribute.php on line 8
+[14-May-2025 23:34:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/booking_reviews.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/booking_reviews.php on line 8
+[14-May-2025 23:35:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CategoryLanguages.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CategoryLanguages.php on line 8
+[14-May-2025 23:36:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRelocation.php on line 8
+[14-May-2025 23:37:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Product.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Product.php on line 8
+[14-May-2025 23:38:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Country.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Country.php on line 8
+[14-May-2025 23:39:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Booking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Booking.php on line 8
+[14-May-2025 23:42:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Manufacturer.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Manufacturer.php on line 8
+[14-May-2025 23:43:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingQoute.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingQoute.php on line 8
+[14-May-2025 23:44:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BusinessEnquiry.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BusinessEnquiry.php on line 10
+[14-May-2025 23:45:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ProductCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ProductCategory.php on line 8
+[14-May-2025 23:46:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/NewNotification.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/NewNotification.php on line 8
+[14-May-2025 23:47:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactusSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactusSetting.php on line 7
+[14-May-2025 23:48:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsRequest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsRequest.php on line 8
+[14-May-2025 23:49:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRating.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRating.php on line 8
+[14-May-2025 23:50:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinRequest.php on line 7
+[14-May-2025 23:51:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BlackList.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BlackList.php on line 8
+[14-May-2025 23:52:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Settings.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Settings.php on line 8
+[14-May-2025 23:53:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Category.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Category.php on line 10
+[14-May-2025 23:54:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/DriverDetail.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/DriverDetail.php on line 8
+[14-May-2025 23:55:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCard.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCard.php on line 8
+[14-May-2025 23:56:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TypeOfStores.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TypeOfStores.php on line 9
+[14-May-2025 23:57:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CustomerType.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CustomerType.php on line 9
+[14-May-2025 23:59:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Deligate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Deligate.php on line 8
+[15-May-2025 00:00:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStatusTracking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStatusTracking.php on line 8
+[15-May-2025 00:02:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/RolePermissions.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/RolePermissions.php on line 8
+[15-May-2025 00:03:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CompanyCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CompanyCategory.php on line 8
+[15-May-2025 00:04:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/EventInvitation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/EventInvitation.php on line 8
+[15-May-2025 00:05:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleType.php on line 8
+[15-May-2025 00:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Webbanner.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Webbanner.php on line 10
+[15-May-2025 00:07:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Languages.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Languages.php on line 9
+[15-May-2025 00:08:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TruckType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TruckType.php on line 8
+[15-May-2025 00:09:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingPicture.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingPicture.php on line 8
+[15-May-2025 00:10:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ShippingMethod.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ShippingMethod.php on line 8
+[15-May-2025 00:11:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCategories.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCategories.php on line 8
+[15-May-2025 00:12:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Notifications.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Notifications.php on line 8
+[15-May-2025 00:13:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Role.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Role.php on line 9
+[15-May-2025 00:15:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Page.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Page.php on line 8
+[15-May-2025 00:16:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/User.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/User.php on line 12
+[15-May-2025 00:17:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Wallet.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Wallet.php on line 8
+[15-May-2025 00:18:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Album.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Album.php on line 9
+[15-May-2025 00:20:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Event.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Event.php on line 8
+[15-May-2025 00:21:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Malls.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Malls.php on line 10
+[15-May-2025 00:22:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Company.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Company.php on line 9
+[15-May-2025 00:23:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TempUser.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TempUser.php on line 8
+[15-May-2025 00:24:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRoles.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRoles.php on line 9
+[15-May-2025 00:25:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TempGallery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TempGallery.php on line 8
+[15-May-2025 00:26:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserAddress.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserAddress.php on line 8
+[15-May-2025 00:27:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleModel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleModel.php on line 8
+[15-May-2025 00:28:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinUsModel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinUsModel.php on line 7
+[15-May-2025 00:29:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/FaqModel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/FaqModel.php on line 8
+[15-May-2025 00:42:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingItemDelivery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingItemDelivery.php on line 8
+[15-May-2025 00:43:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/user_wallet_transactions.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/user_wallet_transactions.php on line 8
+[15-May-2025 00:44:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingAdditionalCharge.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingAdditionalCharge.php on line 8
+[15-May-2025 00:45:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingOfficeRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingOfficeRelocation.php on line 8
+[15-May-2025 00:46:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsModel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsModel.php on line 8
+[15-May-2025 00:47:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/AboutusPageSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/AboutusPageSetting.php on line 7
+[15-May-2025 00:48:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingHomeRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingHomeRelocation.php on line 8
+[15-May-2025 00:49:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStorageService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStorageService.php on line 8
+[15-May-2025 00:50:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRecovery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRecovery.php on line 8
+[15-May-2025 00:52:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/DeligateAttribute.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/DeligateAttribute.php on line 8
+[15-May-2025 00:53:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/booking_reviews.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/booking_reviews.php on line 8
+[15-May-2025 00:54:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CategoryLanguages.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CategoryLanguages.php on line 8
+[15-May-2025 00:55:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRelocation.php on line 8
+[15-May-2025 00:56:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Country.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Country.php on line 8
+[15-May-2025 00:57:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Booking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Booking.php on line 8
+[15-May-2025 00:58:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Product.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Product.php on line 8
+[15-May-2025 01:00:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Manufacturer.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Manufacturer.php on line 8
+[15-May-2025 01:01:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingQoute.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingQoute.php on line 8
+[15-May-2025 01:02:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ProductCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ProductCategory.php on line 8
+[15-May-2025 01:03:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BusinessEnquiry.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BusinessEnquiry.php on line 10
+[15-May-2025 01:04:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/NewNotification.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/NewNotification.php on line 8
+[15-May-2025 01:05:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactusSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactusSetting.php on line 7
+[15-May-2025 01:06:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsRequest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsRequest.php on line 8
+[15-May-2025 01:07:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRating.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRating.php on line 8
+[15-May-2025 01:08:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BlackList.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BlackList.php on line 8
+[15-May-2025 01:09:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinRequest.php on line 7
+[15-May-2025 01:10:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Category.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Category.php on line 10
+[15-May-2025 01:11:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/DriverDetail.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/DriverDetail.php on line 8
+[15-May-2025 01:13:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCard.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCard.php on line 8
+[15-May-2025 01:14:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Settings.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Settings.php on line 8
+[15-May-2025 01:15:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CustomerType.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CustomerType.php on line 9
+[15-May-2025 01:16:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Deligate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Deligate.php on line 8
+[15-May-2025 01:17:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TypeOfStores.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TypeOfStores.php on line 9
+[15-May-2025 01:18:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStatusTracking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStatusTracking.php on line 8
+[15-May-2025 01:20:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CompanyCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CompanyCategory.php on line 8
+[15-May-2025 01:21:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/RolePermissions.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/RolePermissions.php on line 8
+[15-May-2025 01:22:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/EventInvitation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/EventInvitation.php on line 8
+[15-May-2025 01:23:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Webbanner.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Webbanner.php on line 10
+[15-May-2025 01:24:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TruckType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TruckType.php on line 8
+[15-May-2025 01:25:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Languages.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Languages.php on line 9
+[15-May-2025 01:26:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleType.php on line 8
+[15-May-2025 01:27:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingPicture.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingPicture.php on line 8
+[15-May-2025 01:28:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ShippingMethod.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ShippingMethod.php on line 8
+[15-May-2025 01:29:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCategories.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCategories.php on line 8
+[15-May-2025 01:30:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Notifications.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Notifications.php on line 8
+[15-May-2025 01:31:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/User.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/User.php on line 12
+[15-May-2025 01:32:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Page.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Page.php on line 8
+[15-May-2025 01:33:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Role.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Role.php on line 9
+[15-May-2025 01:34:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Wallet.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Wallet.php on line 8
+[15-May-2025 01:35:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Event.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Event.php on line 8
+[15-May-2025 01:36:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Malls.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Malls.php on line 10
+[15-May-2025 01:37:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Album.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Album.php on line 9
+[15-May-2025 01:39:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Company.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Company.php on line 9
+[15-May-2025 01:40:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TempUser.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TempUser.php on line 8
+[15-May-2025 01:41:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRoles.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRoles.php on line 9
+[15-May-2025 01:42:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserAddress.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserAddress.php on line 8
+[15-May-2025 01:43:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TempGallery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TempGallery.php on line 8
+[15-May-2025 01:44:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleModel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleModel.php on line 8
+[15-May-2025 01:45:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinUsModel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinUsModel.php on line 7
+[15-May-2025 01:46:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/FaqModel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/FaqModel.php on line 8
+[15-May-2025 09:22:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingItemDelivery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingItemDelivery.php on line 8
+[15-May-2025 11:21:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/user_wallet_transactions.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/user_wallet_transactions.php on line 8
+[16-May-2025 01:04:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingOfficeRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingOfficeRelocation.php on line 8
+[16-May-2025 01:05:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingAdditionalCharge.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingAdditionalCharge.php on line 8
+[17-May-2025 00:37:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingItemDelivery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingItemDelivery.php on line 8
+[17-May-2025 00:40:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/user_wallet_transactions.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/user_wallet_transactions.php on line 8
+[17-May-2025 00:42:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingOfficeRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingOfficeRelocation.php on line 8
+[17-May-2025 00:43:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingAdditionalCharge.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingAdditionalCharge.php on line 8
+[17-May-2025 00:44:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsModel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsModel.php on line 8
+[17-May-2025 00:46:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/AboutusPageSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/AboutusPageSetting.php on line 7
+[17-May-2025 00:48:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingHomeRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingHomeRelocation.php on line 8
+[17-May-2025 00:50:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStorageService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStorageService.php on line 8
+[17-May-2025 00:51:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRecovery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRecovery.php on line 8
+[17-May-2025 01:35:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/DeligateAttribute.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/DeligateAttribute.php on line 8
+[17-May-2025 01:38:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/booking_reviews.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/booking_reviews.php on line 8
+[17-May-2025 01:47:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CategoryLanguages.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CategoryLanguages.php on line 8
+[17-May-2025 02:52:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRelocation.php on line 8
+[17-May-2025 02:53:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Booking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Booking.php on line 8
+[17-May-2025 02:54:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Country.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Country.php on line 8
+[17-May-2025 02:55:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Product.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Product.php on line 8
+[17-May-2025 04:29:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingQoute.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingQoute.php on line 8
+[17-May-2025 04:31:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Manufacturer.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Manufacturer.php on line 8
+[17-May-2025 04:41:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Manufacturer.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Manufacturer.php on line 8
+[17-May-2025 04:52:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ProductCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ProductCategory.php on line 8
+[17-May-2025 04:53:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BusinessEnquiry.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BusinessEnquiry.php on line 10
+[17-May-2025 05:14:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/NewNotification.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/NewNotification.php on line 8
+[17-May-2025 05:43:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsRequest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsRequest.php on line 8
+[17-May-2025 05:43:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactusSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactusSetting.php on line 7
+[17-May-2025 05:56:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRating.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRating.php on line 8
+[17-May-2025 06:12:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinRequest.php on line 7
+[17-May-2025 06:13:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BlackList.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BlackList.php on line 8
+[17-May-2025 06:49:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Deligate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Deligate.php on line 8
+[17-May-2025 06:50:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Settings.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Settings.php on line 8
+[17-May-2025 06:51:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/DriverDetail.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/DriverDetail.php on line 8
+[17-May-2025 06:52:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CustomerType.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CustomerType.php on line 9
+[17-May-2025 06:53:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TypeOfStores.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TypeOfStores.php on line 9
+[17-May-2025 06:54:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Category.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Category.php on line 10
+[17-May-2025 06:55:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCard.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCard.php on line 8
+[17-May-2025 06:57:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStatusTracking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStatusTracking.php on line 8
+[17-May-2025 07:23:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/EventInvitation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/EventInvitation.php on line 8
+[17-May-2025 07:24:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CompanyCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CompanyCategory.php on line 8
+[17-May-2025 07:24:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/RolePermissions.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/RolePermissions.php on line 8
+[17-May-2025 08:48:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TruckType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TruckType.php on line 8
+[17-May-2025 08:49:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Languages.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Languages.php on line 9
+[17-May-2025 08:53:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleType.php on line 8
+[17-May-2025 08:55:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Webbanner.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Webbanner.php on line 10
+[17-May-2025 08:59:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingPicture.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingPicture.php on line 8
+[17-May-2025 09:11:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ShippingMethod.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ShippingMethod.php on line 8
+[17-May-2025 09:12:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCategories.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCategories.php on line 8
+[17-May-2025 11:05:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Notifications.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Notifications.php on line 8
+[17-May-2025 12:23:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Page.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Page.php on line 8
+[17-May-2025 12:23:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/User.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/User.php on line 12
+[17-May-2025 12:24:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Role.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Role.php on line 9
+[17-May-2025 12:27:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Wallet.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Wallet.php on line 8
+[17-May-2025 12:28:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Event.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Event.php on line 8
+[17-May-2025 12:29:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Malls.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Malls.php on line 10
+[17-May-2025 12:30:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Album.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Album.php on line 9
+[17-May-2025 13:19:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Company.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Company.php on line 9
+[17-May-2025 20:23:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TempUser.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TempUser.php on line 8
+[17-May-2025 23:23:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserAddress.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserAddress.php on line 8
+[17-May-2025 23:23:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRoles.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRoles.php on line 9
+[17-May-2025 23:24:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TempGallery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TempGallery.php on line 8
+[18-May-2025 02:46:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRating.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRating.php on line 8
+[18-May-2025 03:36:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingPicture.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingPicture.php on line 8
+[18-May-2025 03:48:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Page.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Page.php on line 8
+[18-May-2025 04:03:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Wallet.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Wallet.php on line 8
+[18-May-2025 05:05:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/AboutusPageSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/AboutusPageSetting.php on line 7
+[18-May-2025 05:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Company.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Company.php on line 9
+[18-May-2025 05:44:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ShippingMethod.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ShippingMethod.php on line 8
+[18-May-2025 06:27:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TypeOfStores.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TypeOfStores.php on line 9
+[18-May-2025 06:42:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Role.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Role.php on line 9
+[18-May-2025 07:06:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/RolePermissions.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/RolePermissions.php on line 8
+[18-May-2025 07:41:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRelocation.php on line 8
+[18-May-2025 07:44:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TruckType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TruckType.php on line 8
+[18-May-2025 07:58:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Album.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Album.php on line 9
+[18-May-2025 08:28:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CompanyCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CompanyCategory.php on line 8
+[18-May-2025 09:15:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Malls.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Malls.php on line 10
+[18-May-2025 09:27:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleModel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleModel.php on line 8
+[18-May-2025 09:32:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Booking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Booking.php on line 8
+[18-May-2025 10:00:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/DeligateAttribute.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/DeligateAttribute.php on line 8
+[18-May-2025 10:05:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Languages.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Languages.php on line 9
+[18-May-2025 10:19:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Deligate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Deligate.php on line 8
+[18-May-2025 10:39:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStorageService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStorageService.php on line 8
+[18-May-2025 10:39:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TempGallery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TempGallery.php on line 8
+[18-May-2025 10:59:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/EventInvitation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/EventInvitation.php on line 8
+[18-May-2025 11:06:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Product.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Product.php on line 8
+[18-May-2025 11:07:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCategories.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCategories.php on line 8
+[18-May-2025 11:10:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinUsModel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinUsModel.php on line 7
+[18-May-2025 11:18:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CategoryLanguages.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CategoryLanguages.php on line 8
+[18-May-2025 11:41:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingQoute.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingQoute.php on line 8
+[18-May-2025 12:23:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/User.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/User.php on line 12
+[18-May-2025 12:59:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactusSetting.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactusSetting.php on line 7
+[18-May-2025 13:07:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRecovery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingVehicleRecovery.php on line 8
+[18-May-2025 14:12:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ProductCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ProductCategory.php on line 8
+[18-May-2025 14:12:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsModel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsModel.php on line 8
+[18-May-2025 15:00:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinRequest.php on line 7
+[18-May-2025 15:15:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Category.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Category.php on line 10
+[18-May-2025 15:16:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingOfficeRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingOfficeRelocation.php on line 8
+[18-May-2025 15:19:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleType.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleType.php on line 8
+[18-May-2025 15:45:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingHomeRelocation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingHomeRelocation.php on line 8
+[18-May-2025 16:29:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/user_wallet_transactions.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/user_wallet_transactions.php on line 8
+[18-May-2025 17:02:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/DriverDetail.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/DriverDetail.php on line 8
+[18-May-2025 17:09:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingItemDelivery.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingItemDelivery.php on line 8
+[18-May-2025 18:10:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Settings.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Settings.php on line 8
+[18-May-2025 18:34:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Notifications.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Notifications.php on line 8
+[18-May-2025 18:35:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStatusTracking.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingStatusTracking.php on line 8
+[18-May-2025 18:49:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Country.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Country.php on line 8
+[18-May-2025 18:50:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserAddress.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserAddress.php on line 8
+[18-May-2025 19:11:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BlackList.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BlackList.php on line 8
+[18-May-2025 19:31:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingAdditionalCharge.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BookingAdditionalCharge.php on line 8
+[18-May-2025 19:40:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Event.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Event.php on line 8
+[18-May-2025 19:47:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRoles.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserRoles.php on line 9
+[18-May-2025 19:52:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/BusinessEnquiry.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/BusinessEnquiry.php on line 10
+[18-May-2025 19:52:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/booking_reviews.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/booking_reviews.php on line 8
+[18-May-2025 20:03:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/CustomerType.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/CustomerType.php on line 9
+[18-May-2025 20:46:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Webbanner.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Webbanner.php on line 10
+[18-May-2025 21:20:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Manufacturer.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Manufacturer.php on line 8
+[18-May-2025 21:22:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/NewNotification.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/NewNotification.php on line 8
+[18-May-2025 21:22:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCard.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/UserCard.php on line 8
+[18-May-2025 21:46:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/TempUser.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/TempUser.php on line 8
+[18-May-2025 22:21:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsRequest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/ContactUsRequest.php on line 8
+[18-May-2025 22:29:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/FaqModel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/FaqModel.php on line 8
+[18-May-2025 23:33:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleModel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/VehicleModel.php on line 8
+[19-May-2025 07:26:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinUsModel.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/JoinUsModel.php on line 7
+[20-May-2025 17:46:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Album.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Album.php on line 9
+[21-May-2025 02:47:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Product.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Product.php on line 8
+[21-May-2025 10:36:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/moovzy1/app/Models/Event.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/app/Models/Event.php on line 8

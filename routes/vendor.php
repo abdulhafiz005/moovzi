@@ -9,6 +9,9 @@ Route::get('bookings/view/{id}', 'Vendor\BookingController@view')->name('vendor.
 Route::post("save_user_cards", "Vendor\UserCardController@store")->name('user_cards.store');
 
 Route::middleware(['vendor.auth'])->group(function () {
+    
+    
+    
 
     Route::get('/dashboard', 'Vendor\DashboardController@index')->name('vendor.dashboard');
 

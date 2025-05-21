@@ -290,7 +290,7 @@
     
     <script>
         App.initFormView();
-        var m = 'Thanks for acknowledging the quote acceptance mail. You will get one more email with the customer details. ';
+        var m = 'Please Login and check the link again ';
                             App.alert(m, 'Thanks!','success');
                             
     </script>

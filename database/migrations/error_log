@@ -6726,3 +6726,603 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_073102_create_contact_us_requests_table.php on line 7
+[06-May-2025 10:28:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_133811_create_booking_item_delivery.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_133811_create_booking_item_delivery.php on line 7
+[06-May-2025 10:55:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_update_booking_qoutes_foriegn_changes.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_update_booking_qoutes_foriegn_changes.php on line 7
+[06-May-2025 10:59:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_02_28_222021_create_vendor_messages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_02_28_222021_create_vendor_messages_table.php on line 7
+[06-May-2025 11:05:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2024_05_10_102750_create_user_address_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2024_05_10_102750_create_user_address_table.php on line 7
+[06-May-2025 11:14:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_05_121121_card_saved_column_to_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_05_121121_card_saved_column_to_users_table.php on line 7
+[06-May-2025 11:57:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_121121_add_temp_column_to_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_121121_add_temp_column_to_users_table.php on line 7
+[06-May-2025 12:46:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2024_12_16_143622_add_missing_to_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2024_12_16_143622_add_missing_to_users_table.php on line 7
+[06-May-2025 13:05:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_165705_add_password_reset_time_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_165705_add_password_reset_time_users_table.php on line 7
+[06-May-2025 13:20:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_121121_add_change_column_to_user_ratings_table.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_121121_add_change_column_to_user_ratings_table.php on line 8
+[06-May-2025 14:35:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_02_121121_profile_completed_column_to_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_02_121121_profile_completed_column_to_users_table.php on line 7
+[06-May-2025 14:42:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_vehicle_models.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_vehicle_models.php on line 7
+[06-May-2025 14:55:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_081445_ad_admin_response_booking_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_081445_ad_admin_response_booking_table.php on line 7
+[06-May-2025 15:08:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_manufacturers.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_manufacturers.php on line 7
+[06-May-2025 16:10:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_vehicle_types.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_vehicle_types.php on line 7
+[06-May-2025 16:17:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_faq.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_faq.php on line 7
+[06-May-2025 18:29:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_092020_create_booking_vehicle_relocation.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_092020_create_booking_vehicle_relocation.php on line 7
+[06-May-2025 18:38:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_change_manufacturers.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_change_manufacturers.php on line 7
+[06-May-2025 19:19:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_02_121121_stripe_customer_id_column_to_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_02_121121_stripe_customer_id_column_to_users_table.php on line 7
+[06-May-2025 19:29:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_booking_vehicle_recovery.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_booking_vehicle_recovery.php on line 7
+[06-May-2025 19:45:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_24_121121_add_name_column_to_contact_us_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_24_121121_add_name_column_to_contact_us_table.php on line 7
+[06-May-2025 20:24:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_11_29_084619_create_temp_users.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_11_29_084619_create_temp_users.php on line 7
+[06-May-2025 20:44:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_create_user_cards.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_create_user_cards.php on line 7
+[06-May-2025 20:56:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_165705_add_password_reset_code_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_165705_add_password_reset_code_users_table.php on line 7
+[06-May-2025 21:15:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2024_12_16_143622_add_deleted_to_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2024_12_16_143622_add_deleted_to_users_table.php on line 7
+[06-May-2025 21:23:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2024_12_16_143622_add_active_to_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2024_12_16_143622_add_active_to_users_table.php on line 7
+[06-May-2025 21:34:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2024_12_16_143622_add_first_name_to_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2024_12_16_143622_add_first_name_to_users_table.php on line 7
+[06-May-2025 22:15:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_24_121121_add_name_column_to_booking_item_delivery_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_24_121121_add_name_column_to_booking_item_delivery_table.php on line 7
+[06-May-2025 22:19:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_update_booking_qoutes_change.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_update_booking_qoutes_change.php on line 7
+[06-May-2025 22:45:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_create_contact_us.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_create_contact_us.php on line 7
+[06-May-2025 23:44:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_create_ratings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_create_ratings.php on line 7
+[07-May-2025 00:06:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_08_133754_add_vendor_id_column_in_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_08_133754_add_vendor_id_column_in_users_table.php on line 7
+[07-May-2025 00:07:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_24_121121_add_name_column_to_booking_storage_service.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_24_121121_add_name_column_to_booking_storage_service.php on line 7
+[09-May-2025 05:11:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_02_093403_create_role_permissions_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_02_093403_create_role_permissions_table.php on line 7
+[09-May-2025 18:50:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_112135_add_socail_login_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_112135_add_socail_login_table.php on line 7
+[12-May-2025 07:49:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_29_194056_add_column_companies_banner_about_us.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_29_194056_add_column_companies_banner_about_us.php on line 7
+[12-May-2025 21:03:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172553_create_user_wallets_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172553_create_user_wallets_table.php on line 7
+[13-May-2025 02:19:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172522_create_booking_reviews_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172522_create_booking_reviews_table.php on line 7
+[13-May-2025 03:22:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_25_193443_add_column_total_amount_bookings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_25_193443_add_column_total_amount_bookings.php on line 7
+[14-May-2025 13:22:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_06_03_132832_add_column_company_admin_share.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_06_03_132832_add_column_company_admin_share.php on line 7
+[15-May-2025 00:01:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_22_225620_add_shipping_method_id_bookings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_22_225620_add_shipping_method_id_bookings.php on line 7
+[15-May-2025 05:29:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_133811_create_booking_item_delivery.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_133811_create_booking_item_delivery.php on line 7
+[15-May-2025 12:42:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_02_28_222021_create_vendor_messages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_02_28_222021_create_vendor_messages_table.php on line 7
+[15-May-2025 17:46:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172643_create_user_wallet_transactions_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172643_create_user_wallet_transactions_table.php on line 7
+[15-May-2025 18:04:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_28_113158_create_table_office_relocation.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_28_113158_create_table_office_relocation.php on line 7
+[16-May-2025 21:46:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_26_120859_add_status_to_new_notifications_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_26_120859_add_status_to_new_notifications_table.php on line 7
+[16-May-2025 23:54:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172553_create_user_wallets_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172553_create_user_wallets_table.php on line 7
+[17-May-2025 03:05:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_27_101720_add_buildin_column_booking_home_relocation.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_27_101720_add_buildin_column_booking_home_relocation.php on line 7
+[17-May-2025 03:30:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_30_131147_change_column_description.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_30_131147_change_column_description.php on line 7
+[17-May-2025 04:06:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172206_create_truck_types_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172206_create_truck_types_table.php on line 7
+[17-May-2025 04:36:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2014_10_12_200000_create_password_resets_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2014_10_12_200000_create_password_resets_table.php on line 7
+[17-May-2025 05:31:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_165705_add_password_reset_code_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_165705_add_password_reset_code_users_table.php on line 7
+[17-May-2025 05:41:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_190126_add_foreign_key_contraint_bookings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_190126_add_foreign_key_contraint_bookings.php on line 7
+[17-May-2025 05:52:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_24_232126_alter_column_bookings_truck_type_id_null.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_24_232126_alter_column_bookings_truck_type_id_null.php on line 7
+[17-May-2025 06:00:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_18_100623_add_colum_company_table_user_id.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_18_100623_add_colum_company_table_user_id.php on line 7
+[17-May-2025 06:05:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_112135_add_socail_login_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_112135_add_socail_login_table.php on line 7
+[17-May-2025 06:12:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_create_user_cards.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_create_user_cards.php on line 7
+[17-May-2025 06:32:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_update_booking_qoutes_foriegn_changes.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_update_booking_qoutes_foriegn_changes.php on line 7
+[17-May-2025 06:32:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_change_manufacturers.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_change_manufacturers.php on line 7
+[17-May-2025 06:45:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_create_contact_us.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_create_contact_us.php on line 7
+[17-May-2025 06:50:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_27_212701_change_booking_status_tracking_enum_values.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_27_212701_change_booking_status_tracking_enum_values.php on line 7
+[17-May-2025 06:50:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_17_125531_create_driver_types_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_17_125531_create_driver_types_table.php on line 7
+[17-May-2025 07:12:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_24_115128_create_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_24_115128_create_categories_table.php on line 7
+[17-May-2025 07:55:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_092020_create_booking_vehicle_relocation.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_092020_create_booking_vehicle_relocation.php on line 7
+[17-May-2025 08:00:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_18_193410_change_column_data_booking_qoutes_types.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_18_193410_change_column_data_booking_qoutes_types.php on line 7
+[17-May-2025 08:00:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2014_10_12_100000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2014_10_12_100000_create_users_table.php on line 7
+[17-May-2025 08:01:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_27_220811_create_pages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_27_220811_create_pages_table.php on line 7
+[17-May-2025 08:01:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_190208_add_foreign_key_contraint_booking_reviews.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_190208_add_foreign_key_contraint_booking_reviews.php on line 7
+[17-May-2025 08:05:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_21_140650_add_image_new_notifications.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_21_140650_add_image_new_notifications.php on line 7
+[17-May-2025 08:07:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_19_121319_create_blacklist_tbale.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_19_121319_create_blacklist_tbale.php on line 7
+[17-May-2025 08:55:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172305_create_deligate_attributes_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172305_create_deligate_attributes_table.php on line 7
+[17-May-2025 09:29:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_22_200422_create_shipping_methods_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_22_200422_create_shipping_methods_table.php on line 7
+[17-May-2025 09:30:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_24_200623_add_column_slug_deligates_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_24_200623_add_column_slug_deligates_table.php on line 7
+[17-May-2025 09:32:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_070916_create_join_requests_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_070916_create_join_requests_table.php on line 7
+[17-May-2025 09:37:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_06_03_132832_add_column_company_admin_share.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_06_03_132832_add_column_company_admin_share.php on line 7
+[17-May-2025 09:44:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172132_create_driver_details_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172132_create_driver_details_table.php on line 7
+[17-May-2025 10:08:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172442_create_booking_qoutes_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172442_create_booking_qoutes_table.php on line 7
+[17-May-2025 10:10:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2024_05_10_102750_create_user_address_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2024_05_10_102750_create_user_address_table.php on line 7
+[17-May-2025 10:40:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_24_171657_create_company_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_24_171657_create_company_categories_table.php on line 7
+[17-May-2025 10:51:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_booking_vehicle_recovery.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_booking_vehicle_recovery.php on line 7
+[17-May-2025 11:11:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_081445_add_description_to_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_081445_add_description_to_categories_table.php on line 7
+[17-May-2025 11:14:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_26_110153_create_booking_home_relocations.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_26_110153_create_booking_home_relocations.php on line 7
+[17-May-2025 11:36:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_02_121121_stripe_customer_id_column_to_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_02_121121_stripe_customer_id_column_to_users_table.php on line 7
+[17-May-2025 11:40:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_17_160522_add_columns_lat_log_users.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_17_160522_add_columns_lat_log_users.php on line 7
+[17-May-2025 11:59:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172234_create_deligates_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172234_create_deligates_table.php on line 7
+[17-May-2025 12:08:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2014_10_12_000000_create_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2014_10_12_000000_create_roles_table.php on line 7
+[17-May-2025 12:10:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_manufacturers.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_manufacturers.php on line 7
+[17-May-2025 12:19:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2014_10_12_000000_create_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2014_10_12_000000_create_roles_table.php on line 7
+[17-May-2025 12:36:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_11_29_084619_create_temp_users.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_11_29_084619_create_temp_users.php on line 7
+[17-May-2025 12:38:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_25_193443_add_column_total_amount_bookings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_25_193443_add_column_total_amount_bookings.php on line 7
+[17-May-2025 13:18:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_18_151235_add_address_columns_users.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_18_151235_add_address_columns_users.php on line 7
+[17-May-2025 13:24:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_02_093403_create_role_permissions_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_02_093403_create_role_permissions_table.php on line 7
+[17-May-2025 13:43:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2014_10_12_300000_create_failed_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2014_10_12_300000_create_failed_jobs_table.php on line 7
+[17-May-2025 13:55:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_17_094346_add_column_roles_is_admin.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_17_094346_add_column_roles_is_admin.php on line 7
+[17-May-2025 13:58:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_090946_modify_driver_id_bookings_nullable.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_090946_modify_driver_id_bookings_nullable.php on line 7
+[17-May-2025 14:00:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_05_121121_card_saved_column_to_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_05_121121_card_saved_column_to_users_table.php on line 7
+[17-May-2025 14:01:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_20_155036_add_location_to_driver_details_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_20_155036_add_location_to_driver_details_table.php on line 7
+[17-May-2025 14:01:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_133811_create_booking_item_delivery.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_133811_create_booking_item_delivery.php on line 7
+[17-May-2025 14:04:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_02_121121_profile_completed_column_to_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_02_121121_profile_completed_column_to_users_table.php on line 7
+[17-May-2025 14:17:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172731_create_notifications_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172731_create_notifications_table.php on line 7
+[17-May-2025 14:18:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_13_065242_create_languages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_13_065242_create_languages_table.php on line 7
+[17-May-2025 15:02:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_184120_add_foreign_key_contraint_driver_details.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_184120_add_foreign_key_contraint_driver_details.php on line 7
+[17-May-2025 15:13:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_05_172109_create_table_country_languages.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_05_172109_create_table_country_languages.php on line 7
+[17-May-2025 15:30:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_190029_add_foreign_key_contraint_deligate_attributes.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_190029_add_foreign_key_contraint_deligate_attributes.php on line 7
+[17-May-2025 15:31:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_vehicle_models.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_vehicle_models.php on line 7
+[17-May-2025 16:01:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_060145_create_aboutus_page_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_060145_create_aboutus_page_settings_table.php on line 7
+[17-May-2025 17:11:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_26_111613_create_booking_pictures.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_26_111613_create_booking_pictures.php on line 7
+[17-May-2025 17:18:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_16_092913_create_user_password_resets.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_16_092913_create_user_password_resets.php on line 7
+[17-May-2025 17:50:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_02_28_222021_create_vendor_messages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_02_28_222021_create_vendor_messages_table.php on line 7
+[17-May-2025 17:53:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_28_231534_enable_postgis.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_28_231534_enable_postgis.php on line 6
+[17-May-2025 18:19:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_045654_create_webbanners_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_045654_create_webbanners_table.php on line 7
+[17-May-2025 18:31:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_27_125414_change_picture_column_type.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_27_125414_change_picture_column_type.php on line 7
+[17-May-2025 18:32:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_create_ratings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_create_ratings.php on line 7
+[17-May-2025 18:49:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_140056_create_new_notifications_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_140056_create_new_notifications_table.php on line 7
+[17-May-2025 18:49:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_184036_add_foreign_key_contraint_user_roles.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_184036_add_foreign_key_contraint_user_roles.php on line 7
+[17-May-2025 18:49:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_20_110505_add_column_deligate_attriibutes.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_20_110505_add_column_deligate_attriibutes.php on line 7
+[17-May-2025 18:51:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_172013_add_commission_column_booking_qoutes.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_172013_add_commission_column_booking_qoutes.php on line 7
+[17-May-2025 18:51:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_vehicle_types.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_vehicle_types.php on line 7
+[17-May-2025 18:51:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_20_151756_add_column_is_admin_approved_in_booking_qoutes.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_20_151756_add_column_is_admin_approved_in_booking_qoutes.php on line 7
+[17-May-2025 18:55:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_update_booking_qoutes_change.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_update_booking_qoutes_change.php on line 7
+[17-May-2025 19:06:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_24_052643_create_booking_status_trackings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_24_052643_create_booking_status_trackings.php on line 7
+[17-May-2025 19:33:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2024_04_18_165613_create_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2024_04_18_165613_create_settings_table.php on line 7
+[17-May-2025 19:47:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_05_171740_create_table_countries.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_05_171740_create_table_countries.php on line 7
+[17-May-2025 19:47:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_20_154913_add_location_to_driver_details_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_20_154913_add_location_to_driver_details_table.php on line 7
+[17-May-2025 19:54:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_18_192604_change_column_data_types.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_18_192604_change_column_data_types.php on line 7
+[17-May-2025 19:55:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_17_193740_add_column_address_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_17_193740_add_column_address_table.php on line 7
+[17-May-2025 19:58:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172643_create_user_wallet_transactions_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172643_create_user_wallet_transactions_table.php on line 7
+[17-May-2025 20:05:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_22_234935_create_booking_charges_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_22_234935_create_booking_charges_table.php on line 7
+[17-May-2025 20:16:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_17_224810_change_enum_values_in_reviews_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_17_224810_change_enum_values_in_reviews_table.php on line 7
+[17-May-2025 20:40:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_28_113158_create_table_office_relocation.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_28_113158_create_table_office_relocation.php on line 7
+[17-May-2025 20:52:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172329_create_companies_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172329_create_companies_table.php on line 7
+[17-May-2025 20:53:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172402_create_bookings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172402_create_bookings_table.php on line 7
+[17-May-2025 20:58:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_22_225620_add_shipping_method_id_bookings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_22_225620_add_shipping_method_id_bookings.php on line 7
+[17-May-2025 21:20:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_30_094026_add_is_approved_company.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_30_094026_add_is_approved_company.php on line 7
+[17-May-2025 21:20:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_29_194056_add_column_companies_banner_about_us.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_29_194056_add_column_companies_banner_about_us.php on line 7
+[17-May-2025 21:21:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172522_create_booking_reviews_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172522_create_booking_reviews_table.php on line 7
+[17-May-2025 21:41:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_28_132938_create_booking_storage_services.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_28_132938_create_booking_storage_services.php on line 7
+[17-May-2025 21:53:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_190256_add_foreign_key_contraint_user_wallets.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_190256_add_foreign_key_contraint_user_wallets.php on line 7
+[17-May-2025 21:56:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_064220_create_joinus_page_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_064220_create_joinus_page_settings_table.php on line 7
+[17-May-2025 22:19:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_18_151349_add_documents_columns_driving_details.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_05_18_151349_add_documents_columns_driving_details.php on line 7
+[17-May-2025 22:24:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_faq.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_14_163227_create_faq.php on line 7
+[17-May-2025 22:29:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_190145_add_foreign_key_contraint_booking_qoutes.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_190145_add_foreign_key_contraint_booking_qoutes.php on line 7
+[17-May-2025 22:30:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_165705_add_password_reset_time_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_19_165705_add_password_reset_time_users_table.php on line 7
+[17-May-2025 22:53:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_073102_create_contact_us_requests_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_01_23_073102_create_contact_us_requests_table.php on line 7
+[18-May-2025 00:03:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_29_165153_add_coordinates_to_malls_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_03_29_165153_add_coordinates_to_malls_table.php on line 7
+[18-May-2025 20:19:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172442_create_booking_qoutes_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_15_172442_create_booking_qoutes_table.php on line 7
+[19-May-2025 14:58:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_05_121121_card_saved_column_to_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_05_121121_card_saved_column_to_users_table.php on line 7
+[19-May-2025 21:01:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_create_user_cards.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_03_25_163227_create_user_cards.php on line 7
+[19-May-2025 23:41:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_02_121121_profile_completed_column_to_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2025_04_02_121121_profile_completed_column_to_users_table.php on line 7
+[20-May-2025 02:11:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_20_110505_add_column_deligate_attriibutes.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2023_04_20_110505_add_column_deligate_attriibutes.php on line 7
+[21-May-2025 04:56:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/dxbitprojects/public_html/moovzy1/database/migrations/2014_10_12_300000_create_failed_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/moovzy1/database/migrations/2014_10_12_300000_create_failed_jobs_table.php on line 7

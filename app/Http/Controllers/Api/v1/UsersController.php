@@ -504,7 +504,7 @@ class UsersController extends Controller
         $validator = Validator::make($request->all(), [
             'access_token' => 'required',
             'first_name'  => 'required',
-            'last_name'  => 'required',
+          //  'last_name'  => 'required',
             'user_image'  => 'mimes:jpeg,png,jpg',
             // 'email'  => 'required',
             // 'dial_code'  => 'required',
@@ -542,14 +542,14 @@ class UsersController extends Controller
             }
 
             $trade_license ='';
-        if ($request->file("trade_license")) {
-            $response = image_upload($request, 'users', 'trade_license');
-            if ($response['status']) {
-                $trade_license = $response['link'];
-            }
+        if($request->file('trade_license')){
+        $trade_license = $request->file('trade_license')->store('uploads/trade_licenses', 'public');
+        $user->trade_license= $trade_license;
         }
             $user->first_name    = $request->first_name;
+            if($request->last_name){
             $user->last_name    = $request->last_name;
+            }
             
             $user->name    = $user->first_name.' '.$user->last_name;
 

@@ -217,10 +217,10 @@ class NotificationController extends Controller
                             ];
                             $this->database->getReference()->update($notification_data);
                         }
-            
+           //  dd($user->user_device_token);
                             
                             if (!empty($user->user_device_token)) {
-                    
+                       
                         $res = send_single_notification(
                             $user->user_device_token,
                             [

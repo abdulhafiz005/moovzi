@@ -143,7 +143,7 @@ class AuthController extends Controller
                 return response()->json(['oData' => $o_data,'status' => "0", 'error' => (object) array(), 'message' => trans('invalid credentials')], 200);
             }
         } else {
-            return response()->json(['status' => "0", 'error' => (object) array(), 'message' => trans('validation.invalid_credentials'), 'user' => null], 200);
+            return response()->json(['status' => "0", 'error' => (object) array(), 'message' => trans('invalid credentials'), 'user' => null], 200);
         }
     }
 
@@ -581,7 +581,7 @@ class AuthController extends Controller
             if ($user->firebase_user_key == null) {
                 $fb_user_refrence = $this->database->getReference('Users/')
                     ->push([
-                        'fcm_token' => $user->fcm_token,
+                        'fcm_token' =>  $request->fcm_token,
                         'user_name' => strtolower($user->user_name),
                         'email' => $user->email,
                         'user_id' => $user->id,
@@ -591,6 +591,7 @@ class AuthController extends Controller
             }
 
             $user->user_access_token = $token;
+            $user->user_device_token =  $request->fcm_token;
             $user->save();
             if (config('global.server_mode') == 'local') {
             //    \Artisan::call('update:firebase_node ' . $user->id);
@@ -1159,7 +1160,7 @@ class AuthController extends Controller
                 'error' => (object) $errors,
             ], 200);
         }
-        $user = User::where(['user_access_token' => $request->access_token])->where('role',2)->first();
+        $user = User::where(['user_access_token' => $request->access_token])->first();
         if (!$user) {
             http_response_code(401);
             echo json_encode([
@@ -1180,7 +1181,7 @@ class AuthController extends Controller
             $user->user_access_token = '';
             $user->save();
             return response()->json(['status' => "1",
-                'message' => trans('validation.successfully_deleted_your_account'),
+                'message' => 'User Account deleted',
                 'oData' => [],
                 'errors' => (object) []], 200);
         }

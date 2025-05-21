@@ -22,3 +22,5 @@
 [23-Apr-2025 13:23:25 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/shipping_methods/create.blade.php on line 27
 [28-Apr-2025 11:20:12 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/shipping_methods/create.blade.php on line 26
 [28-Apr-2025 11:20:12 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/shipping_methods/create.blade.php on line 27
+[06-May-2025 11:37:04 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/shipping_methods/create.blade.php on line 26
+[06-May-2025 11:37:04 UTC] PHP Warning:  Undefined variable $status in /home/dxbitprojects/public_html/moovzy1/resources/views/admin/shipping_methods/create.blade.php on line 27

@@ -112,7 +112,7 @@ class User extends Authenticatable
         return $this->belongsTo(Country::class,'nationality','country_id');
     }
 
-    public $appends = ['processed_user_image'];
+    public $appends = ['processed_user_image','processed_trade_license'];
 
     public function getProcessedUserImageAttribute(){
         return get_uploaded_image_url($this->user_image,'user_image_upload_dir');
@@ -162,6 +162,12 @@ class User extends Authenticatable
     public function hasPermission($permission)
     {
         return in_array($permission, $this->permissions ?? []);
+    }
+    public function getProcessedTradeLicenseAttribute(){
+        
+        $profile_image=$this->trade_license;
+        return asset("storage/{$profile_image}");
+        
     }
 }
 
