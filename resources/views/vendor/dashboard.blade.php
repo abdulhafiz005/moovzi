@@ -18,7 +18,7 @@
    }
 </style>
    <div class="row">
-        <div class="col-xl-3 col-lg-4 col-sm-6">
+        <div class="col-xl-3 col-lg-4 col-sm-6 d-none">
             <div class="icon-card mb-30">
                 <div class="icon purple">
                     <i class='bx bx-user' ></i>

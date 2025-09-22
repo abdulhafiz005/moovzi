@@ -48,7 +48,7 @@ class CustomerController extends Controller
             DB::raw('user_status::text as user_status'),
             DB::raw('users.created_at::text as created_at'),
             DB::raw('users.id::text as id')
-        ])->where(['phone_verified' => 1]); //
+        ])->where(['phone_verified' => 1,'role_id'=>3]); //
          return DataTables::of($sqlBuilder)
         ->editColumn('created_at', function ($data) {
 

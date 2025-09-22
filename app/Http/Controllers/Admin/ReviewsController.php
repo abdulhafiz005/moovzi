@@ -139,7 +139,7 @@ class ReviewsController extends Controller
             DB::raw('user_ratings.id::text as id'),
             DB::raw('users.name::text as updated_by'),
 
-        ]);
+        ])->orderBy('user_ratings.id','DESC');
         return DataTables::of($sqlBuilder)
         ->editColumn('created_at',function($data){
             return (new Carbon($data['created_at']))->format('d/m/y H:i A');

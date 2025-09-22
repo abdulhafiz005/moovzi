@@ -115,53 +115,55 @@
            
         // Function to initialize DataTable
         function initializeDataTable() {
-            
-            $('[data-role="ui-datatable1"]').each(function () {
-                var dataTable = $(this);
-                var dataTableSrc = dataTable.data('src');
-                var csrfToken = $('meta[name="csrf-token"]').attr('content');
-                var tableId = dataTable.attr('id');
-                var fromDate = $('[name="from"]').val();
-                var toDate = $('[name="to"]').val();
-                 var requestData = {
-                    from: fromDate,
-                    to: toDate
-                };
-                var urlWithParams = dataTableSrc + '?from=' + fromDate + '&to=' + toDate;
-                
-                 if ($.fn.DataTable.isDataTable(dataTable)) {
-                    dataTable.DataTable().destroy();
-                }
-                
-                 dataTable.DataTable().destroy();
-               $.ajax({
-                    url: urlWithParams,
-                    type: 'POST',
-                    data: requestData,
-                    dataType: 'json', // Assuming the response is JSON
-                    headers: {
-                        'X-CSRF-TOKEN': csrfToken
-                    },
-                    success: function(response) {
-                        console.log(response);
-                        
-                         if (response && Array.isArray(response.data)) {
-                            var dataTableInstance = $('#earning_list').DataTable();
-                                dataTableInstance.clear().rows.add(response.data).draw();
-                        } else {
-                            console.error('Response data is missing or not an array:', response);
-                        }
-                        console.log(response);
-                    },
-                    error: function(xhr, error, thrown) {
-                        console.log('Ajax request error:');
-                        console.log(xhr);
-                        console.log(error);
-                        console.log(thrown);
-                    }
-                });
-            });
+    $('[data-role="ui-datatable1"]').each(function () {
+        var dataTable = $(this);
+        var dataTableSrc = dataTable.data('src');
+        var csrfToken = $('meta[name="csrf-token"]').attr('content');
+        var tableId = dataTable.attr('id');
+        var fromDate = $('[name="from"]').val();
+        var toDate = $('[name="to"]').val();
+        var requestData = {
+            from: fromDate,
+            to: toDate
+        };
+        var urlWithParams = dataTableSrc + '?from=' + fromDate + '&to=' + toDate;
+
+        if ($.fn.DataTable.isDataTable(dataTable)) {
+            dataTable.DataTable().destroy();
         }
+
+        $.ajax({
+            url: urlWithParams,
+            type: 'POST',
+            data: requestData,
+            dataType: 'json',
+            headers: {
+                'X-CSRF-TOKEN': csrfToken
+            },
+            success: function (response) {
+                console.log(response);
+
+                if (response && Array.isArray(response.data)) {
+                    var dataTableInstance = dataTable.DataTable({
+                        ordering: false,   // 🚀 Disable ordering here
+                        searching: true,   // keep searching if you want
+                        paging: true       // keep pagination if you want
+                    });
+                    dataTableInstance.clear().rows.add(response.data).draw();
+                } else {
+                    console.error('Response data is missing or not an array:', response);
+                }
+            },
+            error: function (xhr, error, thrown) {
+                console.log('Ajax request error:');
+                console.log(xhr);
+                console.log(error);
+                console.log(thrown);
+            }
+        });
+    });
+}
+
 
         // Call the function to initialize DataTable
         initializeDataTable();

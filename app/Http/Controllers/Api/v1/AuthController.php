@@ -94,7 +94,7 @@ class AuthController extends Controller
             // _if:device_type,!=,0
         ];
         $messages = [
-            'password.required' => trans('validation.password_required'),
+            'password.required' => trans('password required'),
             'email.required' => trans('validation.email_required'),
             'email.email' => trans('validation.valid_email'),
             'fcm_token.required_if' => trans('validation.fcm_token_required'),
@@ -427,7 +427,7 @@ class AuthController extends Controller
             return response()->json([
                 'status' => "0",
                 'error' => (object) array(),
-                'message' => trans('validation.email_already_registered_please_login'),
+                'message' => trans('email already registered please login'),
             ], 201);
         }
         if (User::where('phone', $request->phone)->where('dial_code', $request->dial_code)->where('deleted', 0)->first() != null) {
@@ -470,6 +470,12 @@ class AuthController extends Controller
         ]);
 
         $TempUser->save();
+        $otp=$otps;
+        $name= $request->first_name . ' ' . $request->last_name;
+       // $name= $user->email;
+         $mailbody = view("mail.forgot_mail", compact('name', 'otp'));
+
+        $res = send_email($request->email,'Your One-Time Password (OTP). !!',$mailbody);
 
 
         $mobile = $request->dial_code . $request->phone;
@@ -625,7 +631,7 @@ class AuthController extends Controller
             return response()->json([
                 'status' => "0",
                 'error' => (object) array(),
-                'message' => trans('validation.code_does_not_match_you_can_request_for_resending_the_code'),
+                'message' => trans('Invalid code. Please try again'),
             ], 200);
         }
     }
@@ -793,7 +799,7 @@ class AuthController extends Controller
             return response()->json([
                 'status' => "0",
                 'error' => (object) array(),
-                'message' => trans('validation.code_does_not_match_you_can_request_for_resending_the_code'),
+                'message' => trans('Invalid code. Please try again'),
             ], 200);
         }
     }
@@ -897,7 +903,7 @@ class AuthController extends Controller
                 if ($user->is_social) {
                     $status = "0";
                     $o_data = (object) [];
-                    $message = trans('validation.not_allowed_to_reset_password_for_social_login_account');
+                    $message = trans('Oops! This feature isn’t available for social accounts.');
                     return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200);
                 }
 
@@ -907,13 +913,9 @@ class AuthController extends Controller
                 User::where("id", $user->id)->update(['password_reset_code' => $token, 'password_reset_time' => $password_reset_time, 'password_reset_otp' => $otp]);
                 $name = $user->name ?? $user->first_name . ' ' . $user->last_name;
                 $res = false;
-                // $mailbody = view("email_templates.forgot_mail", compact('name', 'otp'));
+                $mailbody = view("mail.forgot_mail", compact('name', 'otp'));
 
-                // if (config('global.server_mode') == 'local') {
-                //     \Artisan::call("send:send_forgot_email --uri=" . urlencode($user->email) . " --uri2=" . $otp . " --uri3=" . urlencode($name));
-                // } else {
-                //     exec("php " . base_path() . "/artisan send:send_forgot_email --uri=" . urlencode($user->email) . " --uri2=" . $otp . " --uri3=" . urlencode($name) . " > /dev/null 2>&1 & ");
-                // }
+                $res = send_email($user->email,'Your One-Time Password (OTP)',$mailbody);
 
 
                     $res = true;
@@ -934,7 +936,7 @@ class AuthController extends Controller
 
             } else {
                 $o_data = (object) [];
-                $message = trans('validation.user_not_exist');
+                $message = trans('User not exist');
             }
         }
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200);
@@ -991,7 +993,7 @@ class AuthController extends Controller
                 }
             } else {
                 $message = trans('validation.invalid_otp');
-                // $message = trans('validation.user_not_exist');
+                // $message = trans('User not exist');
             }
         }
         return response()->json(['status' => $status, 'message' => $message, 'errors' => $errors, 'oData' => (object)$o_data]);
@@ -1036,7 +1038,7 @@ class AuthController extends Controller
                 }
             } else {
                 $message = trans('validation.invalid_otp');
-                // $message = trans('validation.user_not_exist');
+                // $message = trans('User not exist');
             }
         }
         return response()->json(['status' => $status, 'message' => $message, 'errors' => $errors, 'oData' => $o_data]);
@@ -1091,7 +1093,7 @@ class AuthController extends Controller
 
             } else {
                 $o_data = (object) [];
-                $message = trans('validation.user_not_exist');
+                $message = trans('User not exist');
             }
         }
         return response()->json(['status' => $status, 'error' => $errors, 'message' => $message, 'oData' => $o_data], 200);

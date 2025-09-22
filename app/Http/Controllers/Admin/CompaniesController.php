@@ -52,6 +52,7 @@ class CompaniesController extends Controller
         $datamain = Settings::find('1');
         
         $admin_share = $datamain->service_charge;
+        $password_sent=1;
         $company_share = '';
         if($id){
 
@@ -88,6 +89,7 @@ class CompaniesController extends Controller
         $site_modules = config('crud.site_modules');
         $operations   = config('crud.operations');
         $route_back = route('company.list');
+        
         return view('admin.company.create',compact('password_sent','mode', 'page_heading','company_license','id','company_name','first_name','last_name','account_type','company_status','logo','banner','about_us','operations','site_modules','address','latitude','longitude','company_email','dial_code','company_email','phone','categories','is_approved','admin_share','company_share','route_back'));
 
     }
@@ -108,6 +110,7 @@ class CompaniesController extends Controller
                 $message = 'Validation error';
                 $errors['account_type'] = 'Account type is required';
             }else{
+                
                 if($id){
 
                     if($request->account_type == '0'){
@@ -202,7 +205,197 @@ class CompaniesController extends Controller
                                 $response = image_upload($request,'comapny','company_license');
                                 
                                 if($response['status']){
+                                   
                                     $company->company_license= $response['link'];
+                                     $user->profile_completed=1;
+                                    $user->save();
+                                }
+                                    
+                                $company->save();
+
+                                $selectedCategories = $request->categories;
+                                $allCategories = $company->categories->pluck('id');
+                                if(count($allCategories) > 0){
+                                    $allCategories = $allCategories->toArray();
+                                }else{
+                                    $allCategories = [];
+                                }
+
+                                // Filter out unselected categories
+                                $unselectedCategories = array_diff($allCategories, $selectedCategories);
+                               
+                                // Update selected categories
+                                $company->categories()->sync($selectedCategories);
+
+                                // Remove unselected categories
+                                $company->categories()->detach($unselectedCategories);
+                            }
+                        }
+                        else{   
+
+                            $user = User::find($id);
+                            $user->name = $request->company_name ?? ($request->first_name." ".$request->last_name);
+                            $user->email = $request->email;
+                            if($request->password != null){
+                                $user->password = Hash::make($request->password);
+                            }
+                            $user->dial_code = $request->dial_code;
+                            $user->phone = $request->phone;
+                            $user->phone_verified = 1;
+                            $user->role_id = 4;
+                            $user->status = $request->company_status;
+                            $user->address = $request->address;
+                            $user->latitude = $request->latitude;
+                            $user->longitude = $request->longitude;
+                            $user->save();
+
+                            if(!empty($user)){
+                                 if($user->password_sent==0){
+                                $link = url('portal');
+                                $password=$request->password;
+                                $mailbody =  view("mail.registration_password_successful",compact('user','password','link'));
+                                $res = send_email($user->email,'Welcome to MOOVZY - your account is approved',$mailbody);
+                                $user->password_sent=1;
+                                $user->save();
+                                }
+                                $company   = Company::where('user_id',$id)->first();
+                                $company->name    = $request->company_name;
+                                $company->first_name    = $request->first_name;
+                                $company->last_name    = $request->last_name;
+                                $company->account_type  = $request->account_type;
+                                $company->about_us  = $request->about_us;
+                                $company->admin_share  = $request->admin_share;
+                                $company->company_share  = ($request->company_share)?$request->company_share:0;
+                                $company->status  = $request->company_status;
+                                $company->save();     
+
+                                $selectedCategories = $request->categories;
+                                if(!empty($selectedCategories)){
+                                $allCategories = $company->categories->pluck('id');
+                                if(count($allCategories) > 0){
+                                    $allCategories = $allCategories->toArray();
+                                }else{
+                                    $allCategories = [];
+                                }
+
+                                // Filter out unselected categories
+                                $unselectedCategories = array_diff($allCategories, $selectedCategories);
+                               
+                                // Update selected categories
+                                $company->categories()->sync($selectedCategories);
+
+                                // Remove unselected categories
+                                $company->categories()->detach($unselectedCategories);
+                                }
+                            }
+
+
+                        }
+
+                        $status = "1";
+                        $message = "Company Updated Successfully";
+                    }
+                }
+                else{
+                    
+                    if($request->account_type == '0'){
+            
+                        $rules = [
+                            'categories'   => 'required',
+                            'account_type' => 'required',
+                            'first_name' => 'required',
+                            'last_name' => 'required',
+                            'email' => 'required|unique:users,email',
+                            'dial_code' => 'required',
+                            'phone' => 'required|unique:users,phone',
+                            'address' => 'required',
+                            'latitude' => 'required',
+                            'longitude' => 'required',
+                            'about_us' => 'required',
+                        ];
+                    }else{
+                        $rules = [
+                            'account_type' => 'required',
+                            'company_name' => 'required',
+                            'email' => 'required|unique:users,email',
+                            'dial_code' => 'required',
+                            'phone' => 'required|unique:users,phone',
+                            
+                        ];
+                    }
+                    ;
+                    
+                     
+                          $rules['password'] = 'required';
+                      
+                    $validator = Validator::make($request->all(),$rules);
+            
+                    if ($validator->fails()) {
+                        $status = "0";
+                        $message = "Validation error occured";
+                        $errors = $validator->messages();
+                    }
+                    else {
+
+                        if($request->file("logo") != null || $request->file("company_license") != null || $request->file("banner") != null){
+
+                            $user =new User;
+                            $user->name = $request->company_name ?? ($request->first_name." ".$request->last_name);
+                            $user->email = $request->email;
+                           
+                                $user->password = Hash::make($request->password);
+                          
+                            $user->dial_code = $request->dial_code;
+                            $user->phone = $request->phone;
+                            $user->phone_verified = 1;
+                            $user->role_id = 4;
+                            $user->status = $request->company_status;
+                            $user->address = $request->address;
+                            $user->latitude = $request->latitude;
+                            $user->longitude = $request->longitude;
+                            $user->save();
+                            
+
+                            if(!empty($user)){
+                               
+                                if($user->password_sent==0){
+                                $link = url('portal');
+                                $password=$request->password;
+                                $mailbody =  view("mail.registration_password_successful",compact('user','password','link'));
+                                $res = send_email($user->email,'Welcome to MOOVZY - your account is approved. !!',$mailbody);
+                                $user->password_sent=1;
+                                $user->save();
+                                }
+                                
+                                $company   =new  Company;
+                                $company->user_id=$user->id;
+                                $company->name    = $request->company_name;
+                                $company->first_name    = $request->first_name;
+                                $company->last_name    = $request->last_name;
+                                $company->account_type  = $request->account_type;
+                                $company->status  = $request->company_status;
+                                $company->about_us  = $request->about_us;
+                                $company->admin_share  = $request->admin_share;
+                                $company->company_share  = ($request->company_share)?$request->company_share:0;
+                                $response = image_upload($request,'comapny','logo');
+                                
+                                if($response['status']){
+                                    $company->logo= $response['link'];
+                                }
+
+                                $response = image_upload($request,'comapny','banner');
+                                
+                                if($response['status']){
+                                    $company->banner = $response['link'];
+                                }
+                                    
+                                $response = image_upload($request,'comapny','company_license');
+                                
+                                if($response['status']){
+                                   
+                                    $company->company_license= $response['link'];
+                                     $user->profile_completed=1;
+                                    $user->save();
                                 }
                                     
                                 $company->save();
@@ -301,34 +494,25 @@ class CompaniesController extends Controller
 
         // $sqlBuilder =  DB::table('variations')
 
-        $sqlBuilder = User::join('companies','companies.user_id','=','users.id')->select([
-            DB::raw('users.name::text as company_name'),
-            DB::raw('users.email::text as company_email'),
-            DB::raw('companies.account_type::text as account_type'),
-            DB::raw('companies.is_approved::text as is_approved'),
-            DB::raw('users.dial_code::text as dial_code'),
-            DB::raw('users.phone::text as phone'),
-            DB::raw('users.status::text as status'),
-            DB::raw('users.status::text as status_text'),
-            DB::raw('users.created_at::text as created_at'),
-            DB::raw('users.id::text as id'),
-             DB::raw('users.profile_completed::text as profile_completed'),
-             DB::raw('users.card_saved::text as card_saved'),
-             
-        ])->whereNotIn('users.id', function($query) {
-            $query->select('user_id')
-                  ->from('blacklists')
-                  ->whereColumn('users.id','=','blacklists.user_id');
-        })->where('role_id',4)
-        ->addSelect(['total_new_requests' => Booking::selectRaw('count(*) as total_new_requests')
-            ->whereColumn('companies.user_id', 'bookings.company_id')
-            ->where('bookings.admin_response','pending')])
-        ->addSelect(['total_inprogress_requests' => Booking::selectRaw('count(*) as total_inprogress_requests')
-            ->whereColumn('companies.user_id', 'bookings.company_id')
-            ->where('bookings.admin_response','approved')->where('bookings.status','!=','delivered')])
-        ->addSelect(['total_delivered_requests' => Booking::selectRaw('count(*) as total_delivered_requests')
-            ->whereColumn('companies.user_id', 'bookings.company_id')
-            ->where('bookings.admin_response','approved')->where('bookings.status','=','customer_accepted')->where('bookings.is_paid','=','yes')])->orderBy('users.id','DESC');
+         $sqlBuilder = User::leftJoin('companies','companies.user_id','=','users.id')
+    ->select([
+        DB::raw('users.name::text as company_name'),
+        DB::raw('users.email::text as company_email'),
+        DB::raw('companies.account_type::text as account_type'),
+        DB::raw('companies.is_approved::text as is_approved'),
+        DB::raw('users.dial_code::text as dial_code'),
+        DB::raw('users.phone::text as phone'),
+        DB::raw('users.status::text as status'),
+        DB::raw('users.status::text as status_text'),
+        DB::raw('users.created_at::text as created_at'),
+        DB::raw('users.id::text as id'),
+        DB::raw('users.profile_completed::text as profile_completed'),
+        DB::raw('users.card_saved::text as card_saved'),
+    ])
+    ->where('users.role_id', 4)
+    ->distinct('users.id') // ✅ guarantees 1 row per user
+    ->orderBy('users.id','DESC');
+;
          return DataTables::of($sqlBuilder)
         ->editColumn('created_at',function($data){
             return (new Carbon($data['created_at']))->format('d/m/y H:i A');

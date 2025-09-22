@@ -107,6 +107,10 @@ class HomeController extends Controller
             'subject' => $validated['subject'],
             'message' => $validated['message'],
         ]);
+        $name=$validated['name'];
+        $mailbody =  view("mail.contact_mail",compact('name'));
+       
+        $res = send_contact_email($validated['email'],'Thank You For Contacting Us!!',$mailbody);
 
         return response()->json(['success' => true, 'message' => 'Your message has been sent!']);
     }
@@ -340,11 +344,18 @@ class HomeController extends Controller
                             'email'     => 'required|unique:users',
                             'dial_code' => 'required',
                             'phone'     => 'required|unique:users',
-                            'company_license' => 'required',
+                            'company_license' => 'required|file|mimes:jpg,jpeg,png,pdf|max:2048',
                         ];
+                    $messages = [
+                'company_license.uploaded' => 'The company license could not be uploaded. Please try again or use a smaller file.',
+                'company_license.required' => 'Please upload your company license.',
+                'company_license.file'     => 'The uploaded file must be valid.',
+                'company_license.mimes'    => 'Only JPG, JPEG, PNG, or PDF files are allowed.',
+                'company_license.max'      => 'The company license may not be larger than 2MB.',
+            ];
                     }
 
-                    $validator = Validator::make($request->all(),$rules);
+                    $validator = Validator::make($request->all(),$rules, $messages);
             
                     if ($validator->fails()) {
                         $status = "0";

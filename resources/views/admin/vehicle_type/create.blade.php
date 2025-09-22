@@ -16,7 +16,7 @@
                             </div>
                         </div>
                         <div class="col-md-6 mb-2">
-                            <div class="form-group">
+                            <div class="form-group d-none">
                                 <label> Name Arabic<b class="text-danger">*</b></label>
                                 <input type="text" name="name_ar" dir="rtl" class="form-control" required
                                     data-parsley-required-message="Enter Model Name Arabic" value="{{$model->model_ar??''}}">

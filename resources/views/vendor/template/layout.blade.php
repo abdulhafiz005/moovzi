@@ -163,7 +163,7 @@
                                     <span class="text"> Delivered </span>
                                 </a>
                             </li>
-                            <li>
+                            <li class="d-none">
                                 <a href="{{route('vendor.bookings.list.rejected')}}"
                                 class="@if(in_array(\Route::currentRouteName(),['vendor.bookings.list.rejected'])) active @endif"  
                                 >

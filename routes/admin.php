@@ -88,7 +88,7 @@ Route::post('bookings/get_new_booking_list/{status}','Admin\BookingController@ge
 Route::get('bookings/approve/{id}','Admin\BookingController@booking_approve')->name('booking.approve');
 Route::get('bookings/reject/{id}','Admin\BookingController@booking_reject')->name('booking.reject');
 Route::get('bookings/list_total','Admin\BookingController@index_total')->name('bookings.list.total');
-Route::post('bookings/gettotalbookingList','Admin\BookingController@gettotalbookingList')->name('gettotalbookingList');
+Route::post('bookings/gettotalbookingList','Admin\BookingController@getnewbookingList')->name('gettotalbookingList');
 
 
 

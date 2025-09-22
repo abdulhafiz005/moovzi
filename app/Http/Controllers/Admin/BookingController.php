@@ -1198,7 +1198,7 @@ class BookingController extends Controller
     }
     
     
-    public function getnewbookingList($status){
+    public function getnewbookingList($status=''){
         
         $sqlBuilder = Booking::join('users as customers','customers.id','=','bookings.sender_id')->join('categories','categories.id','=','bookings.category_id')->
         select([
@@ -1211,7 +1211,11 @@ class BookingController extends Controller
             DB::raw('bookings.status::text as booking_status'),
             DB::raw('bookings.admin_response::text as admin_response'),
         ])->addSelect(['total_companies' => CompanyCategory::selectRaw('count(*) as total_categories')
-            ->whereColumn('categories.id', 'company_categories.category_id')])->where('admin_response',$status)->orderBy('bookings.id','DESC');//
+            ->whereColumn('categories.id', 'company_categories.category_id')])
+            ->when($status, function ($query) use ($status) {
+            return $query->where('bookings.admin_response', $status);
+        })
+            ->orderBy('bookings.id','DESC');//
        return DataTables::of($sqlBuilder)
        ->editColumn('created_at', function ($data) {
             return (new Carbon($data['created_at']))->format('d/m/y H:i A');

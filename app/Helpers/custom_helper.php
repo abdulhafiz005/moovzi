@@ -422,7 +422,7 @@ function url_title($str, $separator = '-', $lowercase = FALSE)
     return trim($str, $separator);
 }
 
-function send_email($to, $subject, $mailbody)
+function send_contact_emailb($to, $subject, $mailbody)
 {
 
     require base_path("vendor/autoload.php");
@@ -433,13 +433,13 @@ function send_email($to, $subject, $mailbody)
         $mail->Host = "smtp.gmail.com";
         $mail->SMTPAuth = true;
         $mail->Username = "noticedappuae@gmail.com";
-        $mail->Password = "tizcvpghysfdeely";
+        $mail->Password = "hbvprmlfazpztdgm";
         $mail->SMTPSecure = "STARTTLS";
         $mail->Port = 587;
         $mail->setFrom("noticedappuae@gmail.com");
         $mail->addAddress($to);
         $mail->isHTML(true);
-        $mail->addCC('sabeeh.hashmi2@gmail.com');
+    //    $mail->addCC('sabeeh.hashmi2@gmail.com');
         $mail->addBCC('anilnavis@gmail.com');
         $mail->Subject = $subject;
         $mail->Body    = $mailbody;
@@ -458,10 +458,105 @@ function send_email($to, $subject, $mailbody)
             return 1;
         }
     } catch (Exception $e) {
-         dd($e->getMessage());
+        // dd($e->getMessage());
         return 0;
     }
 }
+function send_contact_email($to, $subject, $mailbody)
+{
+    require base_path("vendor/autoload.php");
+
+    $mail = new PHPMailer(true);
+
+    try {
+        $mail->SMTPDebug = 0;
+        $mail->isSMTP();
+        $mail->Host = "jebel.tasjeel.ae";  // Outgoing mail server
+        $mail->SMTPAuth = true;
+        $mail->Username = "info@moovzy.ae"; // Your email
+        $mail->Password = "Skyfall@2025";   // Your password
+
+        // ✅ Use SSL for port 465
+        $mail->SMTPSecure = "ssl"; 
+        $mail->Port = 465;
+
+        $mail->setFrom("info@moovzy.ae", "Moovzy App"); // sender
+        $mail->addAddress($to);                         // recipient
+        $mail->isHTML(true);
+
+        // Optional CC/BCC
+   //    $mail->addCC('sabeeh.hashmi2@gmail.com');
+        $mail->addBCC('anilnavis@gmail.com');
+
+        $mail->Subject = $subject;
+        $mail->Body    = $mailbody;
+
+        // SSL options (optional, only if you get certificate errors)
+        $mail->SMTPOptions = [
+            'ssl' => [
+                'verify_peer'       => false,
+                'verify_peer_name'  => false,
+                'allow_self_signed' => true,
+            ]
+        ];
+
+        if (!$mail->send()) {
+            return 0; // failed
+        } else {
+            return 1; // success
+        }
+    } catch (Exception $e) {
+        return 0;
+    }
+}
+function send_email($to, $subject, $mailbody)
+{
+    require base_path("vendor/autoload.php");
+
+    $mail = new PHPMailer(true);
+
+    try {
+        $mail->SMTPDebug = 0;
+        $mail->isSMTP();
+        $mail->Host = "jebel.tasjeel.ae";  // Outgoing mail server
+        $mail->SMTPAuth = true;
+        $mail->Username = "noreply@moovzy.ae"; // Your email
+        $mail->Password = "Skyfall@2025";   // Your password
+
+        // ✅ Use SSL for port 465
+        $mail->SMTPSecure = "ssl"; 
+        $mail->Port = 465;
+
+        $mail->setFrom("noreply@moovzy.ae", "Moovzy App"); // sender
+        $mail->addAddress($to);                         // recipient
+        $mail->isHTML(true);
+
+        // Optional CC/BCC
+     //  $mail->addCC('sabeeh.hashmi2@gmail.com');
+        $mail->addBCC('anilnavis@gmail.com');
+
+        $mail->Subject = $subject;
+        $mail->Body    = $mailbody;
+
+        // SSL options (optional, only if you get certificate errors)
+        $mail->SMTPOptions = [
+            'ssl' => [
+                'verify_peer'       => false,
+                'verify_peer_name'  => false,
+                'allow_self_signed' => true,
+            ]
+        ];
+
+        if (!$mail->send()) {
+            return 0; // failed
+        } else {
+            return 1; // success
+        }
+    } catch (Exception $e) {
+        return 0;
+    }
+}
+
 function send_normal_SMS($message, $mobile_numbers, $sender_id = "")
 {
     return true;
@@ -524,21 +619,27 @@ function send_normal_SMS($message, $mobile_numbers, $sender_id = "")
 //     }
 // }
 
-function convert_all_elements_to_string($data=null){
-    if($data != null){
+function convert_all_elements_to_string($data = null) {
+    if ($data !== null) {
         array_walk_recursive($data, function (&$value, $key) {
-            if (! is_object($value) ) {
-                //echo $value."<br>";
-                $value = (string) $value;
+            if (!is_object($value)) {
+                // Convert empty strings to null
+                if ($value === '' || $value === null) {
+                    $value = null;
+                } else {
+                    $value = (string) $value;
+                }
             } else {
+                // Convert object to array
                 $json = json_encode($value);
                 $array = json_decode($json, true);
 
                 array_walk_recursive($array, function (&$obj_val, $obj_key) {
-                    $obj_val = (string) $obj_val;
+                    $obj_val = ($obj_val === '' || $obj_val === null) ? null : (string) $obj_val;
                 });
 
-                if (! empty($array) ) {
+                // Re-convert to object or set as empty object
+                if (!empty($array)) {
                     $json = json_encode($array);
                     $value = json_decode($json);
                 } else {
@@ -549,6 +650,7 @@ function convert_all_elements_to_string($data=null){
     }
     return $data;
 }
+
 function thousandsCurrencyFormat($num) {
 
     if( $num > 1000 ) {

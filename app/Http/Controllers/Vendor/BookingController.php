@@ -422,11 +422,12 @@ class BookingController extends Controller
        
         
         }
+        $auth_id =isset(Auth::user()->id);
         
-        //  if(empty($company) && $request->acknowledge==1){
-        //  $page_title='Vendor Login';
-        // return view('vendor.login',compact('page_title'));
-        // }
+         if(empty($auth_id) && $request->acknowledge==1){
+         $page_title='Vendor Login';
+        return view('vendor.login',compact('page_title'));
+        }
        
        
        // dd($view);
@@ -1572,7 +1573,7 @@ class BookingController extends Controller
                     Mail::to($data['company']->email)->send(new DriverRequestMail($data));
                 }
 
-                $o_data['redirect'] = route('vendor.bookings.list');
+                $o_data['redirect'] = route('vendor.bookings.list.new');
                 $status = "1";
                 $message = "Quote Sent Successfully";
                 $errors     = [];

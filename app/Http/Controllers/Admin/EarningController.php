@@ -56,7 +56,7 @@ class EarningController extends Controller
                                 $query->whereBetween('bookings.created_at', [$data['from'], $data['to']]);    
                             }
                         })
-                        ->orderBy('bookings.id','DESC')
+                        ->orderBy('bookings.id','desc')
                         ->where('bookings.status','customer_accepted')
                         ->where('bookings.is_paid','yes');
 
