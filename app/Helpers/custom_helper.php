@@ -487,6 +487,7 @@ function send_contact_email($to, $subject, $mailbody)
         // Optional CC/BCC
    //    $mail->addCC('sabeeh.hashmi2@gmail.com');
         $mail->addBCC('anilnavis@gmail.com');
+        $mail->addCC('info@moovzy.ae');
 
         $mail->Subject = $subject;
         $mail->Body    = $mailbody;

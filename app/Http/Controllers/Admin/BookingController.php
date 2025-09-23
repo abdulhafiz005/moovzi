@@ -1207,6 +1207,7 @@ class BookingController extends Controller
             DB::raw('categories.id::text as category_id'),
             DB::raw('categories.name::text as category_name'),
             DB::raw('customers.name::text as customer_name'),
+            DB::raw('customers.id::text as customer_id'),
             DB::raw('bookings.created_at::text as created_at'),
             DB::raw('bookings.status::text as booking_status'),
             DB::raw('bookings.admin_response::text as admin_response'),
@@ -1214,8 +1215,8 @@ class BookingController extends Controller
             ->whereColumn('categories.id', 'company_categories.category_id')])
             ->when($status, function ($query) use ($status) {
             return $query->where('bookings.admin_response', $status);
-        })
-            ->orderBy('bookings.id','DESC');//
+        });
+            // ->orderBy('bookings.id','DESC');//
        return DataTables::of($sqlBuilder)
        ->editColumn('created_at', function ($data) {
             return (new Carbon($data['created_at']))->format('d/m/y H:i A');
@@ -1239,8 +1240,12 @@ class BookingController extends Controller
              $html .= '<br><small> Total Companies ('.$data['total_companies'].') </small>';
              return $html;
         })
-
-
+        ->editColumn('customer_name', function($data){
+            if ($data['customer_id']) {
+                return '<a href="'. route('customer.view.data', ['id' => encrypt($data['id'])]) .'" target="_blank">'.$data['customer_name'].'</a>';
+            }
+            return $data['customer_name'] ?? '-';
+        })
         ->addColumn('action', function ($data) {
             $html = '<div class="dropdown custom-dropdown">
                 <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink7"
@@ -1274,167 +1279,107 @@ class BookingController extends Controller
             </div>';
             return $html;
         }) 
-        ->rawColumns(['booking_status','is_paid', 'action','qouted_amount','category_name'])
+        ->rawColumns(['booking_status','is_paid', 'action','qouted_amount','category_name', 'customer_name'])
         ->make(true);
 
     }
 
+    public function getdeliveredbookingList()
+    {
+        $sqlBuilder = Booking::join('users as customers', 'customers.id', '=', 'bookings.sender_id')
+            ->join('categories', 'categories.id', '=', 'bookings.category_id')
+            ->leftJoin('users as companies', 'companies.id', '=', 'bookings.company_id')
+            ->select([
+                'bookings.id as id',
+                'bookings.booking_number as booking_number',
+                'customers.name as customer_name',
+                'companies.name as company_name',
+                'categories.id as category_id',
+                'categories.name as category_name',
+                'bookings.status as booking_status',
+                'bookings.qouted_amount as qouted_amount',
+                'bookings.comission_amount as comission_amount',
+                'bookings.is_paid as is_paid',
+                'bookings.created_at as created_at',
+            ])
+            ->where('admin_response', 'approved')
+            ->where('bookings.status', 'customer_accepted')
+            ->where('bookings.is_paid', 'yes');
 
-    public function getdeliveredbookingList(){
+        return DataTables::of($sqlBuilder)
+            ->editColumn('booking_number', fn($data) => $data->booking_number)
 
-        $sqlBuilder = Booking::join('users as customers','customers.id','=','bookings.sender_id')->join('categories','categories.id','=','bookings.category_id')
-        ->leftJoin('users as companies','companies.id','=','bookings.company_id')
-        ->select([
-            DB::raw('bookings.id::text as id'),
-            DB::raw('bookings.booking_number::text as booking_number'),
-            DB::raw('customers.name::text as customer_name'),
-            DB::raw('companies.name::text as company_name'),
-            DB::raw('categories.id::text as category_id'),
-            DB::raw('categories.name::text as category_name'),
-            DB::raw('bookings.status::text as booking_status'),
-            DB::raw('bookings.qouted_amount::text as qouted_amount'),
-            DB::raw('bookings.comission_amount::text as comission_amount'),
-            DB::raw('bookings.is_paid::text as is_paid'),
-            DB::raw('bookings.created_at::text as created_at'),
-        ])->where('admin_response','approved')->where('bookings.status','customer_accepted')->where('bookings.is_paid','yes')->orderBy('bookings.id','DESC');//
-        
-    return DataTables::of($sqlBuilder)
-        ->editColumn('booking_number', function ($data) {
-            $html = '';
-            $html .= $data['booking_number'];
-            return $html;
-        })
-        ->filterColumn('category_name',  function ($query, $keyword) {
-                // Apply search to the cust_name column in the database
-                $query->orWhere('categories.name', 'ilike', "%{$keyword}%");
+            ->filterColumn('category_name', fn($query, $keyword) =>
+                $query->where('categories.name', 'ilike', "%{$keyword}%")
+            )
+            ->filterColumn('customer_name', fn($query, $keyword) =>
+                $query->where('customers.name', 'ilike', "%{$keyword}%")
+            )
+            ->filterColumn('booking_status', fn($query, $keyword) =>
+                $query->where('bookings.status', 'ilike', "%{$keyword}%")
+            )
+
+            ->editColumn('created_at', fn($data) =>
+                (new Carbon($data->created_at))->format('d/m/y H:i A')
+            )
+
+            ->editColumn('qouted_amount', function ($data) {
+                return ($data->company_name ?? 'Not Approved Yet') . '<br />(' .
+                    (number_format($data->qouted_amount, 2) ?? number_format(0)) . ')';
             })
-            ->filterColumn('customer_name', function ($query, $keyword) {
-                // Apply search to the cust_name column in the database
-                $query->orWhere('customers.name', 'ilike', "%{$keyword}%");
+
+            ->editColumn('is_paid', function ($data) {
+                $status = $data->is_paid === 'yes' ? 'PAID' : 'UNPAID';
+                $status_color = $data->is_paid === 'yes' ? 'info' : 'danger';
+                return '<span class="badge badge-' . $status_color . '">' . $status . '</span>';
             })
-            ->filterColumn('booking_status', function ($query, $keyword) {
-                // Apply search to the cust_name column in the database
-                $query->orWhere('bookings.status', 'ilike', "%{$keyword}%");
-            })->editColumn('created_at', function ($data) {
-            return (new Carbon($data['created_at']))->format('d/m/y H:i A');
-        })->editColumn('qouted_amount', function ($data) {
-            $html = '';
-            $html .= $data['company_name'] ?? 'Not Approved Yet';
-            $html .= '<br />';
-            $html .= '('.(number_format($data['qouted_amount'],2) ?? number_format(0)).')';
-            return $html;
-        })->editColumn('is_paid', function ($data) {
-            $status = '';
-            $status_color = '';
-            if($data['is_paid'] != 'yes'){
-                $status = 'UNPAID';
-                $status_color = 'danger';
-            }
-            else{
-                $status = 'PAID';
-                $status_color = 'info';
-            }
 
-            $statuses = ['unpaid','paid'];
+            ->editColumn('booking_status', function ($data) {
+                $map = [
+                    'customer_requested' => ['Customer Requested', 'secondary'],
+                    'company_qouted'    => ['Company Quoted', 'warning'],
+                    'customer_accepted' => ['Customer Quote Accepted', 'success'],
+                    'journey_started'   => ['Journey Started', 'info'],
+                    'item_collected'    => ['Item Collected', 'info'],
+                    'on_the_way'        => ['On The Way', 'info'],
+                    'delivered'         => ['Delivered', 'primary'],
+                ];
+                [$status, $color] = $map[$data->booking_status] ?? ['Unknown', 'dark'];
+                return '<span class="badge badge-' . $color . '">' . $status . '</span>';
+            })
 
-            $html = '';
-
-            $html = '<span class="badge badge-'.$status_color.'">'.$status.'</span>';
- 
-            return $html;
-        })->editColumn('booking_status', function ($data) {
-            $status = '';
-            $status_color = '';
-            if($data['booking_status'] == 'customer_requested'){
-                $status = 'Customer Requested';
-                $status_color = 'secondary';
-            }
-            else if($data['booking_status'] == 'company_qouted'){
-                $status = 'Company Quoted';
-                $status_color = 'warning';
-            }
-            else if($data['booking_status'] == 'customer_accepted'){
-                $status = 'Customer Quote Accepted';
-                $status_color = 'success';
-            }
-            else if($data['booking_status'] == 'journey_started'){
-                $status = 'Journey Started';
-                $status_color = 'info';
-            }
-            else if($data['booking_status'] == 'item_collected'){
-                $status = 'Item Collected';
-                $status_color = 'info';
-            }
-            else if($data['booking_status'] == 'on_the_way'){
-                $status = 'On The Way';
-                $status_color = 'info';
-            }
-            else if($data['booking_status'] == 'delivered'){
-                $status = 'Delivered';
-                $status_color = 'primary';
-            }
-            $statuses = ['customer_requested','company_qouted','customer_accepted','item_collected','on_the_way','delivered'];
-
-            $html = '';
-            if (get_user_permission('bookings', 'u')) {
-               
-                $html = '<span class="badge badge-'.$status_color.'">'.$status.'</span>';
-
-                // $html .= '<div class="dropdown" >';
-                // $html .=            '<button class="btn btn-'.$status_color.' dropdown-toggle" type="button" data-toggle="dropdown">
-                //                 '. $status.'
-                //             <span class="caret"></span></button>';
-
-                // $html .=   '<ul class="dropdown-menu">';
-                // foreach($statuses as $st){
-                //     if(strtoupper(str_replace('_',' ',$st)) == $status){
-                //         continue;
-                //     }
-
-                //     $route = route('booking_status',['id' => $data['id'],'status' => $st]);
-                //     $html .= '<li><a class="dropdown-item" href="'.$route.'">'.strtoupper(str_replace('_',' ',$st)) .'</a></li>';
-                // }
-                
-                // $html .=    '</ul>';
-                // $html .=    '</div>';
-            }else{
-                $html = '<span class="badge badge-'.$status_color.'">'.$status.'</span>';
-            } 
-            return $html;
-        })
-        ->addColumn('action', function ($data) {
-            $html = '<div class="dropdown custom-dropdown">
-                <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink7"
+            ->addColumn('action', function ($data) {
+                $html = '<div class="dropdown custom-dropdown">
+                    <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink7"
                     data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
                     <i class="flaticon-dot-three"></i>
-                </a>
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="dropdownMenuLink7">';
+                if (get_user_permission('bookings', 'v')) {
+                    $html .= '<a class="dropdown-item"
+                            href="' . route('bookings.view', ['id' => encrypt($data->id)]) . '">
+                            <i class="bx bx-show"></i> View</a>';
+                }
+                if (get_user_permission('bookings', 'u')) {
+                    $html .= '<a class="dropdown-item"
+                            href="' . route('booking.qoutes', ['id' => encrypt($data->id), 'type'=>'Delivery']) . '">
+                            <i class="bx bxs-truck"></i> Company Quotes</a>';
+                }
+                $html .= '</div></div>';
+                return $html;
+            })
 
-                <div class="dropdown-menu" aria-labelledby="dropdownMenuLink7">';
-            if (get_user_permission('bookings', 'v')) {
-                $html .= '<a class="dropdown-item"
-                        href="' . route('bookings.view', ['id' => encrypt($data['id'])]) . '"><i
-                            class="bx bx-show"></i> View</a>';
-            }
-           if (get_user_permission('bookings', 'u')) {
-            //    $html .= '<a class="dropdown-item"
-            //            href="' . route('bookings.edit', ['id' => encrypt($data['id'])]) . '"><i
-            //                class="flaticon-pencil-1"></i> Edit</a>';
+            ->orderColumn('id', 'bookings.id $1')
+            ->orderColumn('booking_number', 'bookings.booking_number $1')
+            ->orderColumn('customer_name', 'customers.name $1')
+            ->orderColumn('company_name', 'companies.name $1')
+            ->orderColumn('category_name', 'categories.name $1')
+            ->orderColumn('booking_status', 'bookings.status $1')
+            ->orderColumn('is_paid', 'bookings.is_paid $1')
+            ->orderColumn('created_at', 'bookings.created_at $1')
 
-               $html .= '<a class="dropdown-item"
-                   href="' . route('booking.qoutes', ['id' => encrypt($data['id']), 'type'=>'Delivery']) . '"><i
-               class="bx bxs-truck"></i> Company Quotes</a>';
-
-            //    $html .= '<a class="dropdown-item add-charges" href = "javascript::void(0)" data-id = "'.$data['id'].'"  
-            //        ><i class="fa-solid fa-sack-dollar"></i></i> Add Charges</a>';
-           }
-            $html .= '</div>
-            </div>';
-            return $html;
-        })
-
-        ->rawColumns(['booking_status','is_paid', 'action','qouted_amount','category_name'])
-        ->make(true);
-
+            ->rawColumns(['booking_status','is_paid', 'action','qouted_amount','category_name'])
+            ->make(true);
     }
 
     public function booking_approve($id){

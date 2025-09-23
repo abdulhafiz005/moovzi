@@ -98,7 +98,6 @@
 @section('script')
 <script>
   jQuery(document).ready(function(){
-
       
     $(document).on('click','.save-charges',function(e){
         

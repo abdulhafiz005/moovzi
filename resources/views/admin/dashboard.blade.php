@@ -67,7 +67,7 @@
                     <i class='bx bx-store' ></i>
                 </div>
                 <div class="content">
-                    <h6 class="mb-10">Pending Requests</h6>
+                    <h6 class="mb-10">New Requests</h6>
                     <h3 class="text-bold mb-10">{{$roles}}</h3>
                 </div>
                 <a href="{{route('bookings.list.new')}}" class="link-icon-card"></a>
@@ -547,27 +547,49 @@
 
 <script>
 var bookingsData = {!! json_encode($bookings) !!};
+console.log(bookingsData);
 
 var ctx = document.getElementById('bookingsChart').getContext('2d');
 var chart = new Chart(ctx, {
-    type: 'bar',
+    type: 'line',
     data: {
         labels: bookingsData.map(data => data.month),
         datasets: [{
             label: 'New Requests',
             data: bookingsData.map(data => data.count),
-            backgroundColor: 'rgba(54, 162, 235, 0.2)',
+            fill: true,
+            backgroundColor: 'rgba(54, 162, 235, 0.1)',
             borderColor: 'rgba(54, 162, 235, 1)',
-            borderWidth: 1
+            tension: 0.3, // smooth curve
+            pointRadius: 5,
+            pointBackgroundColor: 'rgba(54, 162, 235, 1)',
         }]
     },
     options: {
-        scales: {
-            yAxes: [{
-                ticks: {
-                    beginAtZero: true
+        responsive: true,
+        plugins: {
+            tooltip: {
+                callbacks: {
+                    label: function(context) {
+                        return context.parsed.y + ' requests';
+                    }
                 }
-            }]
+            }
+        },
+        scales: {
+            y: {
+                beginAtZero: true,
+                title: {
+                    display: true,
+                    text: 'Number of Requests'
+                }
+            },
+            x: {
+                title: {
+                    display: true,
+                    text: 'Month'
+                }
+            }
         }
     }
 });

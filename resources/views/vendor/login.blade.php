@@ -145,7 +145,7 @@
                                     type="email"
                                     class=" @error('email') is-invalid @enderror"
                                     name="email"
-                                    value="{{ is_null(old('email')) ? 'admin@vendor.com': old('email') }}"
+                                    value="{{ old('email') }}"
                                     required
                                     autocomplete="email"
                                     autofocus
@@ -179,7 +179,7 @@
                 </form>
                 
                 
-                <a class="btn btn-outline-primary w-100 text-center custom-btn-size" href="{{route('company.fornt.create')}}">Create an Account</a>
+                <a class="btn btn-outline-primary w-100 text-center custom-btn-size" href="{{route('company.fornt.create')}}">Request an account </a>
                 
             </div>
         </div>

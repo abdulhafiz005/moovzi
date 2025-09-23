@@ -137,7 +137,7 @@
                         
                         
                         <div class="col-lg-6 mb-4">
-                                <label class="form-label" >First Name<span class="text-danger">*</span> </label>
+                                <label class="form-label" >First Name<span class="text-danger"></span> </label>
                                 <input
                                     type="text"
                                     class="" data-jqv-required="true"
@@ -149,7 +149,7 @@
                         </div>
 
                         <div class="col-lg-6 mb-4">
-                                <label class="form-label" for="bs-validation-name">Last Name<span class="text-danger">*</span> </label>
+                                <label class="form-label" for="bs-validation-name">Last Name<span class="text-danger"></span> </label>
                                 <input
                                     type="text"
                                      data-jqv-required="true"
@@ -164,7 +164,7 @@
 
                             @csrf()
                             <input type="hidden" name="id" value="{{$id}}">
-                                <label class="form-label" for="bs-validation-name">Company Name<span class="text-danger">*</span> </label>
+                                <label class="form-label" for="bs-validation-name">Company Name<span class="text-danger"></span> </label>
                                 <input
                                     type="text"
                                     data-jqv-required="true"
@@ -188,7 +188,7 @@
                                         <select class=" select2 w-100" name = "dial_code" data-jqv-required="true">
                                             <option value = "">Dial Code</option>
                                             @foreach(dial_codes() as $key => $country)
-                                            <option value = "{{$key}}" {{ $key == $dial_code?'selected':'' }}>{{$country}}</option>
+                                            <option value = "{{$key}}" {{ $key == $dial_code?'selected':'' }}>{{"+".$key}}</option>
                                             @endforeach
                                         </select>
                                      </div>
@@ -212,8 +212,8 @@
 
                                 <div class="col-lg-6 col-md-6 mb-3 company">
                                     
-                                    <label class="form-label">Company License <span class="text-danger">*</span></label>
-                                    <input type = "file" name = "company_license" class = "form-control-plaintext" >
+                                    <label class="form-label">Company License <span class="text-danger"></span></label>
+                                    <input type = "file" name = "company_license" class = "form-control-plaintext" accept=".pdf,application/pdf">
                                     @if($company_license != null)
                                     <img src = "{{ $company_license}}" style="height: 50px; width: 50px">
                                     @endif

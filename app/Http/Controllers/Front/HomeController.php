@@ -440,11 +440,11 @@ class HomeController extends Controller
                             $mailbody =  view("mail.registration_successful",compact('user','link'));
                             $res = send_email($user->email,'Vendor Registration Completed Successfully!!',$mailbody);
                             $status = "1";
-                            $message = "Company Created Successfully";
+                            $message = "Your request has been sent successfully";
                         }
                         else{
                             $status = "0";
-                            $message = "Company Could Not Created";
+                            $message = "Could Not Sent Your Request.";
                         }    
                     }
 

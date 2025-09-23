@@ -216,6 +216,7 @@ var App = (function ($) {
                 'serverSide': false,
                 'stateSave': false,
                 'autoWidth': false,
+                'ordering': true,
                 'aLengthMenu': [
                     [10, 25, 50, 100],
                     [10, 25, 50, 100]

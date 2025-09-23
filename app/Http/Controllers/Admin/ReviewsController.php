@@ -187,8 +187,19 @@ class ReviewsController extends Controller
                 </a>
 
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuLink7">';
-                                                
+                
+                    if(get_user_permission('review','u')){
+                        $html.='<a class="dropdown-item"
+                        href="'.route('reviews.edit',['id'=>encrypt($data['id'])]).'"><i
+                            class="flaticon-pencil-1"></i> Edit</a>';
+                    }
                     
+                    if(get_user_permission('review','d')){
+                        $html.='<a class="dropdown-item" data-role="unlink"
+                            data-message="Do you want to remove this review?"
+                            href="'.route('reviews.delete',['id'=>encrypt($data['id'])]).'"><i
+                                class="flaticon-delete-1"></i> Delete</a>';
+                    }
 
             $html.='</div>
             </div>';
@@ -231,7 +242,6 @@ class ReviewsController extends Controller
 
     public function edit($id){
         $id = decrypt($id);
-
 
         $review = booking_reviews::find($id);
         $id = $review->id;

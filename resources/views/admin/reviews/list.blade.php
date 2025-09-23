@@ -33,7 +33,7 @@
                 {{-- <th class="pt-0" data-colname="status">Status</th> --}}
                  <th class="pt-0" data-colname="updated_by">Customer Name</th>
                 <th class="pt-0" data-colname="created_at">Created on</th>
-               
+               <th class="pt-0" data-colname="action">Actions</th>
               </tr>
             </thead>
             <tbody>

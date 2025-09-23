@@ -43,7 +43,6 @@
                         <div class="col-xs-12 col-md-6" >
                             <label class="form-label">Categories</label>
                             <select class="form-control-plaintext select2" name = "categories[]" data-jqv-required="true" multiple >
-                                <option value = "">Select Categories</option>
                                 @foreach(get_categories() as $category)
                                     <option value = "{{$category->id}}" {{in_array($category->id,$categories)?'selected':''}}>{{$category->name}}</option>
                                 @endforeach
@@ -117,7 +116,7 @@
                             </div>
 
 
-                            <div class="col-xs-12 col-sm-6 mb-3">
+                            <div class="col-xs-12 col-sm-6 mb-3 d-none">
                                 <label class="form-label">Company Status <span class="text-danger">*</span></label>
                                 @if($mode == 'Create')
                                 <select class="form-control-plaintext jqv-input" data-jqv-required="true" name="company_status">
@@ -194,7 +193,7 @@
                                 <div class="col-md-6 mb-3 company">
                                     
                                     <label class="form-label">Company License <span class="text-danger">*</span></label>
-                                    <input type = "file" name = "company_license" class = "form-control-plaintext" >
+                                    <input type = "file" name = "company_license" class = "form-control-plaintext" accept=".pdf,application/pdf">
                                     @if($company_license != null)
                                     <a href="{{ $company_license }}" target="_blank"> Check Company License</a>
                                    

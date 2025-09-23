@@ -34,12 +34,14 @@ class DashboardController extends Controller
     ->distinct('bookings.id')
     ->count('bookings.id');
 
-
-
         $bookings = DB::table('bookings')
-                    ->select(DB::raw('created_at as month'), DB::raw('COUNT(*) as count'))
-                    ->groupBy('month')
-                    ->get();
+            ->select(
+                DB::raw("TO_CHAR(created_at, 'YYYY-MM') as month"),
+                DB::raw("COUNT(*) as count")
+            )
+            ->groupBy('month')
+            ->orderBy('month')
+            ->get();
         
         $customerss = DB::table('users')->where('role_id' , 3)->orderBy('id','DESC')->take(7)->get();
 

@@ -8,7 +8,7 @@
                 <div class="card-header d-flex justify-content-between align-items-center">
                     <h5 class="mb-0">{{$mode ?? $page_heading}}</h5>
                     
-                    <a href="{{route('user_cards.create')}}" class="main-btn primary-btn btn-hover btn-sm"><i class='bx bx-plus'></i> Create</a>
+                    <a href="{{route('user_cards.create')}}" class="main-btn primary-btn btn-hover btn-sm"><i class='bx bx-plus'></i> Add Card</a>
                    
                   </div>
                 <div class="card-body">

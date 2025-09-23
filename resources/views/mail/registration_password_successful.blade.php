@@ -91,6 +91,7 @@
                                                                             <td>
                                                                                 <h4 style="color:#000;font-size:14px;margin:0px 0px 8px;text-align:left;font-weight:700">What's next</h4>
                                                                                 <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">1. Log in to your dashboard.</p>
+                                                                                <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">2. Update the temporary password using this <a href="{{route('vendor-password.reset', encrypt($user->id))}}">Link</a></p>
                                                                                 <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">2. Complete your profile and payment details</p>
                                                                                 <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">3. Start accepting request from customers</p>
                                                                             </td>

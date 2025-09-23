@@ -59,4 +59,7 @@ Route::middleware(['vendor.auth'])->group(function () {
 
 });
 
+Route::get('create-password/{token}', [App\Http\Controllers\Vendor\PasswordController::class, 'showResetForm'])->name('vendor-password.reset');
+Route::post('set-password', [App\Http\Controllers\Vendor\PasswordController::class, 'resetPassword'])->name('vendor-password.update');
+
 

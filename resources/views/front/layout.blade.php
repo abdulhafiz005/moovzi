@@ -96,7 +96,7 @@
     
                     <div class="main-header--one__top-right clearfix">
                         <ul class="main-header--one__top-social-link list-unstyled clearfix">
-                            <li>
+                            {{-- <li>
                                 <a href="{{$twitter_link}}" target="_blank"><i class="fab fa-twitter"></i></a>
                             </li>
                             <li>
@@ -104,7 +104,7 @@
                             </li>
                             <li>
                                 <a href="{{$pinterest_link}}" target="_blank"><i class="fab fa-pinterest-p"></i></a>
-                            </li>
+                            </li> --}}
                             <li>
                                 <a href="{{$instagram_link}}" target="_blank"><i class="fab fa-instagram"></i></a>
                             </li>
@@ -267,14 +267,15 @@
                     <div class="contact col-lg-3 col-md-6 mb-4 mb-lg-0">
                         <a href="#" class="footer-logo"><img src="{{ asset('') }}front/assets/images/logo-white.svg" class="img-fluid" width="220" alt="Footer Logo"></a>
                     </div>
-                    <div class="contact col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <div class="contact col-lg-3 col-md-6 mb-4 mb-lg-0 d-none">
                         <i class="fas fa-map-marker-alt"></i>
                         <p>Address : Moovzy,</p>
                         <h4>{!!$address!!}</h4></div>
-                    <div class="contact col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <div class="contact col-lg-3 col-md-6 mb-4 mb-lg-0 d-none">
                         <i class="fas fa-phone-alt"></i>
                         <p>Toll Free Number :</p>
                         <h4>{{$toll_free_number}}</h4></div>
+                    <div style="width:50%;"></div>
                     <div class="contact col-lg-3 col-md-6">
                         <i class="fas fa-clock"></i>
                         <p>Opening Hours :</p>
@@ -290,7 +291,7 @@
                         <div class="widget widget_text">
                             <h4 class="widget-title">About MOOVZY</h4>
                             <div class="textwidget">
-                                <p>MOOVZY provides its customers with relocation offers for a number of services and takes the hassle out of having to spend hours online and making everything conveniently available on the MOOVZY app</p>
+                                <p>MOOVZY provides its customers with relocation quote for a number of services and takes the hassle out of having to spend hours online and making everything conveniently available on the MOOVZY app</p>
                             </div>
                         </div>
                         

@@ -241,14 +241,14 @@
                 $join_form_description = \App\Models\AboutusPageSetting::where('meta_key', 'join_form_description')->first();
                 $join_form_description = $join_form_description && $join_form_description->meta_value ? $join_form_description->meta_value  : '';
             ?>
-                <div class="col-lg-6 ptb-60">
+                <div class="col-lg-12 ptb-60">
                     <div class="fh-section-title clearfix  text-left pb-40">
                       <h2>{!!  $join_title !!}</h2>
 
                     </div>
                     {!! $join_form_description !!}
                 </div>
-                <div class="col-lg-5 offset-lg-1 ptb-60" id="applyform">
+                <div class="col-lg-5 offset-lg-1 ptb-60 d-none" id="applyform">
                     <div class="fh-section-title clearfix  text-left pb-40">
                         <h2>{!!  $join_form_title !!}</h2>
                     </div>

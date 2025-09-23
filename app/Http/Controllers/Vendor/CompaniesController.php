@@ -164,7 +164,7 @@ class CompaniesController extends Controller
                             $user->phone = $request->phone;
                             $user->phone_verified = 1;
                             $user->role_id = 4;
-                            $user->status = $request->company_status;
+                            // $user->status = $request->company_status;
                             $user->address = $request->address;
                             $user->latitude = $request->latitude;
                             $user->longitude = $request->longitude;
@@ -178,7 +178,7 @@ class CompaniesController extends Controller
                                 $company->first_name    = $request->first_name;
                                 $company->last_name    = $request->last_name;
                                 $company->account_type  = $request->account_type;
-                                $company->status  = $request->company_status;
+                                // $company->status  = $request->company_status;
                                 $company->about_us  = $request->about_us;
                                 $company->admin_share  = $request->admin_share;
                                 $company->company_share  = ($request->company_share)?$request->company_share:0;
@@ -232,7 +232,7 @@ class CompaniesController extends Controller
                             $user->phone = $request->phone;
                             $user->phone_verified = 1;
                             $user->role_id = 4;
-                            $user->status = $request->company_status;
+                            // $user->status = $request->company_status;
                             $user->address = $request->address;
                             $user->latitude = $request->latitude;
                             $user->longitude = $request->longitude;
@@ -247,7 +247,7 @@ class CompaniesController extends Controller
                                 $company->about_us  = $request->about_us;
                                 $company->admin_share  = $request->admin_share;
                                 $company->company_share  = ($request->company_share)?$request->company_share:0;
-                                $company->status  = $request->company_status;
+                                // $company->status  = $request->company_status;
                                 $company->save();     
 
                                 $selectedCategories = $request->categories;
@@ -331,7 +331,7 @@ class CompaniesController extends Controller
                         $user->phone_verified = 1;
                         $user->role_id = 4;
                         $user->email_verified_at = Carbon::now();
-                        $user->status = $request->company_status;
+                        // $user->status = $request->company_status;
                         $user->address = $request->address;
                         $user->latitude = $request->latitude;
                         $user->longitude = $request->longitude;
@@ -343,7 +343,7 @@ class CompaniesController extends Controller
                             $company->first_name    = $request->first_name;
                             $company->last_name    = $request->last_name;
                             $company->account_type  = $request->account_type;
-                            $company->status  = $request->company_status;
+                            // $company->status  = $request->company_status;
                             $company->about_us  = $request->about_us;
                             $company->admin_share  = $request->admin_share;
                             $company->company_share  = ($request->company_share)?$request->company_share:0;
