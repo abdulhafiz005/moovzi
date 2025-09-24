@@ -323,11 +323,14 @@ Route::post("save_deligate", "Admin\DeligateController@store")->name('deligates.
 Route::get('reviews/list','Admin\ReviewsController@index')->name('reviews.list');
 // Route::get('reviews/create','Admin\ReviewsController@create')->name('reviews.create');
 Route::get('reviews/edit/{id}','Admin\ReviewsController@edit')->name('reviews.edit');
+Route::get('user/reviews/edit/{id}','Admin\ReviewsController@userReviewEdit')->name('user.reviews.edit');
 // Route::post('company/submit','Admin\ReviewsController@submit')->name('company.submit');
 Route::post('reviews/delete/{id}','Admin\ReviewsController@delete')->name('reviews.delete');
+Route::post('user/reviews/delete/{id}','Admin\ReviewsController@userReviewDelete')->name('user.reviews.delete');
 Route::post('reviews/list','Admin\ReviewsController@getReviewList')->name('getReviewList');
 Route::post('reviews/status_change/{id}','Admin\ReviewsController@change_status')->name('reviews.status_change');
 Route::post('reviews/update','Admin\ReviewsController@update')->name('reviews.update');
+Route::post('user/reviews/update','Admin\ReviewsController@userReviewupdate')->name('user.reviews.update');
 // 
 
 

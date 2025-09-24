@@ -231,10 +231,38 @@
                         </div>      
                     </div>
 
-                    <div class="col-md-6">
+                    {{-- <div class="col-md-6">
                         <label class="form-label">Period</label>
                         <div class="form-control-plaintext" >
                             {{ isset($booking->booking_storage_services->start_date) && isset($booking->booking_storage_services->end_date) ? date( 'd M,Y',strtotime($booking->booking_storage_services->start_date) ). " --To-- ".date( 'd M,Y',strtotime($booking->booking_storage_services->end_date) ) : '' }}
+                        </div>      
+                    </div> --}}
+
+
+                    <div class="col-md-6">
+                        <label class="form-label">Period</label>
+                        <div class="form-control-plaintext">
+                            {{-- @if(isset($booking->booking_storage_services->start_date) && isset($booking->booking_storage_services->end_date))
+                                @php
+
+                                    $start = \Carbon\Carbon::parse($booking->booking_storage_services->start_date);
+                                    $end = \Carbon\Carbon::parse($booking->booking_storage_services->end_date);
+
+                                    $diffInDays = $start->diffInDays($end);
+                                    if ($diffInDays < 7){
+                                        $period = $start->diffInDays($end) . ' ' . \Illuminate\Support\Str::plural('day', $start->diffInDays($end));
+                                    }elseif ($diffInDays < 30) {
+                                        $period = $start->diffInWeeks($end) . ' ' . \Illuminate\Support\Str::plural('week', $start->diffInWeeks($end));
+                                    }elseif ($diffInDays < 365) {
+                                        $period = $start->diffInMonths($end) . ' ' . \Illuminate\Support\Str::plural('month', $start->diffInMonths($end));
+                                    } else {
+                                        $period = $start->diffInYears($end) . ' ' . \Illuminate\Support\Str::plural('year', $start->diffInYears($end));
+                                    }
+                                @endphp
+
+                                {{ $start->format('d M, Y') }} --To-- {{ $end->format('d M, Y') }} ({{ $period }})
+                            @endif --}}
+                            {{$booking->booking_storage_services->storage_time. ' '.$booking->booking_storage_services->storage_time_in}}
                         </div>      
                     </div>
 

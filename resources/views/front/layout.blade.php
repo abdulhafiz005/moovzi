@@ -275,8 +275,7 @@
                         <i class="fas fa-phone-alt"></i>
                         <p>Toll Free Number :</p>
                         <h4>{{$toll_free_number}}</h4></div>
-                    <div style="width:50%;"></div>
-                    <div class="contact col-lg-3 col-md-6">
+                    <div class="contact col-lg-3 col-md-6 d-none">
                         <i class="fas fa-clock"></i>
                         <p>Opening Hours :</p>
                         <h4>{!!$office_timings!!}</h4>

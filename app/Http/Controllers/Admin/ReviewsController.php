@@ -141,6 +141,15 @@ class ReviewsController extends Controller
 
         ])->orderBy('user_ratings.id','DESC');
         return DataTables::of($sqlBuilder)
+        ->filterColumn('comment', function ($query, $keyword) {
+            $query->where('user_ratings.review', 'ilike', "%{$keyword}%");
+        })
+        ->filterColumn('rate', function ($query, $keyword) {
+            $query->where('user_ratings.rating', 'ilike', "%{$keyword}%");
+        })
+        ->filterColumn('updated_by', function ($query, $keyword) {
+            $query->orWhere('users.name', 'ilike', "%{$keyword}%");
+        })
         ->editColumn('created_at',function($data){
             return (new Carbon($data['created_at']))->format('d/m/y H:i A');
         })
@@ -190,14 +199,14 @@ class ReviewsController extends Controller
                 
                     if(get_user_permission('review','u')){
                         $html.='<a class="dropdown-item"
-                        href="'.route('reviews.edit',['id'=>encrypt($data['id'])]).'"><i
+                        href="'.route('user.reviews.edit',['id'=>encrypt($data['id'])]).'"><i
                             class="flaticon-pencil-1"></i> Edit</a>';
                     }
                     
                     if(get_user_permission('review','d')){
                         $html.='<a class="dropdown-item" data-role="unlink"
                             data-message="Do you want to remove this review?"
-                            href="'.route('reviews.delete',['id'=>encrypt($data['id'])]).'"><i
+                            href="'.route('user.reviews.delete',['id'=>encrypt($data['id'])]).'"><i
                                 class="flaticon-delete-1"></i> Delete</a>';
                     }
 
@@ -308,6 +317,49 @@ class ReviewsController extends Controller
                         $message = "Review Updated Successfully";
                     }
                 }
+        
+
+        echo json_encode(['status' => $status, 'errors' => $errors, 'message' => $message, 'oData' => $o_data]);
+    }
+
+    public function userReviewupdate(REQUEST $request){
+        $status     = "0";
+        $message    = "";
+        $o_data     = [];
+        $errors     = [];
+        $o_data['redirect'] = route('reviews.list');
+       
+        $comment  = $request->comment;
+        $rating= $request->rating;
+        $id         = $request->id;
+           
+        if($id){
+
+                $rules = [
+                    'id' => 'required',
+                    'rating' => 'required',
+                    'comment' => 'required',
+                ];
+
+            
+            $validator = Validator::make($request->all(),$rules);
+    
+            if ($validator->fails()) {
+                $status = "0";
+                $message = "Validation error occured";
+                $errors = $validator->messages();
+            }
+            else {
+
+                    $review   = UserRating::find($id);
+                    $review->rating = $rating;
+                    $review->review = $comment;
+                    $review->save();
+                
+                $status = "1";
+                $message = "Review Updated Successfully";
+            }
+        }
         
 
         echo json_encode(['status' => $status, 'errors' => $errors, 'message' => $message, 'oData' => $o_data]);
@@ -455,9 +507,43 @@ class ReviewsController extends Controller
         ]);
     }
 
-    
-    
+    public function userReviewDelete(REQUEST $request, $id){
+             $status = "0";
+            $message = "";
 
+            $id = decrypt( $id );
+
+            $noti = UserRating::where(['id' => $id])->first();
+
+            if( $noti ) {
+                UserRating::where(['id' => $id])->delete();
+                $message = "Review deleted successfully";
+                $status = "1";
+            }
+            else {
+                $message = "Invalid Review data";
+            }
+
+            echo json_encode([
+                'status' => $status , 'message' => $message
+            ]);   
+    }
+    
+    public function userReviewEdit($id){
+        $id = decrypt($id);
+
+        $review = UserRating::findOrFail($id);
+        $comment = $review->review;
+        $rate = $review->rating;
+        $page_heading = 'Review Edit';
+        $mode = "Detail";
+        $site_modules = config('crud.site_modules');
+        $operations   = config('crud.operations');
+        $route_back = route('reviews.list');
+
+        return view('admin.reviews.user_review',compact('id','mode', 'page_heading','operations','site_modules','comment','rate','route_back'));
+
+    }
 
 
 

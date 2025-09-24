@@ -42,7 +42,6 @@
                         <div class="col-xs-12 col-md-6" >
                             <label class="form-label">Categories</label>
                             <select class="form-control-plaintext select2" name = "categories[]" data-jqv-required="true" multiple >
-                                <option value = "">Select Categories</option>
                                 @foreach(get_categories() as $category)
                                     <option value = "{{$category->id}}" {{in_array($category->id,$categories)?'selected':''}}>{{$category->name}}</option>
                                 @endforeach
@@ -106,7 +105,7 @@
                                 <select class="form-control-plaintext select2" name = "dial_code" data-jqv-required="true">
                                     <option value = "">Dial Code</option>
                                     @foreach(dial_codes() as $key => $country)
-                                    <option value = "{{$key}}" {{ $key == $dial_code?'selected':'' }}>{{$country}}</option>
+                                    <option value = "{{$key}}" {{ $key == $dial_code?'selected':'' }}>{{'+'.$key}}</option>
                                     @endforeach
                                 </select>
                             </div>

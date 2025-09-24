@@ -61,9 +61,9 @@
                             <input type="text" name="about_us_image_title" class="form-control jqv-input" value="{{ $about_us_image_title ? $about_us_image_title->meta_value : '' }}" placeholder="Enter Image Title">
                         </div>
 
-                        <div class="col-md-4 form-group">
+                        <div class="col-md-4 form-group d-none">
                             <label>Phone</label>
-                            <input type="text" name="about_us_phone" class="form-control jqv-input" value="{{ $about_us_phone ? $about_us_phone->meta_value : '' }}" placeholder="Enter Phone Number" required>
+                            <input type="text" name="about_us_phone" class="form-control jqv-input" value="{{ $about_us_phone ? $about_us_phone->meta_value : '' }}" placeholder="Enter Phone Number">
                         </div>
                         <div class="col-md-4 form-group">
                             <label>Email</label>

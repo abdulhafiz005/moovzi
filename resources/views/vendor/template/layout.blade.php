@@ -332,7 +332,7 @@
                                         Analytics
                                     </li> -->
                                     <li class="breadcrumb-item">
-                                        <a href="{{ url('admin/dashboard') }}">
+                                        <a href="{{ url('vendor/dashboard') }}">
                                             <i class='bx bx-home-alt'></i>
                                         </a>
                                     </li>
