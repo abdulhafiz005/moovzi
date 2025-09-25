@@ -104,13 +104,13 @@
                                         <i class="fas fa-eye-slash d-none" id="hide_eye"></i>
                                     </span>
                                 </div>
-                                <input id="password" type="password" class="@error('password') is-invalid @enderror" name="password" required autocomplete="current-password" />
+                                <input id="password" type="password" class="@error('password') is-invalid @enderror" name="password"/>
+                                @if ($errors->has('password'))
+                                    <span class="invalid-feedback" role="alert" style="display:block;">
+                                        <strong>{{ $errors->first('password') }}</strong>
+                                    </span>
+                                @endif
                             </div>
-                            @error('password')
-                            <span class="invalid-feedback" role="alert">
-                                <strong>{{ $message }}</strong>
-                            </span>
-                            @enderror
 
                             <label for="inputPassword" class="">Confirm Password</label>
                             {{-- <input id="password" type="password" class="@error('password') is-invalid @enderror" name="password" required autocomplete="current-password" /> --}}
@@ -122,12 +122,12 @@
                                     </span>
                                 </div>
                                 <input id="password_confirmation" type="password" class="@error('password_confirmation') is-invalid @enderror" name="password_confirmation" required />
+                                @if ($errors->has('password_confirmation'))
+                                    <span class="invalid-feedback" role="alert" style="display:block;">
+                                        <strong>{{ $errors->first('password_confirmation') }}</strong>
+                                    </span>
+                                @endif
                             </div>
-                            @error('password_confirmation')
-                            <span class="invalid-feedback" role="alert">
-                                <strong>{{ $message }}</strong>
-                            </span>
-                            @enderror
                             <button type="submit" class="thm-btn w-100 m-0 mb-4">Create</button>
                         </div>
                     </div>
@@ -176,7 +176,7 @@
         @endif
 
         })
-        
+
         function password_show_hide() {
         var x = document.getElementById("password");
         var show_eye = document.getElementById("show_eye");

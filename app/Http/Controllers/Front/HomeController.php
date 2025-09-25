@@ -7,6 +7,7 @@ use App\Models\JoinRequest;
 use App\Models\ContactUsRequest;
 use App\Models\Category;
 use App\Models\Webbanner;
+use App\Models\Service;
 use App\Models\Page;
 use Illuminate\Http\Request;
 use App\Models\Settings;
@@ -28,7 +29,7 @@ class HomeController extends Controller
     {
         $page_title = "WE GET THINGS MOVING - Moovzy";
         $banners = Webbanner::orderBy('created_at','desc')->get();
-        $services = Category::orderBy('created_at','desc')->get();
+        $services = Service::orderBy('created_at','desc')->get();
         
         
         
