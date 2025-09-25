@@ -42,7 +42,7 @@ class DashboardController extends Controller
             ->groupBy('month')
             ->orderBy('month')
             ->get();
-        
+        // return $bookings;
         $customerss = DB::table('users')->where('role_id' , 3)->orderBy('id','DESC')->take(7)->get();
 
 

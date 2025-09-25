@@ -22,7 +22,7 @@
     <div class="card-body">
       <div class="card-datatable text-nowrap">
         <div class="table-responsive">
-          <table class="datatables-ajax table table-condensed" data-searching="true" data-role="ui-datatable" data-src="{{route('getnewbookingList',['status' => 'pending'])}}">
+          <table class="datatables-ajax table table-condensed" data-searching="true" data-role="ui-datatable" data-table-order="[[0,'desc']]" data-src="{{route('getnewbookingList',['status' => 'pending'])}}">
             <thead style="background-color: white !important;">
               <tr>
                 <th class="pt-0" data-colname="id">#</th>

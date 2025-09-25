@@ -31,7 +31,7 @@
                           <tr>
                               <td>{{ $key + 1 }}</td>
                               <td>{{ $service->title }}</td>
-                              <td>{{ $service->details }}</td>
+                              <td style="white-space: normal !important;word-wrap: break-word;max-width: 300px;">{{ $service->details }}</td>
                               <td>{{ $service->status == 1 ? 'Active' : 'Inactive' }}</td>
                               <td>
                                   <img src="{{ get_uploaded_image_url($service->image, 'service_image_upload_dir', 'placeholder.png') }}" 
@@ -77,6 +77,14 @@
             "info": true,
             "autoWidth": true,
             "responsive": true,
+            columnDefs: [
+                {
+                    targets: 2,
+                    render: function (data, type, row) {
+                        return data.length > 50 ? data.substr(0, 50) + '...' : data;
+                    }
+                }
+            ]
         });
     </script>
 @stop

@@ -384,3 +384,8 @@ Route::post("service/change_status", "Admin\ServiceController@change_status")->n
 Route::get("service/edit/{id}", "Admin\ServiceController@edit")->name('service.edit');
 Route::get("service/delete/{id}", "Admin\ServiceController@destroy")->name('service.destroy');
 Route::post("service", "Admin\ServiceController@store")->name('service.store');
+
+
+Route::get("view/email/template", function(){
+    return view("mail.registration_password_successful");
+});

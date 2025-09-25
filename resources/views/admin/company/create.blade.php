@@ -106,7 +106,7 @@
                                 <select class="form-control-plaintext select2" name = "dial_code" data-jqv-required="true">
                                     <option value = "">Dial Code</option>
                                     @foreach(dial_codes() as $key => $country)
-                                    <option value = "{{$key}}" {{ $key == $dial_code?'selected':'' }}>{{$country}}</option>
+                                    <option value = "{{$key}}" {{ $key == $dial_code?'selected':'' }}>{{'+'.$key}}</option>
                                     @endforeach
                                 </select>
                             </div>
@@ -116,7 +116,7 @@
                             </div>
 
 
-                            <div class="col-xs-12 col-sm-6 mb-3 d-none">
+                            <div class="col-xs-12 col-sm-6 mb-3">
                                 <label class="form-label">Company Status <span class="text-danger">*</span></label>
                                 @if($mode == 'Create')
                                 <select class="form-control-plaintext jqv-input" data-jqv-required="true" name="company_status">
