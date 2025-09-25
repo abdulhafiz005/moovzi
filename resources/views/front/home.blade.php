@@ -170,12 +170,12 @@
                 <div class="service-box h-100 position-relative">
                     <!-- <div class="service-box-icon"> </div> -->
                     <div class="service-img">
-                        <img src="{{$service->image}}" class="w-100 img-fluid" alt="">
+                        <img src="{{ get_uploaded_image_url($service->image, 'service_image_upload_dir', 'placeholder.png') }}" class="w-100 img-fluid" alt="">
                     </div>
                     <div class="service-box-content">
-                        <h5>{{$service->name}}</h5>
+                        <h5>{{$service->title}}</h5>
                         @php
-                            $description = $service->description;
+                            $description = $service->details;
                             $wordLimit = 100;
                             $words = explode(' ', strip_tags($description));
                             if (count($words) > $wordLimit) {
