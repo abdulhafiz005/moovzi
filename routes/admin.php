@@ -387,5 +387,12 @@ Route::post("service", "Admin\ServiceController@store")->name('service.store');
 
 
 Route::get("view/email/template", function(){
-    return view("mail.registration_password_successful");
+    // return view("mail.registration_password_successful");
+    // return view("mail.forgot_mail");
+    // return view('mail.user_registration_successful');
+    // return view("mail.quote_accepted");
+    // return view("mail.company_quote_accepted");
+    // return view("mail.contact_us");
+    // return view('mail.registration_successful');
+    return view("mail.company_quote_confirmed");
 });

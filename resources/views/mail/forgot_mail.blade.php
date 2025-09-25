@@ -3,9 +3,9 @@
     <head>
         <title> </title>
     </head>
-    <body style="background-color: #2e3280; padding: 0; width: 100%; margin: 0;">
+    <body style="background-color: #c3c1bf; padding: 0; width: 100%; margin: 0;">
         <div marginwidth="0" marginheight="0">
-            <div marginwidth="0" marginheight="0" id="" dir="ltr" style="background-color: #2e3280; margin: 0; padding: 20px 0 20px 0; width: 100%; margin: 0;">
+            <div marginwidth="0" marginheight="0" id="" dir="ltr" style="background-color: #c3c1bf; margin: 0; padding: 20px 0 20px 0; width: 100%; margin: 0;">
                 <table border="0" cellpadding="0" cellspacing="0" height="100%" width="100%">
                     <tbody>
                         <tr>
@@ -49,11 +49,11 @@
                                                                                         margin-top: 30px;
                                                                                     "
                                                                                 >
-                                                                                    <h4 style="font-weight: 600; font-size: 18px; color: #000;">Dear {{$name}},</h4>
+                                                                                    <h4 style="font-weight: 600; font-size: 18px; color: #000;">Dear {{isset($name) ? $name : 'User'}},</h4>
                                                                                     <p style="margin: 0 0 16px; font-size: 14px; line-height: 26px; color: #000; text-align: left;">
                                                                                          <p style="margin: 0 0 16px; font-size: 14px; line-height: 26px; color: #000; text-align: left;">Your One-Time Password (OTP) for verification is</p>
                                                                                         <p style="margin: 0 0 16px; font-size: 14px; line-height: 26px; color: #000; text-align: left;">
-                                                                                            <strong>{{$otp}}</strong>
+                                                                                            <strong>{{isset($otp) ? $otp : '1234'}}</strong>
                                                                                             </p>
                                                 <p style="margin: 0 0 16px; font-size: 14px; line-height: 26px; color: #000; text-align: left;">                                         Please do not share it with anyone for security reasons.
                                         If you did not request this, please ignore this email.  </p>

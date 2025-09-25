@@ -3,9 +3,9 @@
     <head>
         <title> </title>
     </head>
-    <body style="background-color: #2e3280; padding: 0; width: 100%; margin: 0;">
+    <body style="background-color: #c3c1bf; padding: 0; width: 100%; margin: 0;">
         <div marginwidth="0" marginheight="0">
-            <div marginwidth="0" marginheight="0" id="" dir="ltr" style="background-color: #2e3280; margin: 0; padding: 20px 0 20px 0; width: 100%; margin: 0;">
+            <div marginwidth="0" marginheight="0" id="" dir="ltr" style="background-color: #c3c1bf; margin: 0; padding: 20px 0 20px 0; width: 100%; margin: 0;">
                 <table border="0" cellpadding="0" cellspacing="0" height="100%" width="100%">
                     <tbody>
                         <tr>
@@ -90,10 +90,10 @@
                                                                         <tr>
                                                                             <td>
                                                                                 <h4 style="color:#000;font-size:14px;margin:0px 0px 8px;text-align:left;font-weight:700">What's next</h4>
-                                                                                <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">1. Log in to your dashboard.</p>
-                                                                                <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">2. Update the temporary password using this <a href="{{ isset($user) ? route('vendor-password.reset', encrypt($user->id)) : '#'}}">Link</a></p>
-                                                                                <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">2. Complete your profile and payment details</p>
-                                                                                <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">3. Start accepting request from customers</p>
+                                                                                <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">1. Update the temporary password using this <a href="{{ isset($user) ? route('vendor-password.reset', encrypt($user->id)) : '#'}}">Link</a></p>
+                                                                                <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">2. Log in to your dashboard.</p>
+                                                                                <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">3. Complete your profile and payment details</p>
+                                                                                <p style="color:#000;font-size:16px;margin:0px 0px 10px;text-align:left;font-weight:700">4. Start accepting request from customers</p>
                                                                             </td>
                                                                         </tr>
                                                                         <tr>

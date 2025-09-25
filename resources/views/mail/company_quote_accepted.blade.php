@@ -3,9 +3,9 @@
     <head>
         <title> </title>
     </head>
-    <body style="background-color: #2e3280; padding: 0; width: 100%; margin: 0;">
+    <body style="background-color: #c3c1bf; padding: 0; width: 100%; margin: 0;">
         <div marginwidth="0" marginheight="0">
-            <div marginwidth="0" marginheight="0" id="" dir="ltr" style="background-color: #2e3280; margin: 0; padding: 20px 0 20px 0; width: 100%; margin: 0;">
+            <div marginwidth="0" marginheight="0" id="" dir="ltr" style="background-color: #c3c1bf; margin: 0; padding: 20px 0 20px 0; width: 100%; margin: 0;">
                 <table border="0" cellpadding="0" cellspacing="0" height="100%" width="100%">
                     <tbody>
                         <tr>
@@ -37,10 +37,10 @@
                                                             <td valign="top" style="padding: 10px;">
                                                                 <div style="color: #000; font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 150%; text-align: left; margin-top: 30px;">
                                                                     <h4 style="font-weight: 600; font-size: 18px; color: #000; margin-bottom:0; padding-bottom:0;">Hi <span class="color_big_heading">Movers,</span></h4>
-                                                                    <p>Greats news, The customer has accepted your offer of AED {{ $booking->qouted_amount}}. For order number  {{$booking->booking_number}} </p>
-                                                                    <p><?php echo '<a class="dropdown-item"
-                                                                    href="' . route('vendor.bookings.view', ['id' => encrypt($booking->id)]) . '?acknowledge=1"><i
-                                                                        class="bx bx-show"></i> Click here </a>'; ?> to proceed with acknowledging the acceptance and to process the referral fee. Once processed, you will receive the customer contact details to arrange the move.</p>
+                                                                    <p>Greats news, The customer has accepted your offer of AED {{isset($booking) ? $booking->qouted_amount : '420'}}. For order number  {{isset($booking) ? $booking->booking_number : '123456789'}} </p>
+                                                                    <p><a class="dropdown-item"
+                                                                    href="{{isset($booking) ? route('vendor.bookings.view', ['id' => encrypt($booking->id)]) . '?acknowledge=1' : '#'}}"><i
+                                                                        class="bx bx-show"></i> Click here </a> to proceed with acknowledging the acceptance and to process the referral fee. Once processed, you will receive the customer contact details to arrange the move.</p>
                                                                 </div>
                                                             </td>
                                                         </tr>

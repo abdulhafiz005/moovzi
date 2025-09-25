@@ -3,9 +3,9 @@
     <head>
         <title> </title>
     </head>
-    <body style="background-color: #2e3280; padding: 0; width: 100%; margin: 0;">
+    <body style="background-color: #c3c1bf; padding: 0; width: 100%; margin: 0;">
         <div marginwidth="0" marginheight="0">
-            <div marginwidth="0" marginheight="0" id="" dir="ltr" style="background-color: #2e3280; margin: 0; padding: 20px 0 20px 0; width: 100%; margin: 0;">
+            <div marginwidth="0" marginheight="0" id="" dir="ltr" style="background-color: #c3c1bf; margin: 0; padding: 20px 0 20px 0; width: 100%; margin: 0;">
                 <table border="0" cellpadding="0" cellspacing="0" height="100%" width="100%">
                     <tbody>
                         <tr>
@@ -49,7 +49,7 @@
                                                                                         margin-top: 30px;
                                                                                     "
                                                                                 >
-                                                                                    <h4 style="font-weight: 600; font-size: 18px; color: #000;">Dear {{$user->first_name.' '.$user->last_name}},</h4>
+                                                                                    <h4 style="font-weight: 600; font-size: 18px; color: #000;">Dear {{ isset($user) ? $user->first_name.' '.$user->last_name : 'User'}},</h4>
                                                                                     <p style="margin: 0 0 16px; font-size: 14px; line-height: 26px; color: #000; text-align: left;">
                                                                                         Congratulation! Your Moovzy user account is successfully created. You can now login to the Moovzy app using your registered email address and password and make orders. For any assistance contact Moovzy helpline 04252622 / 052323424 or send email at help@moovzy.com
                                                                                     </p>
