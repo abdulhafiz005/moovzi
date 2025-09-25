@@ -143,7 +143,7 @@
                       {!! $about_us_description_1 !!}
                       {!! $about_us_description_2 !!}
                       <!-- Contact -->
-                      <div class="contact"> <span class="question">Get in Touch</span> <a href="mailto:{{$about_us_email}}">{{$about_us_email}}</a> or <a href="tel:{{$about_us_phone}}">{{$about_us_phone}}</a> </div>
+                      <div class="contact"> <span class="question">Get in Touch</span> <a href="mailto:{{$about_us_email}}">{{$about_us_email}}</a> </div>
                     </div>
                   </div>
             </div>

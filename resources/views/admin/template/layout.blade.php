@@ -306,6 +306,14 @@ if (isset($urlParts['query'])) {
                     <span class="text"> Web Banners </span>
                 </a>
             </li>
+            <li class="nav-item @if( in_array(\Route::currentRouteName(),["service.list","service.create","service.edit"])) active @endif">
+                <a href="{{route('service.list')}}">
+                            <span class="icon">
+                                <i class="bx bxs-bell"></i>
+                            </span>
+                    <span class="text"> Web Services </span>
+                </a>
+            </li>
             <li class="nav-item @if( in_array(\Route::currentRouteName(),["contactusqueries"])) active @endif">
                 <a href="{{route('contactusqueries')}}">
                             <span class="icon">

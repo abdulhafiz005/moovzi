@@ -377,3 +377,10 @@ Route::post("categories/change_status", "Admin\WebbannerController@change_status
 Route::get("webbanners/edit/{id}", "Admin\WebbannerController@edit")->name('webbanners.edit');
 Route::get("webbanners/delete/{id}", "Admin\WebbannerController@destroy")->name('webbanners.destroy');
 Route::post("save_webbanners", "Admin\WebbannerController@store")->name('webbanners.store');
+
+Route::get("services", "Admin\ServiceController@index")->name('service.list');
+Route::get("service/create", "Admin\ServiceController@create")->name('service.create');
+Route::post("service/change_status", "Admin\ServiceController@change_status")->name('service.change_status');
+Route::get("service/edit/{id}", "Admin\ServiceController@edit")->name('service.edit');
+Route::get("service/delete/{id}", "Admin\ServiceController@destroy")->name('service.destroy');
+Route::post("service", "Admin\ServiceController@store")->name('service.store');
