@@ -15,7 +15,8 @@ class BookingQoute extends Model
         'price',
         'hours',
         'status',
-        'commission_amount'
+        'commission_amount',
+        'comments'
     ];
 
     public function booking(){

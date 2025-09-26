@@ -18,7 +18,7 @@
 
                             <div class="col--12 col-sm-6 individual">
                                 <div class="form-group">
-                                    <label class="form-label" for="bs-validation-name">Quote Amount<span class="text-danger">*</span> </label>
+                                    <label class="form-label" for="bs-validation-name">Quote Amount <span style="font-size: x-small;">(Including VAT)</span> <span class="text-danger">*</span></label>
                                     <input
                                         type="number"
                                         min="0"
@@ -27,6 +27,13 @@
                                         id="quote_amount"
                                         name="quote_amount"
                                     />
+                                </div>
+                            </div>
+
+                            <div class="col--12 col-sm-12 individual">
+                                <div class="form-group">
+                                    <label class="form-label" for="bs-validation-name">Additional Information<span class="text-danger"></span> </label>
+                                    <textarea class="form-control" name="comments" id="comments"></textarea>
                                 </div>
                             </div>
 

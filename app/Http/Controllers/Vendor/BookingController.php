@@ -1564,6 +1564,7 @@ class BookingController extends Controller
                 $booking_qoute->booking_id = $booking->id;
                 $booking_qoute->company_id = $user->id;
                 $booking_qoute->price = $request->get('quote_amount');
+                $booking_qoute->comments = $request->get('comments');
                 $booking_qoute->hours = 0;
                 $booking_qoute->status = 'pending';
                 $booking_qoute->save(); 
