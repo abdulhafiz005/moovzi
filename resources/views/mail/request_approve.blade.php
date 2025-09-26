@@ -60,7 +60,7 @@
                                                             </tr>
                                                             <tr>
                                                                 <td style="padding: 5px; font-weight: bold;">Request Date:</td>
-                                                                <td style="padding: 5px;">{{ isset($request) ? $details->date->format('d M Y') : '17 Sep 2025' }}</td>
+                                                                <td style="padding: 5px;">{{ isset($details) ? $details['date']->format('d M Y') : '17 Sep 2025' }}</td>
                                                             </tr>
                                                         </tbody>
                                                     </table>
