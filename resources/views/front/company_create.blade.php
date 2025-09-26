@@ -537,8 +537,8 @@
                     } else {
                         App.alert(res['message']||'Record saved successfully', 'Success!','success');
                         setTimeout(function() {
-            location.reload(true); // true parameter forces a hard refresh
-        }, 3000);
+                            window.location.href = "{{ route('vendor.login') }}";
+                        }, 3000);
                        
 
                     }

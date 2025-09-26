@@ -394,5 +394,6 @@ Route::get("view/email/template", function(){
     // return view("mail.company_quote_accepted");
     // return view("mail.contact_us");
     // return view('mail.registration_successful');
-    return view("mail.company_quote_confirmed");
+    // return view("mail.company_quote_confirmed");
+    return encrypt(1);
 });

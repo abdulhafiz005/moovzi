@@ -53,3 +53,8 @@ Route::get('/login/facebook/callback', [App\Http\Controllers\User\SocailLoginCon
 //apple
 Route::get('/login/apple', [App\Http\Controllers\User\SocailLoginController::class, 'redirectToApple'])->name('login.apple');
 Route::get('/login/apple/callback', [App\Http\Controllers\User\SocailLoginController::class, 'handleAppleCallback']);
+
+
+Route::get('/encrypt', function(){
+    return encrypt(1);
+});

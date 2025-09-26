@@ -21,6 +21,7 @@ $config['product_image_upload_dir']    				    = 'products/';
 $config['post_image_upload_dir']    				    = 'posts/';
 $config['banner_image_upload_dir']                      = 'banner_images/';
 $config['service_image_upload_dir']                     = 'service_images/';
+$config['temp_password']                                = 'Hello$321';
 
 
 //user status

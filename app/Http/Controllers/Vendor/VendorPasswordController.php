@@ -28,6 +28,18 @@ class VendorPasswordController extends Controller
             'password' => 'required|confirmed|min:6',
         ]);
 
+        // if ($request->password === config('global.temp_password')) {
+        //     return back()->withErrors([
+        //         'password' => 'You cannot use the temporary password. Please choose a new one.'
+        //     ])->withInput();
+        // }
+
+        if (Hash::check($request->password, $user->password)) {
+            return back()->withErrors([
+                'password' => 'You cannot reuse your previous password. Please choose a new one.'
+            ])->withInput();
+        }
+
         User::findOrFail(decrypt($request->token))->update([
             'password' => Hash::make($request->password)
         ]);

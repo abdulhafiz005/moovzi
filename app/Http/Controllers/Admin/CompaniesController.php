@@ -343,7 +343,7 @@ class CompaniesController extends Controller
                             $user->name = $request->company_name ?? ($request->first_name." ".$request->last_name);
                             $user->email = $request->email;
                            
-                                $user->password = Hash::make($request->password);
+                                // $user->password = Hash::make($request->password);
                           
                             $user->dial_code = $request->dial_code;
                             $user->phone = $request->phone;
@@ -483,7 +483,6 @@ class CompaniesController extends Controller
                         $message = "Company Updated Successfully";
                     }
                 }
-            
         }
 
         echo json_encode(['status' => $status, 'errors' => $errors, 'message' => $message, 'oData' => $o_data]);
@@ -817,7 +816,16 @@ class CompaniesController extends Controller
         if(!empty($company)){
             $company->is_approved = 'approved';
             $company->save();
-            User::where('id',$id)->update(['status' => 'active']);
+            $user = User::where('id',$id);
+            $user->update(['status' => 'active']);
+            // if($user->password_sent==0){
+            //     $link = url('portal');
+            //     $password=config('global.temp_password');
+            //     $mailbody =  view("mail.registration_password_successful",compact('user','password','link'));
+            //     $res = send_email($user->email,'Welcome to MOOVZY - your account is approved. !!',$mailbody);
+            //     $user->password_sent=1;
+            //     $user->save();
+            // }
             session()->flash('success','Company Request Approved Successfully');
         }
         else{
