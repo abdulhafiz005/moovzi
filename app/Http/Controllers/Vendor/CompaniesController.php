@@ -140,8 +140,8 @@ class CompaniesController extends Controller
                     $user = User::find($id);
                     
                      if($user->profile_completed=='0'){
-                       $rules['logo']=  'required';
-                       $rules['banner']=  'required';
+                       $rules['logo']=  'required|max:2048';
+                       $rules['banner']=  'required|max:2048';
                      }
                     $validator = Validator::make($request->all(),$rules);
                      
@@ -303,8 +303,8 @@ class CompaniesController extends Controller
                             'password'  => 'required',
                             'dial_code' => 'required',
                             'phone'     => 'required|unique:users',
-                            'logo' => 'required',
-                            'banner' => 'required',
+                            'logo' => 'required|max:2048',
+                            'banner' => 'required|max:2048',
                             'company_license' => 'required',
                             'address' => 'required',
                             'latitude' => 'required',

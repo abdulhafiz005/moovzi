@@ -1388,11 +1388,27 @@ class BookingController extends Controller
         $booking = Booking::find($id);
 
         if(!empty($booking)){
-            $booking->admin_response = 'approved';
-            $booking->save();
+            // $booking->admin_response = 'approved';
+            // $booking->save();
             if($booking){
-                
                 $companies = CompanyCategory::where('category_id',$booking->category_id)->pluck('company_id');
+
+                $companyUsers = User::join('companies', 'companies.user_id', '=', 'users.id')
+                    ->join('company_categories', 'company_categories.company_id', '=', 'companies.id')
+                    ->join('categories', 'company_categories.category_id', '=', 'categories.id')
+                    ->where('company_categories.category_id', $booking->category_id)
+                    ->select('users.email as company_email', 'users.name as company_name', 'categories.name as category_name')
+                    ->get();
+
+                $details = $booking->getBookingDetails();
+                // return $id;
+                // return $details;
+                // return $companyUsers;
+
+                foreach($companyUsers as $company){
+                    $mailbody =  view("mail.request_approve",compact('company','details','booking'));
+                    $res = send_email($company->company_email,'New Customer Request',$mailbody);
+                }
 
 
                 $user_id=$booking->sender_id;
@@ -1445,6 +1461,9 @@ class BookingController extends Controller
                     ]
                 );
                     }
+
+
+
 
                 session()->flash('success','Customer Request Approved Successfully');
             }

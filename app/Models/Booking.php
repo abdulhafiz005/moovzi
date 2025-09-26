@@ -104,5 +104,61 @@ class Booking extends Model
         return $this->morphTo();
     }
 
+    public function getBookingDetails()
+    {
+        if ($this->booking_home_relocation) {
+            return [
+                'date' => $this->booking_home_relocation->move_out_date,
+                'area' => $this->booking_home_relocation->area_from,
+                'city' => $this->booking_home_relocation->city_from,
+            ];
+        }
+
+        if ($this->booking_office_relocation) {
+            return [
+                'date' => $this->booking_office_relocation->move_out_date,
+                'area' => $this->booking_office_relocation->area_from,
+                'city' => $this->booking_office_relocation->city_from,
+            ];
+        }
+
+        if ($this->booking_storage_services) {
+            return [
+                'date' => $this->booking_storage_services->pickup_date,
+                'area' => $this->booking_storage_services->area,
+                'city' => $this->booking_storage_services->city,
+            ];
+        }
+
+        if ($this->booking_vehicle_service) {
+            return [
+                'date' => $this->booking_vehicle_service->pickup_date,
+                'area' => $this->booking_vehicle_service->area_from,
+                'city' => $this->booking_vehicle_service->city_from,
+            ];
+        }
+
+        if ($this->booking_vehicle_recovery) {
+            return [
+                'date' => $this->booking_vehicle_recovery->pickup_date,
+                'area' => $this->booking_vehicle_recovery->area_from,
+                'city' => $this->booking_vehicle_recovery->city_from,
+            ];
+        }
+
+        if ($this->booking_item_delivery) {
+            return [
+                'date' => $this->booking_item_delivery->pickup_date,
+                'area' => $this->booking_item_delivery->area_from,
+                'city' => $this->booking_item_delivery->city_from,
+            ];
+        }
+
+        return [
+            'date' => '-',
+            'area' => '-',
+            'city' => '-',
+        ];
+    }
 
 }
