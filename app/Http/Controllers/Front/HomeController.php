@@ -62,7 +62,7 @@ class HomeController extends Controller
         $validated = $request->validate([
             'name' => 'required|min:3',
             'company_name' => 'required|min:3',
-            'contact_number' => 'required|digits:10',
+            'contact_number' => 'required|digits:12',
             'company_description' => 'required|min:10',
         ]);
 

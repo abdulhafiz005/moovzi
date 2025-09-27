@@ -1292,7 +1292,7 @@ class BookingController extends Controller
                 }
                 else{
                       $html .= '<a class="dropdown-item"
-                            href="#"><i
+                            href="#" title="'.$booking_qoute['comments'].'"><i
                         class="bx bxs-dollar"></i>Quote Amount ('.$booking_qoute->price.')</a>';
                 }
             $html .= '</div>
@@ -1532,7 +1532,6 @@ class BookingController extends Controller
         $page_heading = "Quote Request";
         $mode = "Send";
         $id = decrypt($id);
-
         $booking = Booking::find($id);
         $id = encrypt($id);
         return view('vendor.bookings.quote',compact('page_heading','mode','booking','id'));
