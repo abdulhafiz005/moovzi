@@ -1630,6 +1630,14 @@ class BookingController extends Controller
                     ]
                 );
                     }
+
+                    $customer = $booking->customer;
+                    $customerEmail = $booking->customer->email;
+                    $quote = $booking_qoute;
+                    $company = auth()->user()->company;
+                    $mailbody = view("mail.quote_send",compact('company','quote','booking', 'customer'));
+                    $res = send_email($customerEmail,'New Quote Received',$mailbody);
+
                 return json_encode(['status' => $status, 'errors' => $errors, 'message' => $message, 'oData' => $o_data]);
             } else {
             session()->flash('error','Quotation Could Not Send');
