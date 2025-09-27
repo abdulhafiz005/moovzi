@@ -331,6 +331,15 @@ if (isset($urlParts['query'])) {
                     <span class="text"> Business Enquiry </span>
                 </a>
             </li>
+
+            <li class="nav-item @if( in_array(\Route::currentRouteName(),["join.request.list", "join.request.show"])) active @endif">
+                <a href="{{route('join.request.list')}}">
+                            <span class="icon">
+                                <i class="bx bxs-bell"></i>
+                            </span>
+                    <span class="text"> Join Request Queries</span>
+                </a>
+            </li>
             
 {{--
             @if(get_user_permission('reports','r'))

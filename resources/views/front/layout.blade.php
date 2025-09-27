@@ -296,8 +296,8 @@
                         
                         <div class="widget footer-social-links-widget mt-4">
                             <div class="list-social style-1">
-                                <a href="{{$facebook_link}}" target="_blank"><i class="fab fa-facebook"></i></a>
-                                <a href="{{$twitter_link}}" target="_blank"><i class="fab fa-twitter"></i></a>
+                                {{-- <a href="{{$facebook_link}}" target="_blank"><i class="fab fa-facebook"></i></a>
+                                <a href="{{$twitter_link}}" target="_blank"><i class="fab fa-twitter"></i></a> --}}
                                 <a href="{{$instagram_link}}" target="_blank"><i class="fab fa-instagram"></i></a>
                                 <!-- <a href="#" target="_blank"><i class="fab fa-twitter"></i></a> -->
                             </div>

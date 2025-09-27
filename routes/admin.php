@@ -385,6 +385,8 @@ Route::get("service/edit/{id}", "Admin\ServiceController@edit")->name('service.e
 Route::get("service/delete/{id}", "Admin\ServiceController@destroy")->name('service.destroy');
 Route::post("service", "Admin\ServiceController@store")->name('service.store');
 
+Route::get("join/requests", "Admin\JoinRequestController@index")->name('join.request.list');
+Route::get("join/request/view/{id}", "Admin\JoinRequestController@view")->name('join.request.show');
 
 Route::get("view/email/template", function(){
     // return view("mail.registration_password_successful");
@@ -395,5 +397,5 @@ Route::get("view/email/template", function(){
     // return view("mail.contact_us");
     // return view('mail.registration_successful');
     // return view("mail.company_quote_confirmed");
-    return view("mail.request_approve");
+    // return view("mail.request_approve");
 });
